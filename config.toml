@@ -1,0 +1,28 @@
+# Settings for the wrap report pipeline.
+# Change a threshold here and re-run; no code changes needed.
+
+[data]
+# Folder with the five input CSVs (see data/README.md).
+input_dir = "data"
+# Where reports are written.
+output_dir = "reports"
+
+[thresholds]
+# Gap between ad server and DSP impressions, in percent (absolute value).
+# under review_pct          -> OK
+# review_pct to investigate -> Review
+# over investigate_pct      -> Investigate
+review_pct = 5.0
+investigate_pct = 10.0
+
+# A line that delivered less than this share of booked impressions is flagged.
+underdelivery_pct = 95.0
+
+# Invalid traffic (IVT) rate above this, in percent, is flagged.
+ivt_max_pct = 3.0
+
+[billing]
+# Billable impressions come from the first-party ad server, capped at the
+# booked volume. One common setup, not a universal rule.
+source = "ad_server"
+cap_at_booked = true
