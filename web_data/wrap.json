@@ -1,0 +1,1805 @@
+{
+ "note": "Synthetic data for a portfolio project. No real campaigns, advertisers or clients.",
+ "thresholds": {
+  "review_pct": 5.0,
+  "investigate_pct": 10.0,
+  "underdelivery_pct": 95.0,
+  "ivt_max_pct": 3.0
+ },
+ "campaigns": [
+  {
+   "campaign_id": "C001",
+   "advertiser": "Nordlicht Coffee",
+   "start_date": "2026-10-21",
+   "end_date": "2026-11-04",
+   "line_items": 5,
+   "booked_impressions": 5600000,
+   "delivered_impressions": 5471395,
+   "delivery_pct": 97.7,
+   "ctr_pct": 0.243,
+   "budget_eur": 52350.0,
+   "dsp_spend_eur": 52779.46,
+   "billable_eur": 50738.22,
+   "lines_to_investigate": 0,
+   "lines_to_review": 0,
+   "lines_missing_in_dsp": 0,
+   "lines_date_shifted": 0,
+   "lines_underdelivered": 1,
+   "lines_high_ivt": 0,
+   "summary": [
+    "The campaign delivered 5,471,395 of 5,600,000 booked impressions (97.7%) across 5 line items, with a CTR of 0.24%.",
+    "1 of 5 line items met the 70% viewability target.",
+    "Media spend in the DSP was \u20ac52,779 against a budget of \u20ac52,350. Billable value, based on ad server counts capped at booked volume, is \u20ac50,738.",
+    "1 item needs follow-up before invoicing (see the action list)."
+   ],
+   "actions": [
+    {
+     "priority": 1,
+     "line_id": "L003",
+     "flag": "Under-delivery",
+     "detail": "L003 (Native): ended at 81.1% of booked impressions.",
+     "action": "Agree a make-good or credit with the client team."
+    }
+   ],
+   "lines": [
+    {
+     "campaign_id": "C001",
+     "advertiser": "Nordlicht Coffee",
+     "line_id": "L001",
+     "format": "Display",
+     "start_date": "2026-10-21",
+     "end_date": "2026-11-04",
+     "booked_impressions": 1350000,
+     "delivered_impressions": 1354011,
+     "delivery_pct": 100.3,
+     "clicks": 1318,
+     "ctr_pct": 0.097,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 68.9,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.5,
+     "budget_eur": 8100.0,
+     "dsp_spend_eur": 8371.44,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 1350000,
+     "billable_eur": 8100.0,
+     "dsp_impressions": 1395239,
+     "gap_pct": 3.04,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false
+    },
+    {
+     "campaign_id": "C001",
+     "advertiser": "Nordlicht Coffee",
+     "line_id": "L002",
+     "format": "Video",
+     "start_date": "2026-10-21",
+     "end_date": "2026-11-04",
+     "booked_impressions": 1350000,
+     "delivered_impressions": 1340778,
+     "delivery_pct": 99.3,
+     "clicks": 8086,
+     "ctr_pct": 0.603,
+     "ctr_target_pct": 0.6,
+     "viewability_pct": 83.2,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 1.3,
+     "budget_eur": 24300.0,
+     "dsp_spend_eur": 25036.83,
+     "ecpm_eur": 18.0,
+     "billable_impressions": 1340778,
+     "billable_eur": 24134.0,
+     "dsp_impressions": 1390935,
+     "gap_pct": 3.74,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false
+    },
+    {
+     "campaign_id": "C001",
+     "advertiser": "Nordlicht Coffee",
+     "line_id": "L003",
+     "format": "Native",
+     "start_date": "2026-10-21",
+     "end_date": "2026-11-04",
+     "booked_impressions": 850000,
+     "delivered_impressions": 689358,
+     "delivery_pct": 81.1,
+     "clicks": 1733,
+     "ctr_pct": 0.251,
+     "ctr_target_pct": 0.25,
+     "viewability_pct": 62.2,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.3,
+     "budget_eur": 7650.0,
+     "dsp_spend_eur": 6441.43,
+     "ecpm_eur": 9.0,
+     "billable_impressions": 689358,
+     "billable_eur": 6204.22,
+     "dsp_impressions": 715716,
+     "gap_pct": 3.82,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": true,
+     "high_ivt": false
+    },
+    {
+     "campaign_id": "C001",
+     "advertiser": "Nordlicht Coffee",
+     "line_id": "L004",
+     "format": "Display",
+     "start_date": "2026-10-21",
+     "end_date": "2026-11-04",
+     "booked_impressions": 1250000,
+     "delivered_impressions": 1276069,
+     "delivery_pct": 102.1,
+     "clicks": 1273,
+     "ctr_pct": 0.1,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 56.7,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.81,
+     "budget_eur": 7500.0,
+     "dsp_spend_eur": 7942.52,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 1250000,
+     "billable_eur": 7500.0,
+     "dsp_impressions": 1323755,
+     "gap_pct": 3.74,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false
+    },
+    {
+     "campaign_id": "C001",
+     "advertiser": "Nordlicht Coffee",
+     "line_id": "L005",
+     "format": "Display",
+     "start_date": "2026-10-21",
+     "end_date": "2026-11-04",
+     "booked_impressions": 800000,
+     "delivered_impressions": 811179,
+     "delivery_pct": 101.4,
+     "clicks": 862,
+     "ctr_pct": 0.106,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 55.9,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.82,
+     "budget_eur": 4800.0,
+     "dsp_spend_eur": 4987.24,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 800000,
+     "billable_eur": 4800.0,
+     "dsp_impressions": 831207,
+     "gap_pct": 2.47,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-10-21",
+     "ad_server": 393463,
+     "dsp": 406154
+    },
+    {
+     "date": "2026-10-22",
+     "ad_server": 396251,
+     "dsp": 410064
+    },
+    {
+     "date": "2026-10-23",
+     "ad_server": 365695,
+     "dsp": 376515
+    },
+    {
+     "date": "2026-10-24",
+     "ad_server": 298755,
+     "dsp": 309147
+    },
+    {
+     "date": "2026-10-25",
+     "ad_server": 285700,
+     "dsp": 296039
+    },
+    {
+     "date": "2026-10-26",
+     "ad_server": 386087,
+     "dsp": 400303
+    },
+    {
+     "date": "2026-10-27",
+     "ad_server": 416398,
+     "dsp": 431211
+    },
+    {
+     "date": "2026-10-28",
+     "ad_server": 371151,
+     "dsp": 382853
+    },
+    {
+     "date": "2026-10-29",
+     "ad_server": 379069,
+     "dsp": 393006
+    },
+    {
+     "date": "2026-10-30",
+     "ad_server": 370891,
+     "dsp": 383338
+    },
+    {
+     "date": "2026-10-31",
+     "ad_server": 306783,
+     "dsp": 317010
+    },
+    {
+     "date": "2026-11-01",
+     "ad_server": 304567,
+     "dsp": 315203
+    },
+    {
+     "date": "2026-11-02",
+     "ad_server": 382563,
+     "dsp": 395687
+    },
+    {
+     "date": "2026-11-03",
+     "ad_server": 402972,
+     "dsp": 415512
+    },
+    {
+     "date": "2026-11-04",
+     "ad_server": 411050,
+     "dsp": 424810
+    }
+   ],
+   "pdf": "docs/sample/C001_wrap_report.pdf"
+  },
+  {
+   "campaign_id": "C002",
+   "advertiser": "Elbe Mobility",
+   "start_date": "2026-10-05",
+   "end_date": "2026-10-29",
+   "line_items": 5,
+   "booked_impressions": 3300000,
+   "delivered_impressions": 3349396,
+   "delivery_pct": 101.5,
+   "ctr_pct": 0.33,
+   "budget_eur": 37800.0,
+   "dsp_spend_eur": 39369.43,
+   "billable_eur": 37732.75,
+   "lines_to_investigate": 0,
+   "lines_to_review": 0,
+   "lines_missing_in_dsp": 0,
+   "lines_date_shifted": 5,
+   "lines_underdelivered": 0,
+   "lines_high_ivt": 0,
+   "summary": [
+    "The campaign delivered 3,349,396 of 3,300,000 booked impressions (101.5%) across 5 line items, with a CTR of 0.33%.",
+    "3 of 5 line items met the 70% viewability target.",
+    "Media spend in the DSP was \u20ac39,369 against a budget of \u20ac37,800. Billable value, based on ad server counts capped at booked volume, is \u20ac37,733.",
+    "1 item needs follow-up before invoicing (see the action list)."
+   ],
+   "actions": [
+    {
+     "priority": 3,
+     "line_id": "L006",
+     "flag": "Date shift",
+     "detail": "L006, L007, L008, L009, L010: DSP days run one day early (report timezone America/New_York). Totals still match.",
+     "action": "Re-pull the DSP report in the ad server's timezone."
+    }
+   ],
+   "lines": [
+    {
+     "campaign_id": "C002",
+     "advertiser": "Elbe Mobility",
+     "line_id": "L006",
+     "format": "Display",
+     "start_date": "2026-10-05",
+     "end_date": "2026-10-29",
+     "booked_impressions": 1400000,
+     "delivered_impressions": 1433982,
+     "delivery_pct": 102.4,
+     "clicks": 1448,
+     "ctr_pct": 0.101,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 68.2,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.88,
+     "budget_eur": 8400.0,
+     "dsp_spend_eur": 8832.84,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 1400000,
+     "billable_eur": 8400.0,
+     "dsp_impressions": 1472139,
+     "gap_pct": 2.66,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": true,
+     "dsp_report_timezone": "America/New_York",
+     "underdelivered": false,
+     "high_ivt": false
+    },
+    {
+     "campaign_id": "C002",
+     "advertiser": "Elbe Mobility",
+     "line_id": "L007",
+     "format": "Video",
+     "start_date": "2026-10-05",
+     "end_date": "2026-10-29",
+     "booked_impressions": 250000,
+     "delivered_impressions": 249341,
+     "delivery_pct": 99.7,
+     "clicks": 1503,
+     "ctr_pct": 0.603,
+     "ctr_target_pct": 0.6,
+     "viewability_pct": 76.4,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 1.03,
+     "budget_eur": 4500.0,
+     "dsp_spend_eur": 4596.19,
+     "ecpm_eur": 18.0,
+     "billable_impressions": 249341,
+     "billable_eur": 4488.14,
+     "dsp_impressions": 255344,
+     "gap_pct": 2.41,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": true,
+     "dsp_report_timezone": "America/New_York",
+     "underdelivered": false,
+     "high_ivt": false
+    },
+    {
+     "campaign_id": "C002",
+     "advertiser": "Elbe Mobility",
+     "line_id": "L008",
+     "format": "Video",
+     "start_date": "2026-10-05",
+     "end_date": "2026-10-29",
+     "booked_impressions": 550000,
+     "delivered_impressions": 546923,
+     "delivery_pct": 99.4,
+     "clicks": 3222,
+     "ctr_pct": 0.589,
+     "ctr_target_pct": 0.6,
+     "viewability_pct": 78.7,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 1.37,
+     "budget_eur": 9900.0,
+     "dsp_spend_eur": 10133.61,
+     "ecpm_eur": 18.0,
+     "billable_impressions": 546923,
+     "billable_eur": 9844.61,
+     "dsp_impressions": 562978,
+     "gap_pct": 2.94,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": true,
+     "dsp_report_timezone": "America/New_York",
+     "underdelivered": false,
+     "high_ivt": false
+    },
+    {
+     "campaign_id": "C002",
+     "advertiser": "Elbe Mobility",
+     "line_id": "L009",
+     "format": "Video",
+     "start_date": "2026-10-05",
+     "end_date": "2026-10-29",
+     "booked_impressions": 700000,
+     "delivered_impressions": 712064,
+     "delivery_pct": 101.7,
+     "clicks": 4459,
+     "ctr_pct": 0.626,
+     "ctr_target_pct": 0.6,
+     "viewability_pct": 83.2,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.76,
+     "budget_eur": 12600.0,
+     "dsp_spend_eur": 13281.72,
+     "ecpm_eur": 18.0,
+     "billable_impressions": 700000,
+     "billable_eur": 12600.0,
+     "dsp_impressions": 737873,
+     "gap_pct": 3.62,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": true,
+     "dsp_report_timezone": "America/New_York",
+     "underdelivered": false,
+     "high_ivt": false
+    },
+    {
+     "campaign_id": "C002",
+     "advertiser": "Elbe Mobility",
+     "line_id": "L010",
+     "format": "Display",
+     "start_date": "2026-10-05",
+     "end_date": "2026-10-29",
+     "booked_impressions": 400000,
+     "delivered_impressions": 407086,
+     "delivery_pct": 101.8,
+     "clicks": 416,
+     "ctr_pct": 0.102,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 66.3,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.44,
+     "budget_eur": 2400.0,
+     "dsp_spend_eur": 2525.07,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 400000,
+     "billable_eur": 2400.0,
+     "dsp_impressions": 420848,
+     "gap_pct": 3.38,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": true,
+     "dsp_report_timezone": "America/New_York",
+     "underdelivered": false,
+     "high_ivt": false
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-10-04",
+     "ad_server": 0,
+     "dsp": 146370
+    },
+    {
+     "date": "2026-10-05",
+     "ad_server": 142291,
+     "dsp": 150878
+    },
+    {
+     "date": "2026-10-06",
+     "ad_server": 146178,
+     "dsp": 151934
+    },
+    {
+     "date": "2026-10-07",
+     "ad_server": 147727,
+     "dsp": 145178
+    },
+    {
+     "date": "2026-10-08",
+     "ad_server": 140739,
+     "dsp": 139492
+    },
+    {
+     "date": "2026-10-09",
+     "ad_server": 135324,
+     "dsp": 115375
+    },
+    {
+     "date": "2026-10-10",
+     "ad_server": 112214,
+     "dsp": 112200
+    },
+    {
+     "date": "2026-10-11",
+     "ad_server": 109262,
+     "dsp": 134989
+    },
+    {
+     "date": "2026-10-12",
+     "ad_server": 131030,
+     "dsp": 138902
+    },
+    {
+     "date": "2026-10-13",
+     "ad_server": 135516,
+     "dsp": 146128
+    },
+    {
+     "date": "2026-10-14",
+     "ad_server": 141699,
+     "dsp": 145038
+    },
+    {
+     "date": "2026-10-15",
+     "ad_server": 140531,
+     "dsp": 138816
+    },
+    {
+     "date": "2026-10-16",
+     "ad_server": 134902,
+     "dsp": 104029
+    },
+    {
+     "date": "2026-10-17",
+     "ad_server": 101209,
+     "dsp": 111326
+    },
+    {
+     "date": "2026-10-18",
+     "ad_server": 108014,
+     "dsp": 137912
+    },
+    {
+     "date": "2026-10-19",
+     "ad_server": 134255,
+     "dsp": 159574
+    },
+    {
+     "date": "2026-10-20",
+     "ad_server": 155671,
+     "dsp": 158246
+    },
+    {
+     "date": "2026-10-21",
+     "ad_server": 153550,
+     "dsp": 145470
+    },
+    {
+     "date": "2026-10-22",
+     "ad_server": 140888,
+     "dsp": 143153
+    },
+    {
+     "date": "2026-10-23",
+     "ad_server": 139344,
+     "dsp": 109959
+    },
+    {
+     "date": "2026-10-24",
+     "ad_server": 106721,
+     "dsp": 106114
+    },
+    {
+     "date": "2026-10-25",
+     "ad_server": 102853,
+     "dsp": 148604
+    },
+    {
+     "date": "2026-10-26",
+     "ad_server": 143984,
+     "dsp": 152238
+    },
+    {
+     "date": "2026-10-27",
+     "ad_server": 147316,
+     "dsp": 153529
+    },
+    {
+     "date": "2026-10-28",
+     "ad_server": 149100,
+     "dsp": 153728
+    },
+    {
+     "date": "2026-10-29",
+     "ad_server": 149078,
+     "dsp": 0
+    }
+   ],
+   "pdf": "docs/sample/C002_wrap_report.pdf"
+  },
+  {
+   "campaign_id": "C003",
+   "advertiser": "Hafenblick Bank",
+   "start_date": "2026-10-19",
+   "end_date": "2026-11-07",
+   "line_items": 5,
+   "booked_impressions": 3750000,
+   "delivered_impressions": 3776504,
+   "delivery_pct": 100.7,
+   "ctr_pct": 0.098,
+   "budget_eur": 22500.0,
+   "dsp_spend_eur": 23398.83,
+   "billable_eur": 22401.84,
+   "lines_to_investigate": 0,
+   "lines_to_review": 0,
+   "lines_missing_in_dsp": 0,
+   "lines_date_shifted": 0,
+   "lines_underdelivered": 0,
+   "lines_high_ivt": 1,
+   "summary": [
+    "The campaign delivered 3,776,504 of 3,750,000 booked impressions (100.7%) across 5 line items, with a CTR of 0.10%.",
+    "0 of 5 line items met the 70% viewability target.",
+    "Media spend in the DSP was \u20ac23,399 against a budget of \u20ac22,500. Billable value, based on ad server counts capped at booked volume, is \u20ac22,402.",
+    "1 item needs follow-up before invoicing (see the action list)."
+   ],
+   "actions": [
+    {
+     "priority": 1,
+     "line_id": "L011",
+     "flag": "High invalid traffic",
+     "detail": "L011 (Display): 6.3% invalid traffic measured.",
+     "action": "Review inventory sources; consider excluding IVT from billing."
+    }
+   ],
+   "lines": [
+    {
+     "campaign_id": "C003",
+     "advertiser": "Hafenblick Bank",
+     "line_id": "L011",
+     "format": "Display",
+     "start_date": "2026-10-19",
+     "end_date": "2026-11-07",
+     "booked_impressions": 1400000,
+     "delivered_impressions": 1410591,
+     "delivery_pct": 100.8,
+     "clicks": 1385,
+     "ctr_pct": 0.098,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 63.9,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 6.34,
+     "budget_eur": 8400.0,
+     "dsp_spend_eur": 8804.54,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 1400000,
+     "billable_eur": 8400.0,
+     "dsp_impressions": 1467425,
+     "gap_pct": 4.03,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": true
+    },
+    {
+     "campaign_id": "C003",
+     "advertiser": "Hafenblick Bank",
+     "line_id": "L012",
+     "format": "Display",
+     "start_date": "2026-10-19",
+     "end_date": "2026-11-07",
+     "booked_impressions": 750000,
+     "delivered_impressions": 737703,
+     "delivery_pct": 98.4,
+     "clicks": 722,
+     "ctr_pct": 0.098,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 61.9,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.67,
+     "budget_eur": 4500.0,
+     "dsp_spend_eur": 4558.3,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 737703,
+     "billable_eur": 4426.22,
+     "dsp_impressions": 759717,
+     "gap_pct": 2.98,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false
+    },
+    {
+     "campaign_id": "C003",
+     "advertiser": "Hafenblick Bank",
+     "line_id": "L013",
+     "format": "Display",
+     "start_date": "2026-10-19",
+     "end_date": "2026-11-07",
+     "booked_impressions": 1150000,
+     "delivered_impressions": 1177215,
+     "delivery_pct": 102.4,
+     "clicks": 1131,
+     "ctr_pct": 0.096,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 61.3,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.52,
+     "budget_eur": 6900.0,
+     "dsp_spend_eur": 7258.82,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 1150000,
+     "billable_eur": 6900.0,
+     "dsp_impressions": 1209806,
+     "gap_pct": 2.77,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false
+    },
+    {
+     "campaign_id": "C003",
+     "advertiser": "Hafenblick Bank",
+     "line_id": "L014",
+     "format": "Display",
+     "start_date": "2026-10-19",
+     "end_date": "2026-11-07",
+     "booked_impressions": 200000,
+     "delivered_impressions": 205058,
+     "delivery_pct": 102.5,
+     "clicks": 203,
+     "ctr_pct": 0.099,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 61.1,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.98,
+     "budget_eur": 1200.0,
+     "dsp_spend_eur": 1255.41,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 200000,
+     "billable_eur": 1200.0,
+     "dsp_impressions": 209234,
+     "gap_pct": 2.04,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false
+    },
+    {
+     "campaign_id": "C003",
+     "advertiser": "Hafenblick Bank",
+     "line_id": "L015",
+     "format": "Display",
+     "start_date": "2026-10-19",
+     "end_date": "2026-11-07",
+     "booked_impressions": 250000,
+     "delivered_impressions": 245937,
+     "delivery_pct": 98.4,
+     "clicks": 246,
+     "ctr_pct": 0.1,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 62.0,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 1.08,
+     "budget_eur": 1500.0,
+     "dsp_spend_eur": 1521.76,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 245937,
+     "billable_eur": 1475.62,
+     "dsp_impressions": 253628,
+     "gap_pct": 3.13,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-10-19",
+     "ad_server": 206267,
+     "dsp": 213726
+    },
+    {
+     "date": "2026-10-20",
+     "ad_server": 200168,
+     "dsp": 205648
+    },
+    {
+     "date": "2026-10-21",
+     "ad_server": 203788,
+     "dsp": 211136
+    },
+    {
+     "date": "2026-10-22",
+     "ad_server": 200308,
+     "dsp": 206556
+    },
+    {
+     "date": "2026-10-23",
+     "ad_server": 209600,
+     "dsp": 216151
+    },
+    {
+     "date": "2026-10-24",
+     "ad_server": 151255,
+     "dsp": 156213
+    },
+    {
+     "date": "2026-10-25",
+     "ad_server": 154894,
+     "dsp": 160195
+    },
+    {
+     "date": "2026-10-26",
+     "ad_server": 198096,
+     "dsp": 204517
+    },
+    {
+     "date": "2026-10-27",
+     "ad_server": 207102,
+     "dsp": 213406
+    },
+    {
+     "date": "2026-10-28",
+     "ad_server": 190632,
+     "dsp": 197231
+    },
+    {
+     "date": "2026-10-29",
+     "ad_server": 201817,
+     "dsp": 208982
+    },
+    {
+     "date": "2026-10-30",
+     "ad_server": 195496,
+     "dsp": 202154
+    },
+    {
+     "date": "2026-10-31",
+     "ad_server": 155929,
+     "dsp": 160787
+    },
+    {
+     "date": "2026-11-01",
+     "ad_server": 148250,
+     "dsp": 153177
+    },
+    {
+     "date": "2026-11-02",
+     "ad_server": 198857,
+     "dsp": 205382
+    },
+    {
+     "date": "2026-11-03",
+     "ad_server": 216257,
+     "dsp": 222963
+    },
+    {
+     "date": "2026-11-04",
+     "ad_server": 213863,
+     "dsp": 221032
+    },
+    {
+     "date": "2026-11-05",
+     "ad_server": 199318,
+     "dsp": 206445
+    },
+    {
+     "date": "2026-11-06",
+     "ad_server": 181913,
+     "dsp": 187445
+    },
+    {
+     "date": "2026-11-07",
+     "ad_server": 142694,
+     "dsp": 146664
+    }
+   ],
+   "pdf": "docs/sample/C003_wrap_report.pdf"
+  },
+  {
+   "campaign_id": "C004",
+   "advertiser": "Kiesel Outdoor",
+   "start_date": "2026-10-17",
+   "end_date": "2026-11-08",
+   "line_items": 5,
+   "booked_impressions": 5500000,
+   "delivered_impressions": 5564484,
+   "delivery_pct": 101.2,
+   "ctr_pct": 0.439,
+   "budget_eur": 77400.0,
+   "dsp_spend_eur": 81254.66,
+   "billable_eur": 77294.65,
+   "lines_to_investigate": 0,
+   "lines_to_review": 1,
+   "lines_missing_in_dsp": 0,
+   "lines_date_shifted": 0,
+   "lines_underdelivered": 0,
+   "lines_high_ivt": 0,
+   "summary": [
+    "The campaign delivered 5,564,484 of 5,500,000 booked impressions (101.2%) across 5 line items, with a CTR of 0.44%.",
+    "3 of 5 line items met the 70% viewability target.",
+    "Media spend in the DSP was \u20ac81,255 against a budget of \u20ac77,400. Billable value, based on ad server counts capped at booked volume, is \u20ac77,295.",
+    "1 item needs follow-up before invoicing (see the action list)."
+   ],
+   "actions": [
+    {
+     "priority": 2,
+     "line_id": "L018",
+     "flag": "Discrepancy: review",
+     "detail": "L018 (Display): DSP counted +6.8% vs the ad server.",
+     "action": "Check tags and setup; note it in the client report."
+    }
+   ],
+   "lines": [
+    {
+     "campaign_id": "C004",
+     "advertiser": "Kiesel Outdoor",
+     "line_id": "L016",
+     "format": "Display",
+     "start_date": "2026-10-17",
+     "end_date": "2026-11-08",
+     "booked_impressions": 1100000,
+     "delivered_impressions": 1086480,
+     "delivery_pct": 98.8,
+     "clicks": 1071,
+     "ctr_pct": 0.099,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 62.4,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.88,
+     "budget_eur": 6600.0,
+     "dsp_spend_eur": 6662.53,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 1086480,
+     "billable_eur": 6518.88,
+     "dsp_impressions": 1110422,
+     "gap_pct": 2.2,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false
+    },
+    {
+     "campaign_id": "C004",
+     "advertiser": "Kiesel Outdoor",
+     "line_id": "L017",
+     "format": "Video",
+     "start_date": "2026-10-17",
+     "end_date": "2026-11-08",
+     "booked_impressions": 1300000,
+     "delivered_impressions": 1314902,
+     "delivery_pct": 101.1,
+     "clicks": 8187,
+     "ctr_pct": 0.623,
+     "ctr_target_pct": 0.6,
+     "viewability_pct": 83.1,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 1.17,
+     "budget_eur": 23400.0,
+     "dsp_spend_eur": 24355.23,
+     "ecpm_eur": 18.0,
+     "billable_impressions": 1300000,
+     "billable_eur": 23400.0,
+     "dsp_impressions": 1353068,
+     "gap_pct": 2.9,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false
+    },
+    {
+     "campaign_id": "C004",
+     "advertiser": "Kiesel Outdoor",
+     "line_id": "L018",
+     "format": "Display",
+     "start_date": "2026-10-17",
+     "end_date": "2026-11-08",
+     "booked_impressions": 700000,
+     "delivered_impressions": 695961,
+     "delivery_pct": 99.4,
+     "clicks": 690,
+     "ctr_pct": 0.099,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 57.5,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.69,
+     "budget_eur": 4200.0,
+     "dsp_spend_eur": 4458.75,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 695961,
+     "billable_eur": 4175.77,
+     "dsp_impressions": 743127,
+     "gap_pct": 6.78,
+     "gap_label": "Review",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false
+    },
+    {
+     "campaign_id": "C004",
+     "advertiser": "Kiesel Outdoor",
+     "line_id": "L019",
+     "format": "Video",
+     "start_date": "2026-10-17",
+     "end_date": "2026-11-08",
+     "booked_impressions": 1350000,
+     "delivered_impressions": 1389065,
+     "delivery_pct": 102.9,
+     "clicks": 8138,
+     "ctr_pct": 0.586,
+     "ctr_target_pct": 0.6,
+     "viewability_pct": 73.5,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.35,
+     "budget_eur": 24300.0,
+     "dsp_spend_eur": 25947.36,
+     "ecpm_eur": 18.0,
+     "billable_impressions": 1350000,
+     "billable_eur": 24300.0,
+     "dsp_impressions": 1441519,
+     "gap_pct": 3.78,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false
+    },
+    {
+     "campaign_id": "C004",
+     "advertiser": "Kiesel Outdoor",
+     "line_id": "L020",
+     "format": "Video",
+     "start_date": "2026-10-17",
+     "end_date": "2026-11-08",
+     "booked_impressions": 1050000,
+     "delivered_impressions": 1078076,
+     "delivery_pct": 102.7,
+     "clicks": 6322,
+     "ctr_pct": 0.586,
+     "ctr_target_pct": 0.6,
+     "viewability_pct": 83.2,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 1.43,
+     "budget_eur": 18900.0,
+     "dsp_spend_eur": 19830.79,
+     "ecpm_eur": 18.0,
+     "billable_impressions": 1050000,
+     "billable_eur": 18900.0,
+     "dsp_impressions": 1101712,
+     "gap_pct": 2.19,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-10-17",
+     "ad_server": 210323,
+     "dsp": 217558
+    },
+    {
+     "date": "2026-10-18",
+     "ad_server": 200028,
+     "dsp": 207270
+    },
+    {
+     "date": "2026-10-19",
+     "ad_server": 267900,
+     "dsp": 277197
+    },
+    {
+     "date": "2026-10-20",
+     "ad_server": 287398,
+     "dsp": 297444
+    },
+    {
+     "date": "2026-10-21",
+     "ad_server": 280435,
+     "dsp": 289365
+    },
+    {
+     "date": "2026-10-22",
+     "ad_server": 262496,
+     "dsp": 271148
+    },
+    {
+     "date": "2026-10-23",
+     "ad_server": 227288,
+     "dsp": 234436
+    },
+    {
+     "date": "2026-10-24",
+     "ad_server": 187090,
+     "dsp": 192927
+    },
+    {
+     "date": "2026-10-25",
+     "ad_server": 198678,
+     "dsp": 204697
+    },
+    {
+     "date": "2026-10-26",
+     "ad_server": 253951,
+     "dsp": 261578
+    },
+    {
+     "date": "2026-10-27",
+     "ad_server": 275802,
+     "dsp": 285194
+    },
+    {
+     "date": "2026-10-28",
+     "ad_server": 285471,
+     "dsp": 294372
+    },
+    {
+     "date": "2026-10-29",
+     "ad_server": 273739,
+     "dsp": 282751
+    },
+    {
+     "date": "2026-10-30",
+     "ad_server": 238397,
+     "dsp": 246821
+    },
+    {
+     "date": "2026-10-31",
+     "ad_server": 197728,
+     "dsp": 203811
+    },
+    {
+     "date": "2026-11-01",
+     "ad_server": 208946,
+     "dsp": 216119
+    },
+    {
+     "date": "2026-11-02",
+     "ad_server": 250851,
+     "dsp": 258638
+    },
+    {
+     "date": "2026-11-03",
+     "ad_server": 292838,
+     "dsp": 303347
+    },
+    {
+     "date": "2026-11-04",
+     "ad_server": 268498,
+     "dsp": 276837
+    },
+    {
+     "date": "2026-11-05",
+     "ad_server": 263445,
+     "dsp": 273452
+    },
+    {
+     "date": "2026-11-06",
+     "ad_server": 246962,
+     "dsp": 255322
+    },
+    {
+     "date": "2026-11-07",
+     "ad_server": 193151,
+     "dsp": 199712
+    },
+    {
+     "date": "2026-11-08",
+     "ad_server": 193069,
+     "dsp": 199852
+    }
+   ],
+   "pdf": "docs/sample/C004_wrap_report.pdf"
+  },
+  {
+   "campaign_id": "C005",
+   "advertiser": "Lumen Streaming",
+   "start_date": "2026-10-18",
+   "end_date": "2026-11-06",
+   "line_items": 5,
+   "booked_impressions": 4750000,
+   "delivered_impressions": 4728842,
+   "delivery_pct": 99.6,
+   "ctr_pct": 0.201,
+   "budget_eur": 38850.0,
+   "dsp_spend_eur": 32645.73,
+   "billable_eur": 38656.15,
+   "lines_to_investigate": 1,
+   "lines_to_review": 0,
+   "lines_missing_in_dsp": 1,
+   "lines_date_shifted": 0,
+   "lines_underdelivered": 0,
+   "lines_high_ivt": 0,
+   "summary": [
+    "The campaign delivered 4,728,842 of 4,750,000 booked impressions (99.6%) across 5 line items, with a CTR of 0.20%.",
+    "3 of 5 line items met the 70% viewability target.",
+    "Media spend in the DSP was \u20ac32,646 against a budget of \u20ac38,850. Billable value, based on ad server counts capped at booked volume, is \u20ac38,656.",
+    "1 item needs follow-up before invoicing (see the action list)."
+   ],
+   "actions": [
+    {
+     "priority": 1,
+     "line_id": "L025",
+     "flag": "Missing in DSP",
+     "detail": "L025 (Display): no DSP rows matched this line. The DSP ID in the trafficking sheet is probably wrong (see unknown IDs).",
+     "action": "Fix the ID mapping and re-run."
+    }
+   ],
+   "lines": [
+    {
+     "campaign_id": "C005",
+     "advertiser": "Lumen Streaming",
+     "line_id": "L021",
+     "format": "Display",
+     "start_date": "2026-10-18",
+     "end_date": "2026-11-06",
+     "booked_impressions": 1150000,
+     "delivered_impressions": 1149812,
+     "delivery_pct": 100.0,
+     "clicks": 1180,
+     "ctr_pct": 0.103,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 55.0,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.67,
+     "budget_eur": 6900.0,
+     "dsp_spend_eur": 7049.43,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 1149812,
+     "billable_eur": 6898.87,
+     "dsp_impressions": 1174907,
+     "gap_pct": 2.18,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false
+    },
+    {
+     "campaign_id": "C005",
+     "advertiser": "Lumen Streaming",
+     "line_id": "L022",
+     "format": "Native",
+     "start_date": "2026-10-18",
+     "end_date": "2026-11-06",
+     "booked_impressions": 1300000,
+     "delivered_impressions": 1301503,
+     "delivery_pct": 100.1,
+     "clicks": 3196,
+     "ctr_pct": 0.246,
+     "ctr_target_pct": 0.25,
+     "viewability_pct": 70.8,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 1.46,
+     "budget_eur": 11700.0,
+     "dsp_spend_eur": 12097.81,
+     "ecpm_eur": 9.0,
+     "billable_impressions": 1300000,
+     "billable_eur": 11700.0,
+     "dsp_impressions": 1344200,
+     "gap_pct": 3.28,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false
+    },
+    {
+     "campaign_id": "C005",
+     "advertiser": "Lumen Streaming",
+     "line_id": "L023",
+     "format": "Video",
+     "start_date": "2026-10-18",
+     "end_date": "2026-11-06",
+     "booked_impressions": 350000,
+     "delivered_impressions": 346202,
+     "delivery_pct": 98.9,
+     "clicks": 2112,
+     "ctr_pct": 0.61,
+     "ctr_target_pct": 0.6,
+     "viewability_pct": 77.5,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.9,
+     "budget_eur": 6300.0,
+     "dsp_spend_eur": 6472.43,
+     "ecpm_eur": 18.0,
+     "billable_impressions": 346202,
+     "billable_eur": 6231.64,
+     "dsp_impressions": 359579,
+     "gap_pct": 3.86,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false
+    },
+    {
+     "campaign_id": "C005",
+     "advertiser": "Lumen Streaming",
+     "line_id": "L024",
+     "format": "Native",
+     "start_date": "2026-10-18",
+     "end_date": "2026-11-06",
+     "booked_impressions": 750000,
+     "delivered_impressions": 752052,
+     "delivery_pct": 100.3,
+     "clicks": 1845,
+     "ctr_pct": 0.245,
+     "ctr_target_pct": 0.25,
+     "viewability_pct": 72.1,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.36,
+     "budget_eur": 6750.0,
+     "dsp_spend_eur": 7026.06,
+     "ecpm_eur": 9.0,
+     "billable_impressions": 750000,
+     "billable_eur": 6750.0,
+     "dsp_impressions": 780675,
+     "gap_pct": 3.81,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false
+    },
+    {
+     "campaign_id": "C005",
+     "advertiser": "Lumen Streaming",
+     "line_id": "L025",
+     "format": "Display",
+     "start_date": "2026-10-18",
+     "end_date": "2026-11-06",
+     "booked_impressions": 1200000,
+     "delivered_impressions": 1179273,
+     "delivery_pct": 98.3,
+     "clicks": 1180,
+     "ctr_pct": 0.1,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 55.3,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.37,
+     "budget_eur": 7200.0,
+     "dsp_spend_eur": 0.0,
+     "ecpm_eur": null,
+     "billable_impressions": 1179273,
+     "billable_eur": 7075.64,
+     "dsp_impressions": 0,
+     "gap_pct": -100.0,
+     "gap_label": "Investigate",
+     "missing_in_dsp": true,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": null,
+     "underdelivered": false,
+     "high_ivt": false
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-10-18",
+     "ad_server": 194798,
+     "dsp": 147942
+    },
+    {
+     "date": "2026-10-19",
+     "ad_server": 244755,
+     "dsp": 181873
+    },
+    {
+     "date": "2026-10-20",
+     "ad_server": 258370,
+     "dsp": 201156
+    },
+    {
+     "date": "2026-10-21",
+     "ad_server": 262510,
+     "dsp": 212681
+    },
+    {
+     "date": "2026-10-22",
+     "ad_server": 240261,
+     "dsp": 186494
+    },
+    {
+     "date": "2026-10-23",
+     "ad_server": 244175,
+     "dsp": 190644
+    },
+    {
+     "date": "2026-10-24",
+     "ad_server": 200644,
+     "dsp": 158246
+    },
+    {
+     "date": "2026-10-25",
+     "ad_server": 193654,
+     "dsp": 144974
+    },
+    {
+     "date": "2026-10-26",
+     "ad_server": 252578,
+     "dsp": 188779
+    },
+    {
+     "date": "2026-10-27",
+     "ad_server": 284432,
+     "dsp": 220350
+    },
+    {
+     "date": "2026-10-28",
+     "ad_server": 245271,
+     "dsp": 194698
+    },
+    {
+     "date": "2026-10-29",
+     "ad_server": 265374,
+     "dsp": 204970
+    },
+    {
+     "date": "2026-10-30",
+     "ad_server": 243143,
+     "dsp": 190346
+    },
+    {
+     "date": "2026-10-31",
+     "ad_server": 193349,
+     "dsp": 153232
+    },
+    {
+     "date": "2026-11-01",
+     "ad_server": 175694,
+     "dsp": 130948
+    },
+    {
+     "date": "2026-11-02",
+     "ad_server": 233479,
+     "dsp": 172894
+    },
+    {
+     "date": "2026-11-03",
+     "ad_server": 272595,
+     "dsp": 207824
+    },
+    {
+     "date": "2026-11-04",
+     "ad_server": 249997,
+     "dsp": 187136
+    },
+    {
+     "date": "2026-11-05",
+     "ad_server": 244933,
+     "dsp": 199500
+    },
+    {
+     "date": "2026-11-06",
+     "ad_server": 228830,
+     "dsp": 184674
+    }
+   ],
+   "pdf": "docs/sample/C005_wrap_report.pdf"
+  },
+  {
+   "campaign_id": "C006",
+   "advertiser": "Brise Home",
+   "start_date": "2026-10-06",
+   "end_date": "2026-10-30",
+   "line_items": 5,
+   "booked_impressions": 5400000,
+   "delivered_impressions": 5405794,
+   "delivery_pct": 100.1,
+   "ctr_pct": 0.182,
+   "budget_eur": 41100.0,
+   "dsp_spend_eur": 43705.07,
+   "billable_eur": 40881.92,
+   "lines_to_investigate": 1,
+   "lines_to_review": 0,
+   "lines_missing_in_dsp": 0,
+   "lines_date_shifted": 0,
+   "lines_underdelivered": 0,
+   "lines_high_ivt": 0,
+   "summary": [
+    "The campaign delivered 5,405,794 of 5,400,000 booked impressions (100.1%) across 5 line items, with a CTR of 0.18%.",
+    "0 of 5 line items met the 70% viewability target.",
+    "Media spend in the DSP was \u20ac43,705 against a budget of \u20ac41,100. Billable value, based on ad server counts capped at booked volume, is \u20ac40,882.",
+    "1 item needs follow-up before invoicing (see the action list)."
+   ],
+   "actions": [
+    {
+     "priority": 1,
+     "line_id": "L028",
+     "flag": "Discrepancy: investigate",
+     "detail": "L028 (Native): DSP counted +13.7% vs the ad server.",
+     "action": "Raise with the DSP / vendor before billing."
+    }
+   ],
+   "lines": [
+    {
+     "campaign_id": "C006",
+     "advertiser": "Brise Home",
+     "line_id": "L026",
+     "format": "Native",
+     "start_date": "2026-10-06",
+     "end_date": "2026-10-30",
+     "booked_impressions": 750000,
+     "delivered_impressions": 739475,
+     "delivery_pct": 98.6,
+     "clicks": 1904,
+     "ctr_pct": 0.257,
+     "ctr_target_pct": 0.25,
+     "viewability_pct": 60.5,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.95,
+     "budget_eur": 6750.0,
+     "dsp_spend_eur": 6906.51,
+     "ecpm_eur": 9.0,
+     "billable_impressions": 739475,
+     "billable_eur": 6655.27,
+     "dsp_impressions": 767391,
+     "gap_pct": 3.78,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false
+    },
+    {
+     "campaign_id": "C006",
+     "advertiser": "Brise Home",
+     "line_id": "L027",
+     "format": "Native",
+     "start_date": "2026-10-06",
+     "end_date": "2026-10-30",
+     "booked_impressions": 850000,
+     "delivered_impressions": 840346,
+     "delivery_pct": 98.9,
+     "clicks": 2183,
+     "ctr_pct": 0.26,
+     "ctr_target_pct": 0.25,
+     "viewability_pct": 66.2,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.52,
+     "budget_eur": 7650.0,
+     "dsp_spend_eur": 7801.81,
+     "ecpm_eur": 9.0,
+     "billable_impressions": 840346,
+     "billable_eur": 7563.11,
+     "dsp_impressions": 866870,
+     "gap_pct": 3.16,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false
+    },
+    {
+     "campaign_id": "C006",
+     "advertiser": "Brise Home",
+     "line_id": "L028",
+     "format": "Native",
+     "start_date": "2026-10-06",
+     "end_date": "2026-10-30",
+     "booked_impressions": 1300000,
+     "delivered_impressions": 1317551,
+     "delivery_pct": 101.4,
+     "clicks": 3250,
+     "ctr_pct": 0.247,
+     "ctr_target_pct": 0.25,
+     "viewability_pct": 61.8,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.71,
+     "budget_eur": 11700.0,
+     "dsp_spend_eur": 13481.14,
+     "ecpm_eur": 9.0,
+     "billable_impressions": 1300000,
+     "billable_eur": 11700.0,
+     "dsp_impressions": 1497902,
+     "gap_pct": 13.69,
+     "gap_label": "Investigate",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false
+    },
+    {
+     "campaign_id": "C006",
+     "advertiser": "Brise Home",
+     "line_id": "L029",
+     "format": "Display",
+     "start_date": "2026-10-06",
+     "end_date": "2026-10-30",
+     "booked_impressions": 1300000,
+     "delivered_impressions": 1314498,
+     "delivery_pct": 101.1,
+     "clicks": 1339,
+     "ctr_pct": 0.102,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 67.7,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 1.4,
+     "budget_eur": 7800.0,
+     "dsp_spend_eur": 8083.23,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 1300000,
+     "billable_eur": 7800.0,
+     "dsp_impressions": 1347200,
+     "gap_pct": 2.49,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false
+    },
+    {
+     "campaign_id": "C006",
+     "advertiser": "Brise Home",
+     "line_id": "L030",
+     "format": "Display",
+     "start_date": "2026-10-06",
+     "end_date": "2026-10-30",
+     "booked_impressions": 1200000,
+     "delivered_impressions": 1193924,
+     "delivery_pct": 99.5,
+     "clicks": 1174,
+     "ctr_pct": 0.098,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 69.0,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 1.35,
+     "budget_eur": 7200.0,
+     "dsp_spend_eur": 7432.38,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 1193924,
+     "billable_eur": 7163.54,
+     "dsp_impressions": 1238732,
+     "gap_pct": 3.75,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-10-06",
+     "ad_server": 235898,
+     "dsp": 248926
+    },
+    {
+     "date": "2026-10-07",
+     "ad_server": 230264,
+     "dsp": 243822
+    },
+    {
+     "date": "2026-10-08",
+     "ad_server": 218781,
+     "dsp": 230595
+    },
+    {
+     "date": "2026-10-09",
+     "ad_server": 214687,
+     "dsp": 226486
+    },
+    {
+     "date": "2026-10-10",
+     "ad_server": 173336,
+     "dsp": 183722
+    },
+    {
+     "date": "2026-10-11",
+     "ad_server": 176108,
+     "dsp": 186676
+    },
+    {
+     "date": "2026-10-12",
+     "ad_server": 242861,
+     "dsp": 257253
+    },
+    {
+     "date": "2026-10-13",
+     "ad_server": 253748,
+     "dsp": 269400
+    },
+    {
+     "date": "2026-10-14",
+     "ad_server": 236533,
+     "dsp": 249388
+    },
+    {
+     "date": "2026-10-15",
+     "ad_server": 220831,
+     "dsp": 233517
+    },
+    {
+     "date": "2026-10-16",
+     "ad_server": 210802,
+     "dsp": 222433
+    },
+    {
+     "date": "2026-10-17",
+     "ad_server": 164723,
+     "dsp": 173909
+    },
+    {
+     "date": "2026-10-18",
+     "ad_server": 165451,
+     "dsp": 175165
+    },
+    {
+     "date": "2026-10-19",
+     "ad_server": 225670,
+     "dsp": 239900
+    },
+    {
+     "date": "2026-10-20",
+     "ad_server": 233573,
+     "dsp": 247241
+    },
+    {
+     "date": "2026-10-21",
+     "ad_server": 241696,
+     "dsp": 255486
+    },
+    {
+     "date": "2026-10-22",
+     "ad_server": 234943,
+     "dsp": 249545
+    },
+    {
+     "date": "2026-10-23",
+     "ad_server": 211485,
+     "dsp": 224159
+    },
+    {
+     "date": "2026-10-24",
+     "ad_server": 179726,
+     "dsp": 190193
+    },
+    {
+     "date": "2026-10-25",
+     "ad_server": 176487,
+     "dsp": 186998
+    },
+    {
+     "date": "2026-10-26",
+     "ad_server": 230774,
+     "dsp": 243690
+    },
+    {
+     "date": "2026-10-27",
+     "ad_server": 245946,
+     "dsp": 260628
+    },
+    {
+     "date": "2026-10-28",
+     "ad_server": 242709,
+     "dsp": 257051
+    },
+    {
+     "date": "2026-10-29",
+     "ad_server": 231281,
+     "dsp": 242964
+    },
+    {
+     "date": "2026-10-30",
+     "ad_server": 207481,
+     "dsp": 218948
+    }
+   ],
+   "pdf": "docs/sample/C006_wrap_report.pdf"
+  }
+ ],
+ "unknown_ids": [
+  {
+   "source": "dsp",
+   "unknown_id": "DSP-50169",
+   "rows": 20,
+   "impressions": 1210493,
+   "spend_eur": 7262.95
+  }
+ ]
+}
