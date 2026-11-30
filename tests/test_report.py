@@ -36,8 +36,9 @@ def test_json_export_has_every_campaign_and_line(con):
     from wrap import export
 
     data = export.build(con, pipeline.load_config())
-    assert len(data["campaigns"]) == 6
-    assert sum(len(c["lines"]) for c in data["campaigns"]) == 30
+    sample = [c for c in data["campaigns"] if not c["closeout"]]
+    assert len(sample) == 6
+    assert sum(len(c["lines"]) for c in sample) == 30
     assert all(c["daily"] and c["summary"] for c in data["campaigns"])
     lines = [line for c in data["campaigns"] for line in c["lines"]]
     assert all(line["daily"] for line in lines)

@@ -25,6 +25,7 @@ This project automates both steps on synthetic data.
 - **Calculates KPIs and billing:** delivery, CTR, viewability, IVT, DSP spend, eCPM, and billable value (ad server count capped at booked volume).
 - **Writes a 2-page PDF per campaign:** KPI tiles, a written summary, a prioritised action list, a daily delivery chart, line results and the discrepancy check.
 - **Writes an Excel discrepancy log** for the ops team, with sheets for flags, all lines and unknown IDs.
+- **Adds a weekly close-out.** Every Monday a GitHub Action adds one newly ended synthetic campaign, runs it through the same checks, writes its PDF and updates the dashboard data, the way an ops team closes out campaigns as they finish. Finished reports never change; the newest 12 are kept in [docs/closeouts/](docs/closeouts). Commits come from `github-actions[bot]`.
 
 The written summary comes from rules and sentence templates, not AI, so every sentence is based on a number in the data.
 
@@ -55,9 +56,10 @@ python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
 python -m wrap run       # pipeline + reports -> reports/
-python -m pytest -q      # 16 tests
+python -m pytest -q      # tests
 python -m wrap generate  # rebuild the synthetic data (same seed, same files)
 python -m wrap export    # write web_data/wrap.json for the dashboard
+python -m wrap closeout  # add the synthetic campaign that ended last Sunday
 ```
 
 ## How it works
@@ -85,9 +87,11 @@ The gap is `(DSP − ad server) ÷ ad server`. The date-shift check compares eac
 ```
 config.toml          thresholds and billing settings
 data/                synthetic input CSVs + answer key
+data/closeouts/      inputs for the weekly close-outs
 sql/                 the pipeline, one step per file
 wrap/
   generate.py        synthetic data generator
+  rolling.py         weekly close-outs (one new campaign per week)
   pipeline.py        loads CSVs, runs sql/ in order
   narrative.py       rule-based summary and action list
   charts.py          matplotlib charts (2x PNG)

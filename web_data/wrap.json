@@ -1,5 +1,5 @@
 {
- "note": "Synthetic data for a portfolio project. No real campaigns, advertisers or clients.",
+ "note": "Synthetic data for a portfolio project. No real campaigns, advertisers or clients. Campaigns marked closeout are added weekly by an automated job.",
  "thresholds": {
   "review_pct": 5.0,
   "investigate_pct": 10.0,
@@ -26,6 +26,7 @@
    "lines_date_shifted": 0,
    "lines_underdelivered": 1,
    "lines_high_ivt": 0,
+   "closeout": false,
    "summary": [
     "The campaign delivered 5,471,395 of 5,600,000 booked impressions (97.7%) across 5 line items, with a CTR of 0.24%.",
     "1 of 5 line items met the 70% viewability target.",
@@ -686,6 +687,7 @@
    "lines_date_shifted": 5,
    "lines_underdelivered": 0,
    "lines_high_ivt": 0,
+   "closeout": false,
    "summary": [
     "The campaign delivered 3,349,396 of 3,300,000 booked impressions (101.5%) across 5 line items, with a CTR of 0.33%.",
     "3 of 5 line items met the 70% viewability target.",
@@ -1676,6 +1678,7 @@
    "lines_date_shifted": 0,
    "lines_underdelivered": 0,
    "lines_high_ivt": 1,
+   "closeout": false,
    "summary": [
     "The campaign delivered 3,776,504 of 3,750,000 booked impressions (100.7%) across 5 line items, with a CTR of 0.10%.",
     "0 of 5 line items met the 70% viewability target.",
@@ -2486,6 +2489,7 @@
    "lines_date_shifted": 0,
    "lines_underdelivered": 0,
    "lines_high_ivt": 0,
+   "closeout": false,
    "summary": [
     "The campaign delivered 5,564,484 of 5,500,000 booked impressions (101.2%) across 5 line items, with a CTR of 0.44%.",
     "3 of 5 line items met the 70% viewability target.",
@@ -3386,6 +3390,7 @@
    "lines_date_shifted": 0,
    "lines_underdelivered": 0,
    "lines_high_ivt": 0,
+   "closeout": false,
    "summary": [
     "The campaign delivered 4,728,842 of 4,750,000 booked impressions (99.6%) across 5 line items, with a CTR of 0.20%.",
     "3 of 5 line items met the 70% viewability target.",
@@ -4196,6 +4201,7 @@
    "lines_date_shifted": 0,
    "lines_underdelivered": 0,
    "lines_high_ivt": 0,
+   "closeout": false,
    "summary": [
     "The campaign delivered 5,405,794 of 5,400,000 booked impressions (100.1%) across 5 line items, with a CTR of 0.18%.",
     "0 of 5 line items met the 70% viewability target.",
@@ -5136,6 +5142,2739 @@
     }
    ],
    "pdf": "docs/sample/C006_wrap_report.pdf"
+  },
+  {
+   "campaign_id": "W2026-48",
+   "advertiser": "Fleet Fitness",
+   "start_date": "2026-11-06",
+   "end_date": "2026-11-29",
+   "line_items": 5,
+   "booked_impressions": 3700000,
+   "delivered_impressions": 3701053,
+   "delivery_pct": 100.0,
+   "ctr_pct": 0.33,
+   "budget_eur": 42000.0,
+   "dsp_spend_eur": 43644.42,
+   "billable_eur": 41743.3,
+   "lines_to_investigate": 0,
+   "lines_to_review": 1,
+   "lines_missing_in_dsp": 0,
+   "lines_date_shifted": 0,
+   "lines_underdelivered": 0,
+   "lines_high_ivt": 0,
+   "closeout": true,
+   "summary": [
+    "The campaign delivered 3,701,053 of 3,700,000 booked impressions (100.0%) across 5 line items, with a CTR of 0.33%.",
+    "2 of 5 line items met the 70% viewability target.",
+    "Media spend in the DSP was \u20ac43,644 against a budget of \u20ac42,000. Billable value, based on ad server counts capped at booked volume, is \u20ac41,743.",
+    "1 item needs follow-up before invoicing (see the action list)."
+   ],
+   "actions": [
+    {
+     "priority": 2,
+     "line_id": "W2026-48-L3",
+     "flag": "Discrepancy: review",
+     "detail": "W2026-48-L3 (Display): DSP counted +7.7% vs the ad server.",
+     "action": "Check tags and setup; note it in the client report."
+    }
+   ],
+   "lines": [
+    {
+     "campaign_id": "W2026-48",
+     "advertiser": "Fleet Fitness",
+     "line_id": "W2026-48-L1",
+     "format": "Display",
+     "start_date": "2026-11-06",
+     "end_date": "2026-11-29",
+     "booked_impressions": 300000,
+     "delivered_impressions": 308800,
+     "delivery_pct": 102.9,
+     "clicks": 320,
+     "ctr_pct": 0.104,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 69.5,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.76,
+     "budget_eur": 1800.0,
+     "dsp_spend_eur": 1899.48,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 300000,
+     "billable_eur": 1800.0,
+     "dsp_impressions": 316577,
+     "gap_pct": 2.52,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 2.5,
+     "shifted_day_error_pct": 15.7,
+     "daily": [
+      {
+       "date": "2026-11-06",
+       "ad_server": 14760,
+       "dsp": 15121
+      },
+      {
+       "date": "2026-11-07",
+       "ad_server": 9399,
+       "dsp": 9568
+      },
+      {
+       "date": "2026-11-08",
+       "ad_server": 9221,
+       "dsp": 9386
+      },
+      {
+       "date": "2026-11-09",
+       "ad_server": 14504,
+       "dsp": 14928
+      },
+      {
+       "date": "2026-11-10",
+       "ad_server": 14095,
+       "dsp": 14412
+      },
+      {
+       "date": "2026-11-11",
+       "ad_server": 16354,
+       "dsp": 16771
+      },
+      {
+       "date": "2026-11-12",
+       "ad_server": 14363,
+       "dsp": 14626
+      },
+      {
+       "date": "2026-11-13",
+       "ad_server": 14468,
+       "dsp": 14781
+      },
+      {
+       "date": "2026-11-14",
+       "ad_server": 9724,
+       "dsp": 9885
+      },
+      {
+       "date": "2026-11-15",
+       "ad_server": 10365,
+       "dsp": 10609
+      },
+      {
+       "date": "2026-11-16",
+       "ad_server": 15268,
+       "dsp": 15676
+      },
+      {
+       "date": "2026-11-17",
+       "ad_server": 13341,
+       "dsp": 13747
+      },
+      {
+       "date": "2026-11-18",
+       "ad_server": 12527,
+       "dsp": 12857
+      },
+      {
+       "date": "2026-11-19",
+       "ad_server": 12610,
+       "dsp": 12914
+      },
+      {
+       "date": "2026-11-20",
+       "ad_server": 13345,
+       "dsp": 13761
+      },
+      {
+       "date": "2026-11-21",
+       "ad_server": 11935,
+       "dsp": 12229
+      },
+      {
+       "date": "2026-11-22",
+       "ad_server": 9777,
+       "dsp": 10061
+      },
+      {
+       "date": "2026-11-23",
+       "ad_server": 13646,
+       "dsp": 14039
+      },
+      {
+       "date": "2026-11-24",
+       "ad_server": 15328,
+       "dsp": 15808
+      },
+      {
+       "date": "2026-11-25",
+       "ad_server": 15151,
+       "dsp": 15596
+      },
+      {
+       "date": "2026-11-26",
+       "ad_server": 14159,
+       "dsp": 14572
+      },
+      {
+       "date": "2026-11-27",
+       "ad_server": 12173,
+       "dsp": 12375
+      },
+      {
+       "date": "2026-11-28",
+       "ad_server": 11237,
+       "dsp": 11547
+      },
+      {
+       "date": "2026-11-29",
+       "ad_server": 11050,
+       "dsp": 11308
+      }
+     ]
+    },
+    {
+     "campaign_id": "W2026-48",
+     "advertiser": "Fleet Fitness",
+     "line_id": "W2026-48-L2",
+     "format": "Video",
+     "start_date": "2026-11-06",
+     "end_date": "2026-11-29",
+     "booked_impressions": 350000,
+     "delivered_impressions": 347150,
+     "delivery_pct": 99.2,
+     "clicks": 2015,
+     "ctr_pct": 0.58,
+     "ctr_target_pct": 0.6,
+     "viewability_pct": 73.2,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.65,
+     "budget_eur": 6300.0,
+     "dsp_spend_eur": 6380.32,
+     "ecpm_eur": 18.0,
+     "billable_impressions": 347150,
+     "billable_eur": 6248.7,
+     "dsp_impressions": 354463,
+     "gap_pct": 2.11,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 2.1,
+     "shifted_day_error_pct": 14.1,
+     "daily": [
+      {
+       "date": "2026-11-06",
+       "ad_server": 16609,
+       "dsp": 16956
+      },
+      {
+       "date": "2026-11-07",
+       "ad_server": 13260,
+       "dsp": 13629
+      },
+      {
+       "date": "2026-11-08",
+       "ad_server": 10811,
+       "dsp": 11038
+      },
+      {
+       "date": "2026-11-09",
+       "ad_server": 15412,
+       "dsp": 15828
+      },
+      {
+       "date": "2026-11-10",
+       "ad_server": 16467,
+       "dsp": 16853
+      },
+      {
+       "date": "2026-11-11",
+       "ad_server": 18016,
+       "dsp": 18250
+      },
+      {
+       "date": "2026-11-12",
+       "ad_server": 15944,
+       "dsp": 16204
+      },
+      {
+       "date": "2026-11-13",
+       "ad_server": 12570,
+       "dsp": 12922
+      },
+      {
+       "date": "2026-11-14",
+       "ad_server": 10375,
+       "dsp": 10672
+      },
+      {
+       "date": "2026-11-15",
+       "ad_server": 13397,
+       "dsp": 13745
+      },
+      {
+       "date": "2026-11-16",
+       "ad_server": 14599,
+       "dsp": 14963
+      },
+      {
+       "date": "2026-11-17",
+       "ad_server": 15251,
+       "dsp": 15562
+      },
+      {
+       "date": "2026-11-18",
+       "ad_server": 17443,
+       "dsp": 17688
+      },
+      {
+       "date": "2026-11-19",
+       "ad_server": 16760,
+       "dsp": 17149
+      },
+      {
+       "date": "2026-11-20",
+       "ad_server": 13192,
+       "dsp": 13542
+      },
+      {
+       "date": "2026-11-21",
+       "ad_server": 11251,
+       "dsp": 11456
+      },
+      {
+       "date": "2026-11-22",
+       "ad_server": 12321,
+       "dsp": 12552
+      },
+      {
+       "date": "2026-11-23",
+       "ad_server": 17459,
+       "dsp": 17737
+      },
+      {
+       "date": "2026-11-24",
+       "ad_server": 17693,
+       "dsp": 18074
+      },
+      {
+       "date": "2026-11-25",
+       "ad_server": 15254,
+       "dsp": 15613
+      },
+      {
+       "date": "2026-11-26",
+       "ad_server": 13404,
+       "dsp": 13594
+      },
+      {
+       "date": "2026-11-27",
+       "ad_server": 13703,
+       "dsp": 13943
+      },
+      {
+       "date": "2026-11-28",
+       "ad_server": 13222,
+       "dsp": 13498
+      },
+      {
+       "date": "2026-11-29",
+       "ad_server": 12737,
+       "dsp": 12995
+      }
+     ]
+    },
+    {
+     "campaign_id": "W2026-48",
+     "advertiser": "Fleet Fitness",
+     "line_id": "W2026-48-L3",
+     "format": "Display",
+     "start_date": "2026-11-06",
+     "end_date": "2026-11-29",
+     "booked_impressions": 1450000,
+     "delivered_impressions": 1450796,
+     "delivery_pct": 100.1,
+     "clicks": 1459,
+     "ctr_pct": 0.101,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 55.4,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.32,
+     "budget_eur": 8700.0,
+     "dsp_spend_eur": 9373.69,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 1450000,
+     "billable_eur": 8700.0,
+     "dsp_impressions": 1562280,
+     "gap_pct": 7.68,
+     "gap_label": "Review",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 7.7,
+     "shifted_day_error_pct": 16.0,
+     "daily": [
+      {
+       "date": "2026-11-06",
+       "ad_server": 61891,
+       "dsp": 66678
+      },
+      {
+       "date": "2026-11-07",
+       "ad_server": 55710,
+       "dsp": 60297
+      },
+      {
+       "date": "2026-11-08",
+       "ad_server": 56052,
+       "dsp": 60642
+      },
+      {
+       "date": "2026-11-09",
+       "ad_server": 65479,
+       "dsp": 70172
+      },
+      {
+       "date": "2026-11-10",
+       "ad_server": 72440,
+       "dsp": 77761
+      },
+      {
+       "date": "2026-11-11",
+       "ad_server": 61769,
+       "dsp": 66805
+      },
+      {
+       "date": "2026-11-12",
+       "ad_server": 68577,
+       "dsp": 73461
+      },
+      {
+       "date": "2026-11-13",
+       "ad_server": 60906,
+       "dsp": 65256
+      },
+      {
+       "date": "2026-11-14",
+       "ad_server": 51052,
+       "dsp": 54722
+      },
+      {
+       "date": "2026-11-15",
+       "ad_server": 43115,
+       "dsp": 46453
+      },
+      {
+       "date": "2026-11-16",
+       "ad_server": 72468,
+       "dsp": 78153
+      },
+      {
+       "date": "2026-11-17",
+       "ad_server": 66719,
+       "dsp": 71935
+      },
+      {
+       "date": "2026-11-18",
+       "ad_server": 65887,
+       "dsp": 70918
+      },
+      {
+       "date": "2026-11-19",
+       "ad_server": 58874,
+       "dsp": 63753
+      },
+      {
+       "date": "2026-11-20",
+       "ad_server": 57098,
+       "dsp": 61754
+      },
+      {
+       "date": "2026-11-21",
+       "ad_server": 45304,
+       "dsp": 48674
+      },
+      {
+       "date": "2026-11-22",
+       "ad_server": 43649,
+       "dsp": 47233
+      },
+      {
+       "date": "2026-11-23",
+       "ad_server": 65308,
+       "dsp": 69717
+      },
+      {
+       "date": "2026-11-24",
+       "ad_server": 70480,
+       "dsp": 76232
+      },
+      {
+       "date": "2026-11-25",
+       "ad_server": 73654,
+       "dsp": 78990
+      },
+      {
+       "date": "2026-11-26",
+       "ad_server": 65652,
+       "dsp": 71083
+      },
+      {
+       "date": "2026-11-27",
+       "ad_server": 60570,
+       "dsp": 64799
+      },
+      {
+       "date": "2026-11-28",
+       "ad_server": 53843,
+       "dsp": 58176
+      },
+      {
+       "date": "2026-11-29",
+       "ad_server": 54299,
+       "dsp": 58616
+      }
+     ]
+    },
+    {
+     "campaign_id": "W2026-48",
+     "advertiser": "Fleet Fitness",
+     "line_id": "W2026-48-L4",
+     "format": "Display",
+     "start_date": "2026-11-06",
+     "end_date": "2026-11-29",
+     "booked_impressions": 300000,
+     "delivered_impressions": 305718,
+     "delivery_pct": 101.9,
+     "clicks": 312,
+     "ctr_pct": 0.102,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 60.3,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.83,
+     "budget_eur": 1800.0,
+     "dsp_spend_eur": 1891.58,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 300000,
+     "billable_eur": 1800.0,
+     "dsp_impressions": 315259,
+     "gap_pct": 3.12,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 3.1,
+     "shifted_day_error_pct": 16.4,
+     "daily": [
+      {
+       "date": "2026-11-06",
+       "ad_server": 13471,
+       "dsp": 13888
+      },
+      {
+       "date": "2026-11-07",
+       "ad_server": 11322,
+       "dsp": 11751
+      },
+      {
+       "date": "2026-11-08",
+       "ad_server": 9212,
+       "dsp": 9532
+      },
+      {
+       "date": "2026-11-09",
+       "ad_server": 14852,
+       "dsp": 15222
+      },
+      {
+       "date": "2026-11-10",
+       "ad_server": 14217,
+       "dsp": 14676
+      },
+      {
+       "date": "2026-11-11",
+       "ad_server": 12992,
+       "dsp": 13427
+      },
+      {
+       "date": "2026-11-12",
+       "ad_server": 13162,
+       "dsp": 13506
+      },
+      {
+       "date": "2026-11-13",
+       "ad_server": 12003,
+       "dsp": 12305
+      },
+      {
+       "date": "2026-11-14",
+       "ad_server": 10942,
+       "dsp": 11280
+      },
+      {
+       "date": "2026-11-15",
+       "ad_server": 9511,
+       "dsp": 9752
+      },
+      {
+       "date": "2026-11-16",
+       "ad_server": 13568,
+       "dsp": 13886
+      },
+      {
+       "date": "2026-11-17",
+       "ad_server": 14507,
+       "dsp": 15039
+      },
+      {
+       "date": "2026-11-18",
+       "ad_server": 16275,
+       "dsp": 16876
+      },
+      {
+       "date": "2026-11-19",
+       "ad_server": 13136,
+       "dsp": 13605
+      },
+      {
+       "date": "2026-11-20",
+       "ad_server": 14510,
+       "dsp": 14983
+      },
+      {
+       "date": "2026-11-21",
+       "ad_server": 11096,
+       "dsp": 11512
+      },
+      {
+       "date": "2026-11-22",
+       "ad_server": 9256,
+       "dsp": 9494
+      },
+      {
+       "date": "2026-11-23",
+       "ad_server": 13138,
+       "dsp": 13581
+      },
+      {
+       "date": "2026-11-24",
+       "ad_server": 13850,
+       "dsp": 14207
+      },
+      {
+       "date": "2026-11-25",
+       "ad_server": 15669,
+       "dsp": 16111
+      },
+      {
+       "date": "2026-11-26",
+       "ad_server": 15774,
+       "dsp": 16313
+      },
+      {
+       "date": "2026-11-27",
+       "ad_server": 11251,
+       "dsp": 11671
+      },
+      {
+       "date": "2026-11-28",
+       "ad_server": 10268,
+       "dsp": 10556
+      },
+      {
+       "date": "2026-11-29",
+       "ad_server": 11736,
+       "dsp": 12086
+      }
+     ]
+    },
+    {
+     "campaign_id": "W2026-48",
+     "advertiser": "Fleet Fitness",
+     "line_id": "W2026-48-L5",
+     "format": "Video",
+     "start_date": "2026-11-06",
+     "end_date": "2026-11-29",
+     "booked_impressions": 1300000,
+     "delivered_impressions": 1288589,
+     "delivery_pct": 99.1,
+     "clicks": 8120,
+     "ctr_pct": 0.63,
+     "ctr_target_pct": 0.6,
+     "viewability_pct": 75.0,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 1.47,
+     "budget_eur": 23400.0,
+     "dsp_spend_eur": 24099.35,
+     "ecpm_eur": 18.0,
+     "billable_impressions": 1288589,
+     "billable_eur": 23194.6,
+     "dsp_impressions": 1338852,
+     "gap_pct": 3.9,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 3.9,
+     "shifted_day_error_pct": 17.1,
+     "daily": [
+      {
+       "date": "2026-11-06",
+       "ad_server": 49520,
+       "dsp": 51783
+      },
+      {
+       "date": "2026-11-07",
+       "ad_server": 42495,
+       "dsp": 43927
+      },
+      {
+       "date": "2026-11-08",
+       "ad_server": 43319,
+       "dsp": 45115
+      },
+      {
+       "date": "2026-11-09",
+       "ad_server": 60371,
+       "dsp": 62398
+      },
+      {
+       "date": "2026-11-10",
+       "ad_server": 63331,
+       "dsp": 65614
+      },
+      {
+       "date": "2026-11-11",
+       "ad_server": 71125,
+       "dsp": 73726
+      },
+      {
+       "date": "2026-11-12",
+       "ad_server": 57590,
+       "dsp": 59689
+      },
+      {
+       "date": "2026-11-13",
+       "ad_server": 62757,
+       "dsp": 65042
+      },
+      {
+       "date": "2026-11-14",
+       "ad_server": 43762,
+       "dsp": 45657
+      },
+      {
+       "date": "2026-11-15",
+       "ad_server": 38905,
+       "dsp": 40707
+      },
+      {
+       "date": "2026-11-16",
+       "ad_server": 54926,
+       "dsp": 56994
+      },
+      {
+       "date": "2026-11-17",
+       "ad_server": 64730,
+       "dsp": 66853
+      },
+      {
+       "date": "2026-11-18",
+       "ad_server": 63725,
+       "dsp": 66587
+      },
+      {
+       "date": "2026-11-19",
+       "ad_server": 61867,
+       "dsp": 64372
+      },
+      {
+       "date": "2026-11-20",
+       "ad_server": 52690,
+       "dsp": 54702
+      },
+      {
+       "date": "2026-11-21",
+       "ad_server": 42833,
+       "dsp": 44166
+      },
+      {
+       "date": "2026-11-22",
+       "ad_server": 39207,
+       "dsp": 41027
+      },
+      {
+       "date": "2026-11-23",
+       "ad_server": 52402,
+       "dsp": 54458
+      },
+      {
+       "date": "2026-11-24",
+       "ad_server": 68066,
+       "dsp": 71130
+      },
+      {
+       "date": "2026-11-25",
+       "ad_server": 55794,
+       "dsp": 58289
+      },
+      {
+       "date": "2026-11-26",
+       "ad_server": 51009,
+       "dsp": 52776
+      },
+      {
+       "date": "2026-11-27",
+       "ad_server": 58987,
+       "dsp": 61431
+      },
+      {
+       "date": "2026-11-28",
+       "ad_server": 42746,
+       "dsp": 44283
+      },
+      {
+       "date": "2026-11-29",
+       "ad_server": 46432,
+       "dsp": 48126
+      }
+     ]
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-11-06",
+     "ad_server": 156251,
+     "dsp": 164426
+    },
+    {
+     "date": "2026-11-07",
+     "ad_server": 132186,
+     "dsp": 139172
+    },
+    {
+     "date": "2026-11-08",
+     "ad_server": 128615,
+     "dsp": 135713
+    },
+    {
+     "date": "2026-11-09",
+     "ad_server": 170618,
+     "dsp": 178548
+    },
+    {
+     "date": "2026-11-10",
+     "ad_server": 180550,
+     "dsp": 189316
+    },
+    {
+     "date": "2026-11-11",
+     "ad_server": 180256,
+     "dsp": 188979
+    },
+    {
+     "date": "2026-11-12",
+     "ad_server": 169636,
+     "dsp": 177486
+    },
+    {
+     "date": "2026-11-13",
+     "ad_server": 162704,
+     "dsp": 170306
+    },
+    {
+     "date": "2026-11-14",
+     "ad_server": 125855,
+     "dsp": 132216
+    },
+    {
+     "date": "2026-11-15",
+     "ad_server": 115293,
+     "dsp": 121266
+    },
+    {
+     "date": "2026-11-16",
+     "ad_server": 170829,
+     "dsp": 179672
+    },
+    {
+     "date": "2026-11-17",
+     "ad_server": 174548,
+     "dsp": 183136
+    },
+    {
+     "date": "2026-11-18",
+     "ad_server": 175857,
+     "dsp": 184926
+    },
+    {
+     "date": "2026-11-19",
+     "ad_server": 163247,
+     "dsp": 171793
+    },
+    {
+     "date": "2026-11-20",
+     "ad_server": 150835,
+     "dsp": 158742
+    },
+    {
+     "date": "2026-11-21",
+     "ad_server": 122419,
+     "dsp": 128037
+    },
+    {
+     "date": "2026-11-22",
+     "ad_server": 114210,
+     "dsp": 120367
+    },
+    {
+     "date": "2026-11-23",
+     "ad_server": 161953,
+     "dsp": 169532
+    },
+    {
+     "date": "2026-11-24",
+     "ad_server": 185417,
+     "dsp": 195451
+    },
+    {
+     "date": "2026-11-25",
+     "ad_server": 175522,
+     "dsp": 184599
+    },
+    {
+     "date": "2026-11-26",
+     "ad_server": 159998,
+     "dsp": 168338
+    },
+    {
+     "date": "2026-11-27",
+     "ad_server": 156684,
+     "dsp": 164219
+    },
+    {
+     "date": "2026-11-28",
+     "ad_server": 131316,
+     "dsp": 138060
+    },
+    {
+     "date": "2026-11-29",
+     "ad_server": 136254,
+     "dsp": 143131
+    }
+   ],
+   "pdf": "docs/closeouts/W2026-48_wrap_report.pdf"
+  },
+  {
+   "campaign_id": "W2026-47",
+   "advertiser": "Speicher Tea",
+   "start_date": "2026-10-31",
+   "end_date": "2026-11-22",
+   "line_items": 5,
+   "booked_impressions": 4100000,
+   "delivered_impressions": 3898470,
+   "delivery_pct": 95.1,
+   "ctr_pct": 0.271,
+   "budget_eur": 40200.0,
+   "dsp_spend_eur": 40078.53,
+   "billable_eur": 38842.56,
+   "lines_to_investigate": 0,
+   "lines_to_review": 0,
+   "lines_missing_in_dsp": 0,
+   "lines_date_shifted": 0,
+   "lines_underdelivered": 1,
+   "lines_high_ivt": 0,
+   "closeout": true,
+   "summary": [
+    "The campaign delivered 3,898,470 of 4,100,000 booked impressions (95.1%) across 5 line items, with a CTR of 0.27%.",
+    "2 of 5 line items met the 70% viewability target.",
+    "Media spend in the DSP was \u20ac40,079 against a budget of \u20ac40,200. Billable value, based on ad server counts capped at booked volume, is \u20ac38,843.",
+    "1 item needs follow-up before invoicing (see the action list)."
+   ],
+   "actions": [
+    {
+     "priority": 1,
+     "line_id": "W2026-47-L4",
+     "flag": "Under-delivery",
+     "detail": "W2026-47-L4 (Display): ended at 82.6% of booked impressions.",
+     "action": "Agree a make-good or credit with the client team."
+    }
+   ],
+   "lines": [
+    {
+     "campaign_id": "W2026-47",
+     "advertiser": "Speicher Tea",
+     "line_id": "W2026-47-L1",
+     "format": "Display",
+     "start_date": "2026-10-31",
+     "end_date": "2026-11-22",
+     "booked_impressions": 700000,
+     "delivered_impressions": 705240,
+     "delivery_pct": 100.7,
+     "clicks": 713,
+     "ctr_pct": 0.101,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 67.4,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.86,
+     "budget_eur": 4200.0,
+     "dsp_spend_eur": 4317.63,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 700000,
+     "billable_eur": 4200.0,
+     "dsp_impressions": 719604,
+     "gap_pct": 2.04,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 2.0,
+     "shifted_day_error_pct": 11.8,
+     "daily": [
+      {
+       "date": "2026-10-31",
+       "ad_server": 24095,
+       "dsp": 24483
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 26038,
+       "dsp": 26511
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 34522,
+       "dsp": 35458
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 31924,
+       "dsp": 32825
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 31162,
+       "dsp": 31605
+      },
+      {
+       "date": "2026-11-05",
+       "ad_server": 35986,
+       "dsp": 36748
+      },
+      {
+       "date": "2026-11-06",
+       "ad_server": 36990,
+       "dsp": 37862
+      },
+      {
+       "date": "2026-11-07",
+       "ad_server": 24350,
+       "dsp": 24820
+      },
+      {
+       "date": "2026-11-08",
+       "ad_server": 28720,
+       "dsp": 29214
+      },
+      {
+       "date": "2026-11-09",
+       "ad_server": 33599,
+       "dsp": 34182
+      },
+      {
+       "date": "2026-11-10",
+       "ad_server": 35301,
+       "dsp": 35860
+      },
+      {
+       "date": "2026-11-11",
+       "ad_server": 37889,
+       "dsp": 38634
+      },
+      {
+       "date": "2026-11-12",
+       "ad_server": 31856,
+       "dsp": 32486
+      },
+      {
+       "date": "2026-11-13",
+       "ad_server": 34972,
+       "dsp": 35472
+      },
+      {
+       "date": "2026-11-14",
+       "ad_server": 24829,
+       "dsp": 25391
+      },
+      {
+       "date": "2026-11-15",
+       "ad_server": 25344,
+       "dsp": 25741
+      },
+      {
+       "date": "2026-11-16",
+       "ad_server": 28957,
+       "dsp": 29585
+      },
+      {
+       "date": "2026-11-17",
+       "ad_server": 31916,
+       "dsp": 32444
+      },
+      {
+       "date": "2026-11-18",
+       "ad_server": 32074,
+       "dsp": 32786
+      },
+      {
+       "date": "2026-11-19",
+       "ad_server": 32739,
+       "dsp": 33669
+      },
+      {
+       "date": "2026-11-20",
+       "ad_server": 28594,
+       "dsp": 29209
+      },
+      {
+       "date": "2026-11-21",
+       "ad_server": 25765,
+       "dsp": 26341
+      },
+      {
+       "date": "2026-11-22",
+       "ad_server": 27618,
+       "dsp": 28278
+      }
+     ]
+    },
+    {
+     "campaign_id": "W2026-47",
+     "advertiser": "Speicher Tea",
+     "line_id": "W2026-47-L2",
+     "format": "Video",
+     "start_date": "2026-10-31",
+     "end_date": "2026-11-22",
+     "booked_impressions": 1200000,
+     "delivered_impressions": 1194134,
+     "delivery_pct": 99.5,
+     "clicks": 7204,
+     "ctr_pct": 0.603,
+     "ctr_target_pct": 0.6,
+     "viewability_pct": 72.2,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 1.18,
+     "budget_eur": 21600.0,
+     "dsp_spend_eur": 22227.06,
+     "ecpm_eur": 18.0,
+     "billable_impressions": 1194134,
+     "billable_eur": 21494.41,
+     "dsp_impressions": 1234837,
+     "gap_pct": 3.41,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 3.4,
+     "shifted_day_error_pct": 20.5,
+     "daily": [
+      {
+       "date": "2026-10-31",
+       "ad_server": 39242,
+       "dsp": 40579
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 48640,
+       "dsp": 50616
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 63236,
+       "dsp": 65618
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 51054,
+       "dsp": 53178
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 66058,
+       "dsp": 68403
+      },
+      {
+       "date": "2026-11-05",
+       "ad_server": 55365,
+       "dsp": 57238
+      },
+      {
+       "date": "2026-11-06",
+       "ad_server": 53384,
+       "dsp": 55332
+      },
+      {
+       "date": "2026-11-07",
+       "ad_server": 47325,
+       "dsp": 49264
+      },
+      {
+       "date": "2026-11-08",
+       "ad_server": 40688,
+       "dsp": 42047
+      },
+      {
+       "date": "2026-11-09",
+       "ad_server": 50266,
+       "dsp": 51972
+      },
+      {
+       "date": "2026-11-10",
+       "ad_server": 59414,
+       "dsp": 61033
+      },
+      {
+       "date": "2026-11-11",
+       "ad_server": 52579,
+       "dsp": 54030
+      },
+      {
+       "date": "2026-11-12",
+       "ad_server": 60364,
+       "dsp": 62852
+      },
+      {
+       "date": "2026-11-13",
+       "ad_server": 45608,
+       "dsp": 46974
+      },
+      {
+       "date": "2026-11-14",
+       "ad_server": 38731,
+       "dsp": 39792
+      },
+      {
+       "date": "2026-11-15",
+       "ad_server": 38705,
+       "dsp": 39773
+      },
+      {
+       "date": "2026-11-16",
+       "ad_server": 63046,
+       "dsp": 64982
+      },
+      {
+       "date": "2026-11-17",
+       "ad_server": 57975,
+       "dsp": 60080
+      },
+      {
+       "date": "2026-11-18",
+       "ad_server": 67437,
+       "dsp": 69780
+      },
+      {
+       "date": "2026-11-19",
+       "ad_server": 51357,
+       "dsp": 52823
+      },
+      {
+       "date": "2026-11-20",
+       "ad_server": 61515,
+       "dsp": 63571
+      },
+      {
+       "date": "2026-11-21",
+       "ad_server": 37026,
+       "dsp": 38055
+      },
+      {
+       "date": "2026-11-22",
+       "ad_server": 45119,
+       "dsp": 46845
+      }
+     ]
+    },
+    {
+     "campaign_id": "W2026-47",
+     "advertiser": "Speicher Tea",
+     "line_id": "W2026-47-L3",
+     "format": "Display",
+     "start_date": "2026-10-31",
+     "end_date": "2026-11-22",
+     "booked_impressions": 600000,
+     "delivered_impressions": 600970,
+     "delivery_pct": 100.2,
+     "clicks": 622,
+     "ctr_pct": 0.103,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 57.8,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.39,
+     "budget_eur": 3600.0,
+     "dsp_spend_eur": 3688.68,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 600000,
+     "billable_eur": 3600.0,
+     "dsp_impressions": 614782,
+     "gap_pct": 2.3,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 2.3,
+     "shifted_day_error_pct": 9.0,
+     "daily": [
+      {
+       "date": "2026-10-31",
+       "ad_server": 22269,
+       "dsp": 22703
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 22491,
+       "dsp": 23137
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 28141,
+       "dsp": 28732
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 25676,
+       "dsp": 26241
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 29246,
+       "dsp": 29927
+      },
+      {
+       "date": "2026-11-05",
+       "ad_server": 30043,
+       "dsp": 30681
+      },
+      {
+       "date": "2026-11-06",
+       "ad_server": 24250,
+       "dsp": 24826
+      },
+      {
+       "date": "2026-11-07",
+       "ad_server": 24538,
+       "dsp": 25146
+      },
+      {
+       "date": "2026-11-08",
+       "ad_server": 22702,
+       "dsp": 23405
+      },
+      {
+       "date": "2026-11-09",
+       "ad_server": 26292,
+       "dsp": 26770
+      },
+      {
+       "date": "2026-11-10",
+       "ad_server": 30978,
+       "dsp": 31901
+      },
+      {
+       "date": "2026-11-11",
+       "ad_server": 29653,
+       "dsp": 30564
+      },
+      {
+       "date": "2026-11-12",
+       "ad_server": 25906,
+       "dsp": 26389
+      },
+      {
+       "date": "2026-11-13",
+       "ad_server": 25726,
+       "dsp": 26194
+      },
+      {
+       "date": "2026-11-14",
+       "ad_server": 24537,
+       "dsp": 25145
+      },
+      {
+       "date": "2026-11-15",
+       "ad_server": 24635,
+       "dsp": 25154
+      },
+      {
+       "date": "2026-11-16",
+       "ad_server": 30200,
+       "dsp": 30700
+      },
+      {
+       "date": "2026-11-17",
+       "ad_server": 30433,
+       "dsp": 31146
+      },
+      {
+       "date": "2026-11-18",
+       "ad_server": 25451,
+       "dsp": 26147
+      },
+      {
+       "date": "2026-11-19",
+       "ad_server": 25045,
+       "dsp": 25689
+      },
+      {
+       "date": "2026-11-20",
+       "ad_server": 25518,
+       "dsp": 25942
+      },
+      {
+       "date": "2026-11-21",
+       "ad_server": 23344,
+       "dsp": 23934
+      },
+      {
+       "date": "2026-11-22",
+       "ad_server": 23896,
+       "dsp": 24309
+      }
+     ]
+    },
+    {
+     "campaign_id": "W2026-47",
+     "advertiser": "Speicher Tea",
+     "line_id": "W2026-47-L4",
+     "format": "Display",
+     "start_date": "2026-10-31",
+     "end_date": "2026-11-22",
+     "booked_impressions": 1200000,
+     "delivered_impressions": 991358,
+     "delivery_pct": 82.6,
+     "clicks": 1009,
+     "ctr_pct": 0.102,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 69.9,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.93,
+     "budget_eur": 7200.0,
+     "dsp_spend_eur": 6107.75,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 991358,
+     "billable_eur": 5948.15,
+     "dsp_impressions": 1017961,
+     "gap_pct": 2.68,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": true,
+     "high_ivt": false,
+     "same_day_error_pct": 2.7,
+     "shifted_day_error_pct": 16.2,
+     "daily": [
+      {
+       "date": "2026-10-31",
+       "ad_server": 35132,
+       "dsp": 36224
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 32661,
+       "dsp": 33539
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 52696,
+       "dsp": 53684
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 43884,
+       "dsp": 45229
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 50932,
+       "dsp": 52629
+      },
+      {
+       "date": "2026-11-05",
+       "ad_server": 41816,
+       "dsp": 43131
+      },
+      {
+       "date": "2026-11-06",
+       "ad_server": 48501,
+       "dsp": 50018
+      },
+      {
+       "date": "2026-11-07",
+       "ad_server": 33874,
+       "dsp": 34919
+      },
+      {
+       "date": "2026-11-08",
+       "ad_server": 31828,
+       "dsp": 32623
+      },
+      {
+       "date": "2026-11-09",
+       "ad_server": 43589,
+       "dsp": 44441
+      },
+      {
+       "date": "2026-11-10",
+       "ad_server": 43635,
+       "dsp": 45113
+      },
+      {
+       "date": "2026-11-11",
+       "ad_server": 52572,
+       "dsp": 53614
+      },
+      {
+       "date": "2026-11-12",
+       "ad_server": 45387,
+       "dsp": 46928
+      },
+      {
+       "date": "2026-11-13",
+       "ad_server": 53442,
+       "dsp": 55145
+      },
+      {
+       "date": "2026-11-14",
+       "ad_server": 38965,
+       "dsp": 39798
+      },
+      {
+       "date": "2026-11-15",
+       "ad_server": 39678,
+       "dsp": 40473
+      },
+      {
+       "date": "2026-11-16",
+       "ad_server": 44672,
+       "dsp": 45953
+      },
+      {
+       "date": "2026-11-17",
+       "ad_server": 44762,
+       "dsp": 45804
+      },
+      {
+       "date": "2026-11-18",
+       "ad_server": 48036,
+       "dsp": 49169
+      },
+      {
+       "date": "2026-11-19",
+       "ad_server": 48000,
+       "dsp": 49123
+      },
+      {
+       "date": "2026-11-20",
+       "ad_server": 50375,
+       "dsp": 51644
+      },
+      {
+       "date": "2026-11-21",
+       "ad_server": 34940,
+       "dsp": 35789
+      },
+      {
+       "date": "2026-11-22",
+       "ad_server": 31981,
+       "dsp": 32971
+      }
+     ]
+    },
+    {
+     "campaign_id": "W2026-47",
+     "advertiser": "Speicher Tea",
+     "line_id": "W2026-47-L5",
+     "format": "Native",
+     "start_date": "2026-10-31",
+     "end_date": "2026-11-22",
+     "booked_impressions": 400000,
+     "delivered_impressions": 406768,
+     "delivery_pct": 101.7,
+     "clicks": 1019,
+     "ctr_pct": 0.251,
+     "ctr_target_pct": 0.25,
+     "viewability_pct": 70.6,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.51,
+     "budget_eur": 3600.0,
+     "dsp_spend_eur": 3737.41,
+     "ecpm_eur": 9.0,
+     "billable_impressions": 400000,
+     "billable_eur": 3600.0,
+     "dsp_impressions": 415268,
+     "gap_pct": 2.09,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 2.1,
+     "shifted_day_error_pct": 12.2,
+     "daily": [
+      {
+       "date": "2026-10-31",
+       "ad_server": 13385,
+       "dsp": 13716
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 13369,
+       "dsp": 13690
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 17090,
+       "dsp": 17445
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 18310,
+       "dsp": 18793
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 18673,
+       "dsp": 18907
+      },
+      {
+       "date": "2026-11-05",
+       "ad_server": 21109,
+       "dsp": 21394
+      },
+      {
+       "date": "2026-11-06",
+       "ad_server": 19011,
+       "dsp": 19406
+      },
+      {
+       "date": "2026-11-07",
+       "ad_server": 13361,
+       "dsp": 13570
+      },
+      {
+       "date": "2026-11-08",
+       "ad_server": 16607,
+       "dsp": 17004
+      },
+      {
+       "date": "2026-11-09",
+       "ad_server": 19442,
+       "dsp": 19761
+      },
+      {
+       "date": "2026-11-10",
+       "ad_server": 18936,
+       "dsp": 19170
+      },
+      {
+       "date": "2026-11-11",
+       "ad_server": 21369,
+       "dsp": 21743
+      },
+      {
+       "date": "2026-11-12",
+       "ad_server": 21898,
+       "dsp": 22476
+      },
+      {
+       "date": "2026-11-13",
+       "ad_server": 21125,
+       "dsp": 21552
+      },
+      {
+       "date": "2026-11-14",
+       "ad_server": 13264,
+       "dsp": 13449
+      },
+      {
+       "date": "2026-11-15",
+       "ad_server": 16830,
+       "dsp": 17236
+      },
+      {
+       "date": "2026-11-16",
+       "ad_server": 18437,
+       "dsp": 18931
+      },
+      {
+       "date": "2026-11-17",
+       "ad_server": 20618,
+       "dsp": 21093
+      },
+      {
+       "date": "2026-11-18",
+       "ad_server": 19003,
+       "dsp": 19522
+      },
+      {
+       "date": "2026-11-19",
+       "ad_server": 17862,
+       "dsp": 18224
+      },
+      {
+       "date": "2026-11-20",
+       "ad_server": 17819,
+       "dsp": 18226
+      },
+      {
+       "date": "2026-11-21",
+       "ad_server": 14429,
+       "dsp": 14813
+      },
+      {
+       "date": "2026-11-22",
+       "ad_server": 14821,
+       "dsp": 15147
+      }
+     ]
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-10-31",
+     "ad_server": 134123,
+     "dsp": 137705
+    },
+    {
+     "date": "2026-11-01",
+     "ad_server": 143199,
+     "dsp": 147493
+    },
+    {
+     "date": "2026-11-02",
+     "ad_server": 195685,
+     "dsp": 200937
+    },
+    {
+     "date": "2026-11-03",
+     "ad_server": 170848,
+     "dsp": 176266
+    },
+    {
+     "date": "2026-11-04",
+     "ad_server": 196071,
+     "dsp": 201471
+    },
+    {
+     "date": "2026-11-05",
+     "ad_server": 184319,
+     "dsp": 189192
+    },
+    {
+     "date": "2026-11-06",
+     "ad_server": 182136,
+     "dsp": 187444
+    },
+    {
+     "date": "2026-11-07",
+     "ad_server": 143448,
+     "dsp": 147719
+    },
+    {
+     "date": "2026-11-08",
+     "ad_server": 140545,
+     "dsp": 144293
+    },
+    {
+     "date": "2026-11-09",
+     "ad_server": 173188,
+     "dsp": 177126
+    },
+    {
+     "date": "2026-11-10",
+     "ad_server": 188264,
+     "dsp": 193077
+    },
+    {
+     "date": "2026-11-11",
+     "ad_server": 194062,
+     "dsp": 198585
+    },
+    {
+     "date": "2026-11-12",
+     "ad_server": 185411,
+     "dsp": 191131
+    },
+    {
+     "date": "2026-11-13",
+     "ad_server": 180873,
+     "dsp": 185337
+    },
+    {
+     "date": "2026-11-14",
+     "ad_server": 140326,
+     "dsp": 143575
+    },
+    {
+     "date": "2026-11-15",
+     "ad_server": 145192,
+     "dsp": 148377
+    },
+    {
+     "date": "2026-11-16",
+     "ad_server": 185312,
+     "dsp": 190151
+    },
+    {
+     "date": "2026-11-17",
+     "ad_server": 185704,
+     "dsp": 190567
+    },
+    {
+     "date": "2026-11-18",
+     "ad_server": 192001,
+     "dsp": 197404
+    },
+    {
+     "date": "2026-11-19",
+     "ad_server": 175003,
+     "dsp": 179528
+    },
+    {
+     "date": "2026-11-20",
+     "ad_server": 183821,
+     "dsp": 188592
+    },
+    {
+     "date": "2026-11-21",
+     "ad_server": 135504,
+     "dsp": 138932
+    },
+    {
+     "date": "2026-11-22",
+     "ad_server": 143435,
+     "dsp": 147550
+    }
+   ],
+   "pdf": "docs/closeouts/W2026-47_wrap_report.pdf"
+  },
+  {
+   "campaign_id": "W2026-46",
+   "advertiser": "Altona Optics",
+   "start_date": "2026-10-24",
+   "end_date": "2026-11-15",
+   "line_items": 5,
+   "booked_impressions": 5850000,
+   "delivered_impressions": 5836257,
+   "delivery_pct": 99.8,
+   "ctr_pct": 0.334,
+   "budget_eur": 66450.0,
+   "dsp_spend_eur": 68117.32,
+   "billable_eur": 65831.85,
+   "lines_to_investigate": 0,
+   "lines_to_review": 0,
+   "lines_missing_in_dsp": 0,
+   "lines_date_shifted": 0,
+   "lines_underdelivered": 0,
+   "lines_high_ivt": 1,
+   "closeout": true,
+   "summary": [
+    "The campaign delivered 5,836,257 of 5,850,000 booked impressions (99.8%) across 5 line items, with a CTR of 0.33%.",
+    "3 of 5 line items met the 70% viewability target.",
+    "Media spend in the DSP was \u20ac68,117 against a budget of \u20ac66,450. Billable value, based on ad server counts capped at booked volume, is \u20ac65,832.",
+    "1 item needs follow-up before invoicing (see the action list)."
+   ],
+   "actions": [
+    {
+     "priority": 1,
+     "line_id": "W2026-46-L4",
+     "flag": "High invalid traffic",
+     "detail": "W2026-46-L4 (Video): 6.0% invalid traffic measured.",
+     "action": "Review inventory sources; consider excluding IVT from billing."
+    }
+   ],
+   "lines": [
+    {
+     "campaign_id": "W2026-46",
+     "advertiser": "Altona Optics",
+     "line_id": "W2026-46-L1",
+     "format": "Display",
+     "start_date": "2026-10-24",
+     "end_date": "2026-11-15",
+     "booked_impressions": 1100000,
+     "delivered_impressions": 1129416,
+     "delivery_pct": 102.7,
+     "clicks": 1127,
+     "ctr_pct": 0.1,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 64.9,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 1.4,
+     "budget_eur": 6600.0,
+     "dsp_spend_eur": 7035.1,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 1100000,
+     "billable_eur": 6600.0,
+     "dsp_impressions": 1172513,
+     "gap_pct": 3.82,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 3.8,
+     "shifted_day_error_pct": 15.8,
+     "daily": [
+      {
+       "date": "2026-10-24",
+       "ad_server": 34195,
+       "dsp": 35442
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 41623,
+       "dsp": 43330
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 57470,
+       "dsp": 59472
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 54596,
+       "dsp": 56960
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 61703,
+       "dsp": 64065
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 51336,
+       "dsp": 53171
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 53994,
+       "dsp": 56422
+      },
+      {
+       "date": "2026-10-31",
+       "ad_server": 37130,
+       "dsp": 38453
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 42343,
+       "dsp": 43940
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 48773,
+       "dsp": 50486
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 57310,
+       "dsp": 59896
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 58506,
+       "dsp": 60570
+      },
+      {
+       "date": "2026-11-05",
+       "ad_server": 52679,
+       "dsp": 54476
+      },
+      {
+       "date": "2026-11-06",
+       "ad_server": 53012,
+       "dsp": 55390
+      },
+      {
+       "date": "2026-11-07",
+       "ad_server": 38069,
+       "dsp": 39353
+      },
+      {
+       "date": "2026-11-08",
+       "ad_server": 35813,
+       "dsp": 37142
+      },
+      {
+       "date": "2026-11-09",
+       "ad_server": 50400,
+       "dsp": 52252
+      },
+      {
+       "date": "2026-11-10",
+       "ad_server": 58591,
+       "dsp": 60941
+      },
+      {
+       "date": "2026-11-11",
+       "ad_server": 57722,
+       "dsp": 59490
+      },
+      {
+       "date": "2026-11-12",
+       "ad_server": 47181,
+       "dsp": 48918
+      },
+      {
+       "date": "2026-11-13",
+       "ad_server": 55599,
+       "dsp": 57583
+      },
+      {
+       "date": "2026-11-14",
+       "ad_server": 43717,
+       "dsp": 45425
+      },
+      {
+       "date": "2026-11-15",
+       "ad_server": 37654,
+       "dsp": 39336
+      }
+     ]
+    },
+    {
+     "campaign_id": "W2026-46",
+     "advertiser": "Altona Optics",
+     "line_id": "W2026-46-L2",
+     "format": "Native",
+     "start_date": "2026-10-24",
+     "end_date": "2026-11-15",
+     "booked_impressions": 1350000,
+     "delivered_impressions": 1341911,
+     "delivery_pct": 99.4,
+     "clicks": 3300,
+     "ctr_pct": 0.246,
+     "ctr_target_pct": 0.25,
+     "viewability_pct": 69.0,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.76,
+     "budget_eur": 12150.0,
+     "dsp_spend_eur": 12401.25,
+     "ecpm_eur": 9.0,
+     "billable_impressions": 1341911,
+     "billable_eur": 12077.2,
+     "dsp_impressions": 1377919,
+     "gap_pct": 2.68,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 2.7,
+     "shifted_day_error_pct": 11.3,
+     "daily": [
+      {
+       "date": "2026-10-24",
+       "ad_server": 51291,
+       "dsp": 52709
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 54885,
+       "dsp": 56152
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 59097,
+       "dsp": 60526
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 57723,
+       "dsp": 59219
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 60136,
+       "dsp": 61878
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 67439,
+       "dsp": 69478
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 59607,
+       "dsp": 60856
+      },
+      {
+       "date": "2026-10-31",
+       "ad_server": 46678,
+       "dsp": 47925
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 51859,
+       "dsp": 53252
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 59181,
+       "dsp": 60695
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 68818,
+       "dsp": 70711
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 64475,
+       "dsp": 66476
+      },
+      {
+       "date": "2026-11-05",
+       "ad_server": 67410,
+       "dsp": 68838
+      },
+      {
+       "date": "2026-11-06",
+       "ad_server": 66403,
+       "dsp": 67871
+      },
+      {
+       "date": "2026-11-07",
+       "ad_server": 49634,
+       "dsp": 51353
+      },
+      {
+       "date": "2026-11-08",
+       "ad_server": 49646,
+       "dsp": 50708
+      },
+      {
+       "date": "2026-11-09",
+       "ad_server": 62588,
+       "dsp": 64589
+      },
+      {
+       "date": "2026-11-10",
+       "ad_server": 70302,
+       "dsp": 71815
+      },
+      {
+       "date": "2026-11-11",
+       "ad_server": 62004,
+       "dsp": 64117
+      },
+      {
+       "date": "2026-11-12",
+       "ad_server": 56072,
+       "dsp": 57489
+      },
+      {
+       "date": "2026-11-13",
+       "ad_server": 62194,
+       "dsp": 64043
+      },
+      {
+       "date": "2026-11-14",
+       "ad_server": 45893,
+       "dsp": 46903
+      },
+      {
+       "date": "2026-11-15",
+       "ad_server": 48576,
+       "dsp": 50316
+      }
+     ]
+    },
+    {
+     "campaign_id": "W2026-46",
+     "advertiser": "Altona Optics",
+     "line_id": "W2026-46-L3",
+     "format": "Native",
+     "start_date": "2026-10-24",
+     "end_date": "2026-11-15",
+     "booked_impressions": 1500000,
+     "delivered_impressions": 1470015,
+     "delivery_pct": 98.0,
+     "clicks": 3560,
+     "ctr_pct": 0.242,
+     "ctr_target_pct": 0.25,
+     "viewability_pct": 72.7,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.67,
+     "budget_eur": 13500.0,
+     "dsp_spend_eur": 13708.78,
+     "ecpm_eur": 9.0,
+     "billable_impressions": 1470015,
+     "billable_eur": 13230.14,
+     "dsp_impressions": 1523196,
+     "gap_pct": 3.62,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 3.6,
+     "shifted_day_error_pct": 17.3,
+     "daily": [
+      {
+       "date": "2026-10-24",
+       "ad_server": 47282,
+       "dsp": 49328
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 47869,
+       "dsp": 49844
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 70770,
+       "dsp": 73352
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 63622,
+       "dsp": 65575
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 73377,
+       "dsp": 75882
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 60968,
+       "dsp": 63166
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 66566,
+       "dsp": 69220
+      },
+      {
+       "date": "2026-10-31",
+       "ad_server": 47140,
+       "dsp": 48872
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 46107,
+       "dsp": 47571
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 81616,
+       "dsp": 84942
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 79955,
+       "dsp": 82520
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 72025,
+       "dsp": 74612
+      },
+      {
+       "date": "2026-11-05",
+       "ad_server": 76312,
+       "dsp": 79287
+      },
+      {
+       "date": "2026-11-06",
+       "ad_server": 61635,
+       "dsp": 63635
+      },
+      {
+       "date": "2026-11-07",
+       "ad_server": 53399,
+       "dsp": 55628
+      },
+      {
+       "date": "2026-11-08",
+       "ad_server": 51908,
+       "dsp": 53522
+      },
+      {
+       "date": "2026-11-09",
+       "ad_server": 71782,
+       "dsp": 74582
+      },
+      {
+       "date": "2026-11-10",
+       "ad_server": 70394,
+       "dsp": 72610
+      },
+      {
+       "date": "2026-11-11",
+       "ad_server": 66310,
+       "dsp": 69199
+      },
+      {
+       "date": "2026-11-12",
+       "ad_server": 79538,
+       "dsp": 82539
+      },
+      {
+       "date": "2026-11-13",
+       "ad_server": 68447,
+       "dsp": 70483
+      },
+      {
+       "date": "2026-11-14",
+       "ad_server": 51378,
+       "dsp": 53304
+      },
+      {
+       "date": "2026-11-15",
+       "ad_server": 61615,
+       "dsp": 63523
+      }
+     ]
+    },
+    {
+     "campaign_id": "W2026-46",
+     "advertiser": "Altona Optics",
+     "line_id": "W2026-46-L4",
+     "format": "Video",
+     "start_date": "2026-10-24",
+     "end_date": "2026-11-15",
+     "booked_impressions": 800000,
+     "delivered_impressions": 810220,
+     "delivery_pct": 101.3,
+     "clicks": 5001,
+     "ctr_pct": 0.617,
+     "ctr_target_pct": 0.6,
+     "viewability_pct": 75.4,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 5.95,
+     "budget_eur": 14400.0,
+     "dsp_spend_eur": 15050.73,
+     "ecpm_eur": 18.0,
+     "billable_impressions": 800000,
+     "billable_eur": 14400.0,
+     "dsp_impressions": 836151,
+     "gap_pct": 3.2,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": true,
+     "same_day_error_pct": 3.2,
+     "shifted_day_error_pct": 15.8,
+     "daily": [
+      {
+       "date": "2026-10-24",
+       "ad_server": 32083,
+       "dsp": 33227
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 28377,
+       "dsp": 29443
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 39740,
+       "dsp": 40705
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 36479,
+       "dsp": 37706
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 45012,
+       "dsp": 46537
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 33181,
+       "dsp": 33993
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 36295,
+       "dsp": 37441
+      },
+      {
+       "date": "2026-10-31",
+       "ad_server": 25799,
+       "dsp": 26610
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 26531,
+       "dsp": 27224
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 37723,
+       "dsp": 39099
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 35215,
+       "dsp": 36472
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 41509,
+       "dsp": 42937
+      },
+      {
+       "date": "2026-11-05",
+       "ad_server": 40396,
+       "dsp": 41608
+      },
+      {
+       "date": "2026-11-06",
+       "ad_server": 40257,
+       "dsp": 41198
+      },
+      {
+       "date": "2026-11-07",
+       "ad_server": 28142,
+       "dsp": 29136
+      },
+      {
+       "date": "2026-11-08",
+       "ad_server": 32243,
+       "dsp": 33391
+      },
+      {
+       "date": "2026-11-09",
+       "ad_server": 39814,
+       "dsp": 40942
+      },
+      {
+       "date": "2026-11-10",
+       "ad_server": 37581,
+       "dsp": 38830
+      },
+      {
+       "date": "2026-11-11",
+       "ad_server": 40656,
+       "dsp": 42093
+      },
+      {
+       "date": "2026-11-12",
+       "ad_server": 38731,
+       "dsp": 40050
+      },
+      {
+       "date": "2026-11-13",
+       "ad_server": 36123,
+       "dsp": 37342
+      },
+      {
+       "date": "2026-11-14",
+       "ad_server": 28103,
+       "dsp": 28775
+      },
+      {
+       "date": "2026-11-15",
+       "ad_server": 30230,
+       "dsp": 31392
+      }
+     ]
+    },
+    {
+     "campaign_id": "W2026-46",
+     "advertiser": "Altona Optics",
+     "line_id": "W2026-46-L5",
+     "format": "Video",
+     "start_date": "2026-10-24",
+     "end_date": "2026-11-15",
+     "booked_impressions": 1100000,
+     "delivered_impressions": 1084695,
+     "delivery_pct": 98.6,
+     "clicks": 6529,
+     "ctr_pct": 0.602,
+     "ctr_target_pct": 0.6,
+     "viewability_pct": 79.1,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 1.17,
+     "budget_eur": 19800.0,
+     "dsp_spend_eur": 19921.46,
+     "ecpm_eur": 18.0,
+     "billable_impressions": 1084695,
+     "billable_eur": 19524.51,
+     "dsp_impressions": 1106747,
+     "gap_pct": 2.03,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 2.0,
+     "shifted_day_error_pct": 13.2,
+     "daily": [
+      {
+       "date": "2026-10-24",
+       "ad_server": 38163,
+       "dsp": 38834
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 36022,
+       "dsp": 37044
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 48344,
+       "dsp": 49569
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 50360,
+       "dsp": 51152
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 56560,
+       "dsp": 58104
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 46828,
+       "dsp": 47460
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 50250,
+       "dsp": 51566
+      },
+      {
+       "date": "2026-10-31",
+       "ad_server": 42348,
+       "dsp": 43522
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 43628,
+       "dsp": 44197
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 47608,
+       "dsp": 48922
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 60435,
+       "dsp": 61295
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 50486,
+       "dsp": 51353
+      },
+      {
+       "date": "2026-11-05",
+       "ad_server": 45460,
+       "dsp": 46243
+      },
+      {
+       "date": "2026-11-06",
+       "ad_server": 43243,
+       "dsp": 44455
+      },
+      {
+       "date": "2026-11-07",
+       "ad_server": 44120,
+       "dsp": 44869
+      },
+      {
+       "date": "2026-11-08",
+       "ad_server": 35102,
+       "dsp": 35831
+      },
+      {
+       "date": "2026-11-09",
+       "ad_server": 47089,
+       "dsp": 47756
+      },
+      {
+       "date": "2026-11-10",
+       "ad_server": 55494,
+       "dsp": 56972
+      },
+      {
+       "date": "2026-11-11",
+       "ad_server": 60430,
+       "dsp": 61885
+      },
+      {
+       "date": "2026-11-12",
+       "ad_server": 53005,
+       "dsp": 53713
+      },
+      {
+       "date": "2026-11-13",
+       "ad_server": 46354,
+       "dsp": 47237
+      },
+      {
+       "date": "2026-11-14",
+       "ad_server": 45742,
+       "dsp": 46651
+      },
+      {
+       "date": "2026-11-15",
+       "ad_server": 37624,
+       "dsp": 38117
+      }
+     ]
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-10-24",
+     "ad_server": 203014,
+     "dsp": 209540
+    },
+    {
+     "date": "2026-10-25",
+     "ad_server": 208776,
+     "dsp": 215813
+    },
+    {
+     "date": "2026-10-26",
+     "ad_server": 275421,
+     "dsp": 283624
+    },
+    {
+     "date": "2026-10-27",
+     "ad_server": 262780,
+     "dsp": 270612
+    },
+    {
+     "date": "2026-10-28",
+     "ad_server": 296788,
+     "dsp": 306466
+    },
+    {
+     "date": "2026-10-29",
+     "ad_server": 259752,
+     "dsp": 267268
+    },
+    {
+     "date": "2026-10-30",
+     "ad_server": 266712,
+     "dsp": 275505
+    },
+    {
+     "date": "2026-10-31",
+     "ad_server": 199095,
+     "dsp": 205382
+    },
+    {
+     "date": "2026-11-01",
+     "ad_server": 210468,
+     "dsp": 216184
+    },
+    {
+     "date": "2026-11-02",
+     "ad_server": 274901,
+     "dsp": 284144
+    },
+    {
+     "date": "2026-11-03",
+     "ad_server": 301733,
+     "dsp": 310894
+    },
+    {
+     "date": "2026-11-04",
+     "ad_server": 287001,
+     "dsp": 295948
+    },
+    {
+     "date": "2026-11-05",
+     "ad_server": 282257,
+     "dsp": 290452
+    },
+    {
+     "date": "2026-11-06",
+     "ad_server": 264550,
+     "dsp": 272549
+    },
+    {
+     "date": "2026-11-07",
+     "ad_server": 213364,
+     "dsp": 220339
+    },
+    {
+     "date": "2026-11-08",
+     "ad_server": 204712,
+     "dsp": 210594
+    },
+    {
+     "date": "2026-11-09",
+     "ad_server": 271673,
+     "dsp": 280121
+    },
+    {
+     "date": "2026-11-10",
+     "ad_server": 292362,
+     "dsp": 301168
+    },
+    {
+     "date": "2026-11-11",
+     "ad_server": 287122,
+     "dsp": 296784
+    },
+    {
+     "date": "2026-11-12",
+     "ad_server": 274527,
+     "dsp": 282709
+    },
+    {
+     "date": "2026-11-13",
+     "ad_server": 268717,
+     "dsp": 276688
+    },
+    {
+     "date": "2026-11-14",
+     "ad_server": 214833,
+     "dsp": 221058
+    },
+    {
+     "date": "2026-11-15",
+     "ad_server": 215699,
+     "dsp": 222684
+    }
+   ],
+   "pdf": "docs/closeouts/W2026-46_wrap_report.pdf"
   }
  ],
  "unknown_ids": [

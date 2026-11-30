@@ -1,0 +1,6 @@
+campaign_id,advertiser,line_id,format,start_date,end_date,booked_impressions,cpm_eur,budget_eur,ctr_target_pct,viewability_target_pct
+W2026-46,Altona Optics,W2026-46-L1,Display,2026-10-24,2026-11-15,1100000,6.0,6600.0,0.1,70.0
+W2026-46,Altona Optics,W2026-46-L2,Native,2026-10-24,2026-11-15,1350000,9.0,12150.0,0.25,70.0
+W2026-46,Altona Optics,W2026-46-L3,Native,2026-10-24,2026-11-15,1500000,9.0,13500.0,0.25,70.0
+W2026-46,Altona Optics,W2026-46-L4,Video,2026-10-24,2026-11-15,800000,18.0,14400.0,0.6,70.0
+W2026-46,Altona Optics,W2026-46-L5,Video,2026-10-24,2026-11-15,1100000,18.0,19800.0,0.6,70.0

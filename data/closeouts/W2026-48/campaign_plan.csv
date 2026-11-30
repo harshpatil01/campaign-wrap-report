@@ -1,0 +1,6 @@
+campaign_id,advertiser,line_id,format,start_date,end_date,booked_impressions,cpm_eur,budget_eur,ctr_target_pct,viewability_target_pct
+W2026-48,Fleet Fitness,W2026-48-L1,Display,2026-11-06,2026-11-29,300000,6.0,1800.0,0.1,70.0
+W2026-48,Fleet Fitness,W2026-48-L2,Video,2026-11-06,2026-11-29,350000,18.0,6300.0,0.6,70.0
+W2026-48,Fleet Fitness,W2026-48-L3,Display,2026-11-06,2026-11-29,1450000,6.0,8700.0,0.1,70.0
+W2026-48,Fleet Fitness,W2026-48-L4,Display,2026-11-06,2026-11-29,300000,6.0,1800.0,0.1,70.0
+W2026-48,Fleet Fitness,W2026-48-L5,Video,2026-11-06,2026-11-29,1300000,18.0,23400.0,0.6,70.0
