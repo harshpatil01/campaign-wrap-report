@@ -30,3 +30,12 @@ def test_pdfs_and_excel_are_built(con, tmp_path):
     assert wb.sheetnames == ["Flags", "All lines", "Unknown IDs"]
     assert wb["All lines"].max_row == 31  # header + 30 line items
     assert wb["Flags"].max_row > 1
+
+
+def test_json_export_has_every_campaign_and_line(con):
+    from wrap import export
+
+    data = export.build(con, pipeline.load_config())
+    assert len(data["campaigns"]) == 6
+    assert sum(len(c["lines"]) for c in data["campaigns"]) == 30
+    assert all(c["daily"] and c["summary"] for c in data["campaigns"])

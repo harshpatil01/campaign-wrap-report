@@ -2,6 +2,7 @@
 
     python -m wrap generate      write fresh synthetic CSVs to data/
     python -m wrap run           run the pipeline and print a summary
+    python -m wrap export        write web_data/wrap.json for the dashboard
 """
 
 from __future__ import annotations
@@ -21,6 +22,7 @@ def main() -> None:
     g.add_argument("--seed", type=int, default=generate.SEED)
 
     sub.add_parser("run", help="run the pipeline and print a summary")
+    sub.add_parser("export", help="write web_data/wrap.json for the dashboard")
 
     args = parser.parse_args()
 
@@ -30,6 +32,14 @@ def main() -> None:
         return
 
     con = pipeline.run()
+
+    if args.command == "export":
+        from wrap import export
+
+        path = export.write(con, pipeline.load_config(), pipeline.ROOT / "web_data" / "wrap.json")
+        print(f"wrote {path.relative_to(pipeline.ROOT)}")
+        return
+
     print("\nCampaign summary\n")
     print(con.sql("""
         SELECT campaign_id, advertiser, delivery_pct, dsp_spend_eur, billable_eur,
