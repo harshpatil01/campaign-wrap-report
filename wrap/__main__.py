@@ -1,0 +1,48 @@
+"""Command line entry point.
+
+    python -m wrap generate      write fresh synthetic CSVs to data/
+    python -m wrap run           run the pipeline and print a summary
+"""
+
+from __future__ import annotations
+
+import argparse
+
+from wrap import generate, pipeline
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(prog="wrap", description=__doc__,
+                                     formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = parser.add_subparsers(dest="command", required=True)
+
+    g = sub.add_parser("generate", help="write synthetic input CSVs")
+    g.add_argument("--out", default="data")
+    g.add_argument("--seed", type=int, default=generate.SEED)
+
+    sub.add_parser("run", help="run the pipeline and print a summary")
+
+    args = parser.parse_args()
+
+    if args.command == "generate":
+        for path in generate.write(args.out, args.seed):
+            print(f"wrote {path}")
+        return
+
+    con = pipeline.run()
+    print("\nCampaign summary\n")
+    print(con.sql("""
+        SELECT campaign_id, advertiser, delivery_pct, dsp_spend_eur, billable_eur,
+               lines_to_investigate AS investigate, lines_to_review AS review,
+               lines_date_shifted AS date_shift, lines_underdelivered AS under,
+               lines_high_ivt AS high_ivt
+        FROM campaign_kpis
+    """))
+    exceptions = con.sql("FROM map_exceptions")
+    if exceptions.shape[0]:
+        print("IDs missing from the trafficking sheet\n")
+        print(exceptions)
+
+
+if __name__ == "__main__":
+    main()
