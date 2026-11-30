@@ -3,11 +3,13 @@
     python -m wrap generate      write fresh synthetic CSVs to data/
     python -m wrap run           run the pipeline and print a summary
     python -m wrap export        write web_data/wrap.json for the dashboard
+    python -m wrap closeout      add last week's synthetic close-out (weekly job)
 """
 
 from __future__ import annotations
 
 import argparse
+from datetime import date
 
 from wrap import generate, pipeline
 
@@ -23,12 +25,22 @@ def main() -> None:
 
     sub.add_parser("run", help="run the pipeline and print a summary")
     sub.add_parser("export", help="write web_data/wrap.json for the dashboard")
+    co = sub.add_parser("closeout", help="add the synthetic campaign that ended last Sunday")
+    co.add_argument("--date", type=date.fromisoformat, default=date.today(),
+                    help="pretend today is this date (YYYY-MM-DD)")
 
     args = parser.parse_args()
 
     if args.command == "generate":
         for path in generate.write(args.out, args.seed):
             print(f"wrote {path}")
+        return
+
+    if args.command == "closeout":
+        from wrap import rolling
+
+        cid, created = rolling.add_week(args.date)
+        print(f"{'added' if created else 'already there'}: {cid}")
         return
 
     con = pipeline.run()

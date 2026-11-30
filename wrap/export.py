@@ -9,7 +9,7 @@ import json
 from datetime import date
 from pathlib import Path
 
-from wrap import narrative
+from wrap import narrative, pipeline, rolling
 from wrap.report import rows
 
 
@@ -25,7 +25,7 @@ def _clean_rows(items: list[dict]) -> list[dict]:
     return [{k: _clean(v) for k, v in r.items()} for r in items]
 
 
-def build(con, config: dict) -> dict:
+def _campaigns(con, pdf_dir: str, closeout: bool) -> list[dict]:
     campaigns = []
     for c in rows(con, "FROM campaign_kpis"):
         cid = c["campaign_id"]
@@ -47,14 +47,25 @@ def build(con, config: dict) -> dict:
             WHERE p.campaign_id = ? GROUP BY r.date ORDER BY r.date""", [cid])
         campaigns.append({
             **{k: _clean(v) for k, v in c.items()},
+            "closeout": closeout,
             "summary": narrative.summary(c, lines),
             "actions": narrative.actions(lines),
             "lines": _clean_rows(lines),
             "daily": _clean_rows(daily),
-            "pdf": f"docs/sample/{cid}_wrap_report.pdf",
+            "pdf": f"{pdf_dir}/{cid}_wrap_report.pdf",
         })
+    return campaigns
+
+
+def build(con, config: dict) -> dict:
+    """The fixed sample campaigns, then the weekly close-outs (newest first)."""
+    campaigns = _campaigns(con, "docs/sample", closeout=False)
+    for folder in rolling.closeout_dirs():
+        weekly = pipeline.run(input_dir=folder, config=config)
+        campaigns += _campaigns(weekly, "docs/closeouts", closeout=True)
     return {
-        "note": "Synthetic data for a portfolio project. No real campaigns, advertisers or clients.",
+        "note": "Synthetic data for a portfolio project. No real campaigns, advertisers or clients. "
+                "Campaigns marked closeout are added weekly by an automated job.",
         "thresholds": config["thresholds"],
         "campaigns": campaigns,
         "unknown_ids": _clean_rows(rows(con, "FROM map_exceptions")),

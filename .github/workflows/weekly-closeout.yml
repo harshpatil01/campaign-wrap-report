@@ -1,0 +1,47 @@
+name: weekly close-out
+
+# Adds one newly ended SYNTHETIC campaign each week: its input CSVs, its PDF
+# wrap report and an updated web_data/wrap.json for the dashboard. Finished
+# close-outs are never changed; only the newest 12 are kept.
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"   # Mondays 06:00 UTC, for the week that ended Sunday
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-closeout
+  cancel-in-progress: false
+
+jobs:
+  closeout:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y libpango-1.0-0 libpangoft2-1.0-0
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - name: Add last week's close-out
+        id: closeout
+        run: |
+          out=$(python -m wrap closeout)
+          echo "$out"
+          echo "id=${out##* }" >> "$GITHUB_OUTPUT"
+      - run: python -m wrap export
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/closeouts docs/closeouts web_data/wrap.json
+          if git diff --cached --quiet; then
+            echo "Nothing new this week."
+            exit 0
+          fi
+          git commit -m "Weekly close-out ${{ steps.closeout.outputs.id }} (automated, synthetic data)"
+          git push

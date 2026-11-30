@@ -61,6 +61,98 @@ def _daily_volumes(rng: random.Random, total: int, days: list[date]) -> list[int
     return [round(w * scale) for w in weights]
 
 
+def _emit_line(rng: random.Random, l: dict, i: int, issue: str | None, tables: dict[str, list[dict]]) -> None:
+    """Write one line item's plan, mapping and daily rows into `tables`.
+
+    Shared by the fixed sample (`build`) and the weekly close-outs
+    (`wrap.rolling`). The order of random draws matters: changing it changes
+    the committed sample data.
+    """
+    plan, mapping = tables["campaign_plan"], tables["id_mapping"]
+    ad_server, dsp, verification = tables["ad_server"], tables["dsp"], tables["verification"]
+    cpm, ctr, (v_lo, v_hi) = FORMATS[l["format"]]
+    days = [l["start"] + timedelta(days=n) for n in range((l["end"] - l["start"]).days + 1)]
+
+    booked = rng.randint(4, 30) * 50_000
+    placement_id = f"AS-{10001 + i}"
+    dsp_line_id = f"DSP-{50001 + i * 7}"
+
+    plan.append(
+        {
+            "campaign_id": l["campaign_id"],
+            "advertiser": l["advertiser"],
+            "line_id": l["line_id"],
+            "format": l["format"],
+            "start_date": l["start"].isoformat(),
+            "end_date": l["end"].isoformat(),
+            "booked_impressions": booked,
+            "cpm_eur": cpm,
+            "budget_eur": round(booked * cpm / 1000, 2),
+            "ctr_target_pct": round(ctr * 100, 2),
+            "viewability_target_pct": 70.0,
+        }
+    )
+
+    # Trafficking sheet. For the unmapped line, two digits are swapped.
+    mapped_dsp_id = dsp_line_id
+    if issue == "unmapped_id":
+        digits = dsp_line_id[4:]
+        mapped_dsp_id = "DSP-" + digits[:-2] + digits[-1] + digits[-2]
+        if mapped_dsp_id == dsp_line_id:  # e.g. ...55; force a real typo
+            mapped_dsp_id = "DSP-" + digits[:-1] + str((int(digits[-1]) + 1) % 10)
+    mapping.append(
+        {"line_id": l["line_id"], "ad_server_placement_id": placement_id, "dsp_line_id": mapped_dsp_id}
+    )
+
+    # Delivery: normally 98-103% of booked, one line clearly under.
+    delivery_ratio = rng.uniform(0.80, 0.86) if issue == "underdelivery" else rng.uniform(0.98, 1.03)
+    imps = _daily_volumes(rng, round(booked * delivery_ratio), days)
+
+    # Gap between DSP and ad server. DSPs usually count a little more.
+    if issue == "large_gap":
+        gap = rng.uniform(0.13, 0.16)
+    elif issue == "review_gap":
+        gap = rng.uniform(0.065, 0.085)
+    else:
+        gap = rng.uniform(0.02, 0.04)
+
+    viewability = rng.uniform(v_lo, v_hi)
+    ivt_rate = rng.uniform(0.05, 0.07) if issue == "high_ivt" else rng.uniform(0.003, 0.015)
+    tz = "America/New_York" if issue == "date_shift" else "Europe/Berlin"
+
+    for d, n in zip(days, imps):
+        clicks = round(n * ctr * rng.uniform(0.8, 1.2))
+        ad_server.append(
+            {"date": d.isoformat(), "placement_id": placement_id, "impressions": n, "clicks": clicks}
+        )
+
+        day_gap = gap + rng.uniform(-0.008, 0.008)
+        dsp_imps = round(n * (1 + day_gap))
+        # Simplified timezone problem: the whole export lands one day early.
+        dsp_date = d - timedelta(days=1) if issue == "date_shift" else d
+        dsp.append(
+            {
+                "report_date": dsp_date.isoformat(),
+                "dsp_line_id": dsp_line_id,
+                "report_timezone": tz,
+                "impressions": dsp_imps,
+                "clicks": round(clicks * (1 + day_gap)),
+                "spend_eur": round(dsp_imps * cpm / 1000, 2),
+            }
+        )
+
+        measured = round(n * rng.uniform(0.96, 0.99))
+        verification.append(
+            {
+                "date": d.isoformat(),
+                "placement_id": placement_id,
+                "measured_impressions": measured,
+                "viewable_impressions": round(measured * viewability * rng.uniform(0.97, 1.03)),
+                "ivt_impressions": round(measured * ivt_rate),
+            }
+        )
+
+
 def build(seed: int = SEED) -> dict[str, list[dict]]:
     """Build all tables in memory and return them as lists of row dicts."""
     rng = random.Random(seed)
@@ -108,89 +200,10 @@ def build(seed: int = SEED) -> dict[str, list[dict]]:
             issue_by_line[l["line_id"]] = issue
             planted.append({"issue": issue, "campaign_id": cid, "line_id": l["line_id"]})
 
+    tables = {"campaign_plan": plan, "id_mapping": mapping, "ad_server": ad_server,
+              "dsp": dsp, "verification": verification}
     for i, l in enumerate(lines):
-        cpm, ctr, (v_lo, v_hi) = FORMATS[l["format"]]
-        issue = issue_by_line.get(l["line_id"])
-        days = [l["start"] + timedelta(days=n) for n in range((l["end"] - l["start"]).days + 1)]
-
-        booked = rng.randint(4, 30) * 50_000
-        placement_id = f"AS-{10001 + i}"
-        dsp_line_id = f"DSP-{50001 + i * 7}"
-
-        plan.append(
-            {
-                "campaign_id": l["campaign_id"],
-                "advertiser": l["advertiser"],
-                "line_id": l["line_id"],
-                "format": l["format"],
-                "start_date": l["start"].isoformat(),
-                "end_date": l["end"].isoformat(),
-                "booked_impressions": booked,
-                "cpm_eur": cpm,
-                "budget_eur": round(booked * cpm / 1000, 2),
-                "ctr_target_pct": round(ctr * 100, 2),
-                "viewability_target_pct": 70.0,
-            }
-        )
-
-        # Trafficking sheet. For the unmapped line, two digits are swapped.
-        mapped_dsp_id = dsp_line_id
-        if issue == "unmapped_id":
-            digits = dsp_line_id[4:]
-            mapped_dsp_id = "DSP-" + digits[:-2] + digits[-1] + digits[-2]
-            if mapped_dsp_id == dsp_line_id:  # e.g. ...55; force a real typo
-                mapped_dsp_id = "DSP-" + digits[:-1] + str((int(digits[-1]) + 1) % 10)
-        mapping.append(
-            {"line_id": l["line_id"], "ad_server_placement_id": placement_id, "dsp_line_id": mapped_dsp_id}
-        )
-
-        # Delivery: normally 98-103% of booked, one line clearly under.
-        delivery_ratio = rng.uniform(0.80, 0.86) if issue == "underdelivery" else rng.uniform(0.98, 1.03)
-        imps = _daily_volumes(rng, round(booked * delivery_ratio), days)
-
-        # Gap between DSP and ad server. DSPs usually count a little more.
-        if issue == "large_gap":
-            gap = rng.uniform(0.13, 0.16)
-        elif issue == "review_gap":
-            gap = rng.uniform(0.065, 0.085)
-        else:
-            gap = rng.uniform(0.02, 0.04)
-
-        viewability = rng.uniform(v_lo, v_hi)
-        ivt_rate = rng.uniform(0.05, 0.07) if issue == "high_ivt" else rng.uniform(0.003, 0.015)
-        tz = "America/New_York" if issue == "date_shift" else "Europe/Berlin"
-
-        for d, n in zip(days, imps):
-            clicks = round(n * ctr * rng.uniform(0.8, 1.2))
-            ad_server.append(
-                {"date": d.isoformat(), "placement_id": placement_id, "impressions": n, "clicks": clicks}
-            )
-
-            day_gap = gap + rng.uniform(-0.008, 0.008)
-            dsp_imps = round(n * (1 + day_gap))
-            # Simplified timezone problem: the whole export lands one day early.
-            dsp_date = d - timedelta(days=1) if issue == "date_shift" else d
-            dsp.append(
-                {
-                    "report_date": dsp_date.isoformat(),
-                    "dsp_line_id": dsp_line_id,
-                    "report_timezone": tz,
-                    "impressions": dsp_imps,
-                    "clicks": round(clicks * (1 + day_gap)),
-                    "spend_eur": round(dsp_imps * cpm / 1000, 2),
-                }
-            )
-
-            measured = round(n * rng.uniform(0.96, 0.99))
-            verification.append(
-                {
-                    "date": d.isoformat(),
-                    "placement_id": placement_id,
-                    "measured_impressions": measured,
-                    "viewable_impressions": round(measured * viewability * rng.uniform(0.97, 1.03)),
-                    "ivt_impressions": round(measured * ivt_rate),
-                }
-            )
+        _emit_line(rng, l, i, issue_by_line.get(l["line_id"]), tables)
 
     return {
         "campaign_plan": plan,

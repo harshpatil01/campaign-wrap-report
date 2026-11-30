@@ -1,0 +1,6 @@
+campaign_id,advertiser,line_id,format,start_date,end_date,booked_impressions,cpm_eur,budget_eur,ctr_target_pct,viewability_target_pct
+W2026-47,Speicher Tea,W2026-47-L1,Display,2026-10-31,2026-11-22,700000,6.0,4200.0,0.1,70.0
+W2026-47,Speicher Tea,W2026-47-L2,Video,2026-10-31,2026-11-22,1200000,18.0,21600.0,0.6,70.0
+W2026-47,Speicher Tea,W2026-47-L3,Display,2026-10-31,2026-11-22,600000,6.0,3600.0,0.1,70.0
+W2026-47,Speicher Tea,W2026-47-L4,Display,2026-10-31,2026-11-22,1200000,6.0,7200.0,0.1,70.0
+W2026-47,Speicher Tea,W2026-47-L5,Native,2026-10-31,2026-11-22,400000,9.0,3600.0,0.25,70.0
