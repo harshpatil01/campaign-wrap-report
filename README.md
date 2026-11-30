@@ -2,6 +2,8 @@
 
 Turns a finished campaign's ad server, DSP and verification exports into a client-ready PDF wrap report, and flags every delivery discrepancy that needs follow-up before billing.
 
+**Live dashboard:** [campaign-wrap-report.lovable.app](https://campaign-wrap-report.lovable.app) (front end built with Lovable, reading `web_data/wrap.json`)
+
 **Sample output:** [Brise Home wrap report (PDF)](docs/sample/C006_wrap_report.pdf) · [Lumen Streaming, missing DSP ID (PDF)](docs/sample/C005_wrap_report.pdf) · [Elbe Mobility, date shift (PDF)](docs/sample/C002_wrap_report.pdf) · [Excel discrepancy log](docs/sample/discrepancy_log.xlsx)
 
 | Page 1: KPIs, summary, action list | Page 2: line items and discrepancy check |
@@ -36,6 +38,7 @@ The written summary comes from rules and sentence templates, not AI, so every se
 | PDF | Jinja2 HTML template + WeasyPrint |
 | Excel | openpyxl |
 | Tests and CI | pytest, GitHub Actions |
+| Web dashboard | Lovable (React), reads the JSON from `python -m wrap export` |
 
 ## Data
 
@@ -54,6 +57,7 @@ pip install -r requirements.txt
 python -m wrap run       # pipeline + reports -> reports/
 python -m pytest -q      # 16 tests
 python -m wrap generate  # rebuild the synthetic data (same seed, same files)
+python -m wrap export    # write web_data/wrap.json for the dashboard
 ```
 
 ## How it works
@@ -127,7 +131,7 @@ These results show the logic works on data built to test it. They say nothing ab
 
 Personal project. The discrepancy check is inspired by a workflow I worked on in digital ad operations. It is rebuilt from scratch on synthetic data and contains no employer code, data, tools or client information.
 
-Built with AI assistance (Claude), which wrote the code and the SQL, including the gap-label query. I chose the project and its scope, and each step was explained to me.
+Built with AI assistance (Claude), which wrote the code and the SQL, including the gap-label query. The web dashboard was generated with Lovable from a written spec. I chose the project and its scope, and each step was explained to me.
 
 ## License
 
