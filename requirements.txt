@@ -1,2 +1,7 @@
 duckdb>=1.1
 pytest>=8.0
+matplotlib>=3.8
+jinja2>=3.1
+openpyxl>=3.1
+# WeasyPrint turns the HTML template into a PDF. On macOS run `brew install pango` once first.
+weasyprint>=62

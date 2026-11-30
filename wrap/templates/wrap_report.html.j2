@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ c.advertiser }} · Campaign wrap report</title>
+<style>
+  @page {
+    size: A4;
+    margin: 18mm 16mm 18mm 16mm;
+    @bottom-left { content: "{{ c.advertiser }} · {{ c.campaign_id }} · Synthetic data, portfolio demo"; font-size: 7.5pt; color: #9ca3af; font-family: "Inter", "DejaVu Sans", Arial, sans-serif; }
+    @bottom-right { content: "Page " counter(page) " of " counter(pages); font-size: 7.5pt; color: #9ca3af; font-family: "Inter", "DejaVu Sans", Arial, sans-serif; }
+  }
+  * { box-sizing: border-box; }
+  body { font-family: "Inter", "Helvetica Neue", "DejaVu Sans", Arial, sans-serif; color: #1f2937; font-size: 9pt; line-height: 1.45; margin: 0; }
+  h1 { font-size: 20pt; margin: 0; letter-spacing: -0.01em; }
+  h2 { font-size: 11.5pt; margin: 14pt 0 6pt; color: #1f3a5f; border-bottom: 1px solid #e5e7eb; padding-bottom: 3pt; }
+  .eyebrow { text-transform: uppercase; letter-spacing: 0.08em; font-size: 7.5pt; color: #6b7280; font-weight: 600; }
+  .header { border-left: 4px solid #1f3a5f; padding: 2pt 0 2pt 10pt; margin-bottom: 14pt; }
+  .meta { color: #6b7280; margin-top: 3pt; }
+  .tiles { display: flex; gap: 6pt; margin: 10pt 0 4pt; }
+  .tile { flex: 1; border: 1px solid #e5e7eb; border-radius: 6pt; padding: 7pt 8pt; }
+  .tile .label { font-size: 7.5pt; color: #6b7280; text-transform: uppercase; letter-spacing: 0.05em; }
+  .tile .value { font-size: 15pt; font-weight: 700; margin-top: 2pt; }
+  .tile .sub { font-size: 7.5pt; color: #6b7280; }
+  .good { color: #15803d; } .warn { color: #b45309; } .bad { color: #b91c1c; }
+  .summary p { margin: 0 0 4pt; }
+  table { width: 100%; border-collapse: collapse; font-size: 8pt; }
+  th { text-align: left; font-weight: 600; color: #6b7280; border-bottom: 1px solid #d1d5db; padding: 4pt 4pt; font-size: 7.5pt; text-transform: uppercase; letter-spacing: 0.03em; }
+  td { border-bottom: 1px solid #f3f4f6; padding: 4pt 4pt; vertical-align: top; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .pill { display: inline-block; padding: 1pt 6pt; border-radius: 8pt; font-size: 7.5pt; font-weight: 600; }
+  .pill.OK { background: #dcfce7; color: #166534; }
+  .pill.Review { background: #fef3c7; color: #92400e; }
+  .pill.Investigate { background: #fee2e2; color: #991b1b; }
+  .pill.none { background: #f3f4f6; color: #6b7280; }
+  .p1 { color: #b91c1c; font-weight: 700; } .p2 { color: #b45309; font-weight: 700; } .p3 { color: #6b7280; font-weight: 700; }
+  img.chart { width: 100%; margin: 4pt 0; }
+  .caveats { color: #4b5563; font-size: 8pt; margin: 0; padding-left: 14pt; }
+  .keep { break-inside: avoid; }
+  .caveats li { margin-bottom: 3pt; }
+  .page-break { break-before: page; }
+  .ok-box { border: 1px solid #bbf7d0; background: #f0fdf4; border-radius: 6pt; padding: 8pt; color: #166534; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="eyebrow">Campaign wrap report</div>
+  <h1>{{ c.advertiser }}</h1>
+  <div class="meta">{{ c.campaign_id }} · {{ c.start_date.strftime('%d %b %Y') }} to {{ c.end_date.strftime('%d %b %Y') }} · {{ c.line_items }} line items · generated {{ generated }}</div>
+</div>
+
+<div class="tiles">
+  <div class="tile">
+    <div class="label">Delivery</div>
+    <div class="value {{ 'good' if c.delivery_pct >= 98 else ('warn' if c.delivery_pct >= 95 else 'bad') }}">{{ '%.1f' % c.delivery_pct }}%</div>
+    <div class="sub">{{ '{:,}'.format(c.delivered_impressions) }} of {{ '{:,}'.format(c.booked_impressions) }}</div>
+  </div>
+  <div class="tile">
+    <div class="label">CTR</div>
+    <div class="value">{{ '%.2f' % c.ctr_pct }}%</div>
+    <div class="sub">target {{ '%.2f' % ctr_target }}% (weighted)</div>
+  </div>
+  <div class="tile">
+    <div class="label">Viewability</div>
+    <div class="value {{ 'good' if viewability >= view_target else 'warn' }}">{{ '%.1f' % viewability }}%</div>
+    <div class="sub">target {{ '%.0f' % view_target }}%</div>
+  </div>
+  <div class="tile">
+    <div class="label">DSP spend</div>
+    <div class="value">€{{ '{:,.0f}'.format(c.dsp_spend_eur) }}</div>
+    <div class="sub">budget €{{ '{:,.0f}'.format(c.budget_eur) }}</div>
+  </div>
+  <div class="tile">
+    <div class="label">Billable</div>
+    <div class="value">€{{ '{:,.0f}'.format(c.billable_eur) }}</div>
+    <div class="sub">ad server, capped at booked</div>
+  </div>
+</div>
+
+<h2>Summary</h2>
+<div class="summary">
+  {% for s in summary %}<p>{{ s }}</p>{% endfor %}
+</div>
+
+<h2>Action list</h2>
+{% if actions %}
+<table>
+  <tr><th style="width:6%">Prio</th><th style="width:20%">Flag</th><th>What we found</th><th style="width:28%">Next step</th></tr>
+  {% for a in actions %}
+  <tr><td class="p{{ a.priority }}">P{{ a.priority }}</td><td>{{ a.flag }}</td><td>{{ a.detail }}</td><td>{{ a.action }}</td></tr>
+  {% endfor %}
+</table>
+{% else %}
+<div class="ok-box">All line items delivered in full, platforms agree within {{ '%.0f' % review_pct }}%, and no data issues were found.</div>
+{% endif %}
+
+<h2>Daily delivery: ad server vs DSP</h2>
+<img class="chart" src="{{ daily_chart }}" alt="Daily impressions, ad server bars vs DSP line">
+
+<div class="page-break"></div>
+<h2>Line item results</h2>
+<table>
+  <tr>
+    <th>Line</th><th>Format</th><th class="num">Booked</th><th class="num">Delivered</th><th class="num">Deliv.</th>
+    <th class="num">CTR</th><th class="num">Viewab.</th><th class="num">IVT</th><th class="num">Spend €</th><th class="num">Billable €</th>
+  </tr>
+  {% for l in lines %}
+  <tr>
+    <td>{{ l.line_id }}</td><td>{{ l.format }}</td>
+    <td class="num">{{ '{:,}'.format(l.booked_impressions) }}</td>
+    <td class="num">{{ '{:,}'.format(l.delivered_impressions) }}</td>
+    <td class="num {{ 'bad' if l.underdelivered }}">{{ '%.1f' % l.delivery_pct }}%</td>
+    <td class="num {{ 'good' if l.ctr_pct >= l.ctr_target_pct else '' }}">{{ '%.2f' % l.ctr_pct }}%</td>
+    <td class="num {{ 'good' if l.viewability_pct >= l.viewability_target_pct else 'warn' }}">{{ '%.1f' % l.viewability_pct }}%</td>
+    <td class="num {{ 'bad' if l.high_ivt }}">{{ '%.1f' % l.ivt_pct }}%</td>
+    <td class="num">{{ '{:,.0f}'.format(l.dsp_spend_eur) }}</td>
+    <td class="num">{{ '{:,.0f}'.format(l.billable_eur) }}</td>
+  </tr>
+  {% endfor %}
+</table>
+
+<h2>Discrepancy check: ad server vs DSP</h2>
+<img class="chart" src="{{ gap_chart }}" alt="Gap per line item with review and investigate bands">
+<table>
+  <tr><th>Line</th><th class="num">Ad server</th><th class="num">DSP</th><th class="num">Gap</th><th>Label</th><th>Notes</th></tr>
+  {% for l in lines %}
+  <tr>
+    <td>{{ l.line_id }}</td>
+    <td class="num">{{ '{:,}'.format(l.delivered_impressions) }}</td>
+    <td class="num">{{ '{:,}'.format(l.dsp_impressions) }}</td>
+    <td class="num">{{ ('%+.1f%%' % l.gap_pct) if l.gap_pct is not none else 'n/a' }}</td>
+    <td>{% if l.gap_label %}<span class="pill {{ l.gap_label }}">{{ l.gap_label }}</span>{% else %}<span class="pill none">not labelled</span>{% endif %}</td>
+    <td>{% if l.missing_in_dsp %}No DSP data matched{% elif l.date_shift_suspected %}DSP dated one day early{% endif %}</td>
+  </tr>
+  {% endfor %}
+</table>
+
+{% if exceptions %}
+<h2>IDs the trafficking sheet doesn't know</h2>
+<table>
+  <tr><th>Source</th><th>Unknown ID</th><th class="num">Rows</th><th class="num">Impressions</th><th class="num">Spend €</th></tr>
+  {% for e in exceptions %}
+  <tr><td>{{ e.source }}</td><td>{{ e.unknown_id }}</td><td class="num">{{ e.rows }}</td><td class="num">{{ '{:,}'.format(e.impressions) }}</td><td class="num">{{ '{:,.0f}'.format(e.spend_eur) if e.spend_eur is not none else '' }}</td></tr>
+  {% endfor %}
+</table>
+{% endif %}
+
+<div class="keep">
+<h2>Method and caveats</h2>
+<ul class="caveats">
+  <li><b>Gap</b> = (DSP impressions − ad server impressions) ÷ ad server impressions. Under {{ '%.0f' % review_pct }}% is OK, {{ '%.0f' % review_pct }} to {{ '%.0f' % investigate_pct }}% needs review, over {{ '%.0f' % investigate_pct }}% needs investigation. Thresholds are set in config.toml.</li>
+  <li><b>Billing</b> uses ad server impressions capped at the booked volume. This is one common setup, not a universal rule.</li>
+  <li><b>Viewability and IVT</b> come from the verification vendor's measured impressions.</li>
+  <li><b>Date shift</b> is detected by comparing each ad server day with the DSP's previous day. When that fits far better, the DSP report is likely in another timezone.</li>
+  <li>All advertisers, IDs and numbers are <b>synthetic</b>, made for a portfolio project. No real campaign data is used.</li>
+</ul>
+</div>
+
+</body>
+</html>

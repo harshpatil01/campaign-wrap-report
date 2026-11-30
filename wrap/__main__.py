@@ -43,6 +43,15 @@ def main() -> None:
         print("IDs missing from the trafficking sheet\n")
         print(exceptions)
 
+    # Imported here so `generate` and the tests of the SQL don't need the
+    # PDF libraries.
+    from wrap import report
+
+    config = pipeline.load_config()
+    out_dir = pipeline.ROOT / config["data"]["output_dir"]
+    for path in report.build_all(con, config, out_dir):
+        print(f"wrote {path.relative_to(pipeline.ROOT)}")
+
 
 if __name__ == "__main__":
     main()
