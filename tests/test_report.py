@@ -39,3 +39,7 @@ def test_json_export_has_every_campaign_and_line(con):
     assert len(data["campaigns"]) == 6
     assert sum(len(c["lines"]) for c in data["campaigns"]) == 30
     assert all(c["daily"] and c["summary"] for c in data["campaigns"])
+    lines = [line for c in data["campaigns"] for line in c["lines"]]
+    assert all(line["daily"] for line in lines)
+    # Per-line daily ad server totals add up to the line total.
+    assert all(sum(d["ad_server"] for d in line["daily"]) == line["delivered_impressions"] for line in lines)
