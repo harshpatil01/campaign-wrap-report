@@ -1,0 +1,11 @@
+issue,campaign_id,line_id
+large_gap,C006,L028
+review_gap,C004,L018
+date_shift,C002,L006
+date_shift,C002,L007
+date_shift,C002,L008
+date_shift,C002,L009
+date_shift,C002,L010
+unmapped_id,C005,L025
+underdelivery,C001,L003
+high_ivt,C003,L011
