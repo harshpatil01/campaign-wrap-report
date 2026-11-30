@@ -96,9 +96,8 @@ def test_thresholds_come_from_config(data_dir):
     assert n > 1
 
 
-# --- Harsh's exercise ------------------------------------------------------------
+# --- gap labels --------------------------------------------------------------
 
-@pytest.mark.xfail(reason="Exercise: write sql/04_label_gaps.sql, then delete this line", strict=False)
 def test_gap_labels(con, planted):
     labels = dict(con.execute("SELECT line_id, gap_label FROM recon_labels").fetchall())
     assert set(labels.values()) <= {"OK", "Review", "Investigate"}
