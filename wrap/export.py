@@ -29,7 +29,18 @@ def build(con, config: dict) -> dict:
     campaigns = []
     for c in rows(con, "FROM campaign_kpis"):
         cid = c["campaign_id"]
-        lines = rows(con, "FROM line_kpis WHERE campaign_id = ? ORDER BY line_id", [cid])
+        lines = rows(con, """
+            SELECT k.*, s.same_day_error_pct, s.shifted_day_error_pct
+            FROM line_kpis k LEFT JOIN recon_date_shift s USING (line_id)
+            WHERE k.campaign_id = ? ORDER BY k.line_id""", [cid])
+        for line in lines:
+            # Per-line daily series for the dashboard's drill-down panel.
+            line["daily"] = [
+                {"date": d.isoformat(), "ad_server": a, "dsp": x}
+                for d, a, x in con.execute("""
+                    SELECT date, ad_server_impressions, dsp_impressions
+                    FROM recon_daily WHERE line_id = ? ORDER BY date""", [line["line_id"]]).fetchall()
+            ]
         daily = rows(con, """
             SELECT r.date, sum(r.ad_server_impressions) AS ad_server, sum(r.dsp_impressions) AS dsp
             FROM recon_daily r JOIN stg_plan p USING (line_id)

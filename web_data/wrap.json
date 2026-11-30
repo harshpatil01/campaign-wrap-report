@@ -70,7 +70,86 @@
      "date_shift_suspected": false,
      "dsp_report_timezone": "Europe/Berlin",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 3.0,
+     "shifted_day_error_pct": 15.6,
+     "daily": [
+      {
+       "date": "2026-10-21",
+       "ad_server": 87964,
+       "dsp": 90760
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 106601,
+       "dsp": 109930
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 78723,
+       "dsp": 80722
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 67614,
+       "dsp": 69389
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 74869,
+       "dsp": 77411
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 105555,
+       "dsp": 108737
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 95005,
+       "dsp": 98351
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 89970,
+       "dsp": 92938
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 82396,
+       "dsp": 84901
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 94468,
+       "dsp": 97204
+      },
+      {
+       "date": "2026-10-31",
+       "ad_server": 77993,
+       "dsp": 79836
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 82581,
+       "dsp": 85108
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 104700,
+       "dsp": 108485
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 110017,
+       "dsp": 113657
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 95555,
+       "dsp": 97810
+      }
+     ]
     },
     {
      "campaign_id": "C001",
@@ -100,7 +179,86 @@
      "date_shift_suspected": false,
      "dsp_report_timezone": "Europe/Berlin",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 3.7,
+     "shifted_day_error_pct": 15.8,
+     "daily": [
+      {
+       "date": "2026-10-21",
+       "ad_server": 100190,
+       "dsp": 103347
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 86401,
+       "dsp": 89715
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 102339,
+       "dsp": 105679
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 80950,
+       "dsp": 84556
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 68447,
+       "dsp": 71340
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 99605,
+       "dsp": 103687
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 103447,
+       "dsp": 106983
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 89739,
+       "dsp": 92800
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 103149,
+       "dsp": 107798
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 92141,
+       "dsp": 95945
+      },
+      {
+       "date": "2026-10-31",
+       "ad_server": 78942,
+       "dsp": 82077
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 73516,
+       "dsp": 75988
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 81292,
+       "dsp": 84386
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 94888,
+       "dsp": 97939
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 85732,
+       "dsp": 88695
+      }
+     ]
     },
     {
      "campaign_id": "C001",
@@ -130,7 +288,86 @@
      "date_shift_suspected": false,
      "dsp_report_timezone": "Europe/Berlin",
      "underdelivered": true,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 3.8,
+     "shifted_day_error_pct": 11.5,
+     "daily": [
+      {
+       "date": "2026-10-21",
+       "ad_server": 50723,
+       "dsp": 52999
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 54468,
+       "dsp": 56741
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 40694,
+       "dsp": 42040
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 40756,
+       "dsp": 42020
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 41292,
+       "dsp": 43140
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 43060,
+       "dsp": 44940
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 53640,
+       "dsp": 55598
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 51923,
+       "dsp": 53516
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 41839,
+       "dsp": 43308
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 40945,
+       "dsp": 42349
+      },
+      {
+       "date": "2026-10-31",
+       "ad_server": 40146,
+       "dsp": 41949
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 34358,
+       "dsp": 35700
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 47592,
+       "dsp": 49123
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 51012,
+       "dsp": 52777
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 56910,
+       "dsp": 59516
+      }
+     ]
     },
     {
      "campaign_id": "C001",
@@ -160,7 +397,86 @@
      "date_shift_suspected": false,
      "dsp_report_timezone": "Europe/Berlin",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 3.7,
+     "shifted_day_error_pct": 13.5,
+     "daily": [
+      {
+       "date": "2026-10-21",
+       "ad_server": 89312,
+       "dsp": 91900
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 95159,
+       "dsp": 99040
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 97769,
+       "dsp": 100714
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 61532,
+       "dsp": 64133
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 61140,
+       "dsp": 63210
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 80018,
+       "dsp": 83483
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 96549,
+       "dsp": 100547
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 88542,
+       "dsp": 91322
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 93565,
+       "dsp": 97485
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 92033,
+       "dsp": 95184
+      },
+      {
+       "date": "2026-10-31",
+       "ad_server": 62969,
+       "dsp": 65607
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 71898,
+       "dsp": 74981
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 84290,
+       "dsp": 87349
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 94705,
+       "dsp": 97480
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 106588,
+       "dsp": 111320
+      }
+     ]
     },
     {
      "campaign_id": "C001",
@@ -190,7 +506,86 @@
      "date_shift_suspected": false,
      "dsp_report_timezone": "Europe/Berlin",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 2.5,
+     "shifted_day_error_pct": 19.9,
+     "daily": [
+      {
+       "date": "2026-10-21",
+       "ad_server": 65274,
+       "dsp": 67148
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 53622,
+       "dsp": 54638
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 46170,
+       "dsp": 47360
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 47903,
+       "dsp": 49049
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 39952,
+       "dsp": 40938
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 57849,
+       "dsp": 59456
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 67757,
+       "dsp": 69732
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 50977,
+       "dsp": 52277
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 58120,
+       "dsp": 59514
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 51304,
+       "dsp": 52656
+      },
+      {
+       "date": "2026-10-31",
+       "ad_server": 46733,
+       "dsp": 47541
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 42214,
+       "dsp": 43426
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 64689,
+       "dsp": 66344
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 52350,
+       "dsp": 53659
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 66265,
+       "dsp": 67469
+      }
+     ]
     }
    ],
    "daily": [
@@ -335,7 +730,141 @@
      "date_shift_suspected": true,
      "dsp_report_timezone": "America/New_York",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 21.5,
+     "shifted_day_error_pct": 2.7,
+     "daily": [
+      {
+       "date": "2026-10-04",
+       "ad_server": 0,
+       "dsp": 65396
+      },
+      {
+       "date": "2026-10-05",
+       "ad_server": 63827,
+       "dsp": 58306
+      },
+      {
+       "date": "2026-10-06",
+       "ad_server": 56507,
+       "dsp": 68688
+      },
+      {
+       "date": "2026-10-07",
+       "ad_server": 67342,
+       "dsp": 63928
+      },
+      {
+       "date": "2026-10-08",
+       "ad_server": 62369,
+       "dsp": 57163
+      },
+      {
+       "date": "2026-10-09",
+       "ad_server": 55505,
+       "dsp": 46877
+      },
+      {
+       "date": "2026-10-10",
+       "ad_server": 45655,
+       "dsp": 51704
+      },
+      {
+       "date": "2026-10-11",
+       "ad_server": 50503,
+       "dsp": 53746
+      },
+      {
+       "date": "2026-10-12",
+       "ad_server": 52216,
+       "dsp": 56128
+      },
+      {
+       "date": "2026-10-13",
+       "ad_server": 54924,
+       "dsp": 62909
+      },
+      {
+       "date": "2026-10-14",
+       "ad_server": 61058,
+       "dsp": 61433
+      },
+      {
+       "date": "2026-10-15",
+       "ad_server": 59457,
+       "dsp": 58701
+      },
+      {
+       "date": "2026-10-16",
+       "ad_server": 57094,
+       "dsp": 43290
+      },
+      {
+       "date": "2026-10-17",
+       "ad_server": 42422,
+       "dsp": 49427
+      },
+      {
+       "date": "2026-10-18",
+       "ad_server": 48318,
+       "dsp": 59298
+      },
+      {
+       "date": "2026-10-19",
+       "ad_server": 57892,
+       "dsp": 68785
+      },
+      {
+       "date": "2026-10-20",
+       "ad_server": 67544,
+       "dsp": 71237
+      },
+      {
+       "date": "2026-10-21",
+       "ad_server": 68970,
+       "dsp": 59397
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 57613,
+       "dsp": 64170
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 62950,
+       "dsp": 45188
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 44153,
+       "dsp": 41500
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 40292,
+       "dsp": 67412
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 65296,
+       "dsp": 62770
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 60788,
+       "dsp": 67797
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 66374,
+       "dsp": 66889
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 64913,
+       "dsp": 0
+      }
+     ]
     },
     {
      "campaign_id": "C002",
@@ -365,7 +894,141 @@
      "date_shift_suspected": true,
      "dsp_report_timezone": "America/New_York",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 21.8,
+     "shifted_day_error_pct": 2.4,
+     "daily": [
+      {
+       "date": "2026-10-04",
+       "ad_server": 0,
+       "dsp": 10138
+      },
+      {
+       "date": "2026-10-05",
+       "ad_server": 9965,
+       "dsp": 10559
+      },
+      {
+       "date": "2026-10-06",
+       "ad_server": 10255,
+       "dsp": 10916
+      },
+      {
+       "date": "2026-10-07",
+       "ad_server": 10688,
+       "dsp": 9974
+      },
+      {
+       "date": "2026-10-08",
+       "ad_server": 9699,
+       "dsp": 11008
+      },
+      {
+       "date": "2026-10-09",
+       "ad_server": 10716,
+       "dsp": 8684
+      },
+      {
+       "date": "2026-10-10",
+       "ad_server": 8510,
+       "dsp": 7008
+      },
+      {
+       "date": "2026-10-11",
+       "ad_server": 6841,
+       "dsp": 11849
+      },
+      {
+       "date": "2026-10-12",
+       "ad_server": 11592,
+       "dsp": 11312
+      },
+      {
+       "date": "2026-10-13",
+       "ad_server": 11103,
+       "dsp": 12062
+      },
+      {
+       "date": "2026-10-14",
+       "ad_server": 11721,
+       "dsp": 11126
+      },
+      {
+       "date": "2026-10-15",
+       "ad_server": 10818,
+       "dsp": 9687
+      },
+      {
+       "date": "2026-10-16",
+       "ad_server": 9511,
+       "dsp": 8446
+      },
+      {
+       "date": "2026-10-17",
+       "ad_server": 8304,
+       "dsp": 9071
+      },
+      {
+       "date": "2026-10-18",
+       "ad_server": 8843,
+       "dsp": 9717
+      },
+      {
+       "date": "2026-10-19",
+       "ad_server": 9482,
+       "dsp": 11935
+      },
+      {
+       "date": "2026-10-20",
+       "ad_server": 11656,
+       "dsp": 11056
+      },
+      {
+       "date": "2026-10-21",
+       "ad_server": 10791,
+       "dsp": 10407
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 10134,
+       "dsp": 9719
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 9512,
+       "dsp": 8518
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 8297,
+       "dsp": 7394
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 7220,
+       "dsp": 11504
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 11259,
+       "dsp": 12104
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 11728,
+       "dsp": 9527
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 9346,
+       "dsp": 11623
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 11350,
+       "dsp": 0
+      }
+     ]
     },
     {
      "campaign_id": "C002",
@@ -395,7 +1058,141 @@
      "date_shift_suspected": true,
      "dsp_report_timezone": "America/New_York",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 19.6,
+     "shifted_day_error_pct": 2.9,
+     "daily": [
+      {
+       "date": "2026-10-04",
+       "ad_server": 0,
+       "dsp": 22653
+      },
+      {
+       "date": "2026-10-05",
+       "ad_server": 21984,
+       "dsp": 28237
+      },
+      {
+       "date": "2026-10-06",
+       "ad_server": 27295,
+       "dsp": 22195
+      },
+      {
+       "date": "2026-10-07",
+       "ad_server": 21467,
+       "dsp": 22265
+      },
+      {
+       "date": "2026-10-08",
+       "ad_server": 21636,
+       "dsp": 21392
+      },
+      {
+       "date": "2026-10-09",
+       "ad_server": 20815,
+       "dsp": 20015
+      },
+      {
+       "date": "2026-10-10",
+       "ad_server": 19483,
+       "dsp": 18903
+      },
+      {
+       "date": "2026-10-11",
+       "ad_server": 18400,
+       "dsp": 26506
+      },
+      {
+       "date": "2026-10-12",
+       "ad_server": 25661,
+       "dsp": 22910
+      },
+      {
+       "date": "2026-10-13",
+       "ad_server": 22403,
+       "dsp": 22242
+      },
+      {
+       "date": "2026-10-14",
+       "ad_server": 21789,
+       "dsp": 22202
+      },
+      {
+       "date": "2026-10-15",
+       "ad_server": 21575,
+       "dsp": 20471
+      },
+      {
+       "date": "2026-10-16",
+       "ad_server": 20039,
+       "dsp": 17239
+      },
+      {
+       "date": "2026-10-17",
+       "ad_server": 16658,
+       "dsp": 16532
+      },
+      {
+       "date": "2026-10-18",
+       "ad_server": 15995,
+       "dsp": 20967
+      },
+      {
+       "date": "2026-10-19",
+       "ad_server": 20410,
+       "dsp": 27762
+      },
+      {
+       "date": "2026-10-20",
+       "ad_server": 26800,
+       "dsp": 25983
+      },
+      {
+       "date": "2026-10-21",
+       "ad_server": 25339,
+       "dsp": 26535
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 25804,
+       "dsp": 25993
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 25227,
+       "dsp": 18174
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 17591,
+       "dsp": 18193
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 17749,
+       "dsp": 22800
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 22135,
+       "dsp": 24598
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 23916,
+       "dsp": 23772
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 22953,
+       "dsp": 24439
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 23799,
+       "dsp": 0
+      }
+     ]
     },
     {
      "campaign_id": "C002",
@@ -425,7 +1222,141 @@
      "date_shift_suspected": true,
      "dsp_report_timezone": "America/New_York",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 20.1,
+     "shifted_day_error_pct": 3.6,
+     "daily": [
+      {
+       "date": "2026-10-04",
+       "ad_server": 0,
+       "dsp": 32073
+      },
+      {
+       "date": "2026-10-05",
+       "ad_server": 30823,
+       "dsp": 34261
+      },
+      {
+       "date": "2026-10-06",
+       "ad_server": 33259,
+       "dsp": 30582
+      },
+      {
+       "date": "2026-10-07",
+       "ad_server": 29378,
+       "dsp": 31771
+      },
+      {
+       "date": "2026-10-08",
+       "ad_server": 30461,
+       "dsp": 31216
+      },
+      {
+       "date": "2026-10-09",
+       "ad_server": 30313,
+       "dsp": 26107
+      },
+      {
+       "date": "2026-10-10",
+       "ad_server": 25313,
+       "dsp": 22793
+      },
+      {
+       "date": "2026-10-11",
+       "ad_server": 22091,
+       "dsp": 25825
+      },
+      {
+       "date": "2026-10-12",
+       "ad_server": 25002,
+       "dsp": 31446
+      },
+      {
+       "date": "2026-10-13",
+       "ad_server": 30438,
+       "dsp": 32598
+      },
+      {
+       "date": "2026-10-14",
+       "ad_server": 31240,
+       "dsp": 33370
+      },
+      {
+       "date": "2026-10-15",
+       "ad_server": 32255,
+       "dsp": 31772
+      },
+      {
+       "date": "2026-10-16",
+       "ad_server": 30756,
+       "dsp": 22525
+      },
+      {
+       "date": "2026-10-17",
+       "ad_server": 21726,
+       "dsp": 23296
+      },
+      {
+       "date": "2026-10-18",
+       "ad_server": 22294,
+       "dsp": 29618
+      },
+      {
+       "date": "2026-10-19",
+       "ad_server": 28660,
+       "dsp": 33415
+      },
+      {
+       "date": "2026-10-20",
+       "ad_server": 32447,
+       "dsp": 30591
+      },
+      {
+       "date": "2026-10-21",
+       "ad_server": 29596,
+       "dsp": 31575
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 30383,
+       "dsp": 25766
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 24785,
+       "dsp": 22782
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 21919,
+       "dsp": 26265
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 25236,
+       "dsp": 28509
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 27629,
+       "dsp": 33384
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 32176,
+       "dsp": 33128
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 31785,
+       "dsp": 33205
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 32099,
+       "dsp": 0
+      }
+     ]
     },
     {
      "campaign_id": "C002",
@@ -455,7 +1386,141 @@
      "date_shift_suspected": true,
      "dsp_report_timezone": "America/New_York",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 20.9,
+     "shifted_day_error_pct": 3.4,
+     "daily": [
+      {
+       "date": "2026-10-04",
+       "ad_server": 0,
+       "dsp": 16110
+      },
+      {
+       "date": "2026-10-05",
+       "ad_server": 15692,
+       "dsp": 19515
+      },
+      {
+       "date": "2026-10-06",
+       "ad_server": 18862,
+       "dsp": 19553
+      },
+      {
+       "date": "2026-10-07",
+       "ad_server": 18852,
+       "dsp": 17240
+      },
+      {
+       "date": "2026-10-08",
+       "ad_server": 16574,
+       "dsp": 18713
+      },
+      {
+       "date": "2026-10-09",
+       "ad_server": 17975,
+       "dsp": 13692
+      },
+      {
+       "date": "2026-10-10",
+       "ad_server": 13253,
+       "dsp": 11792
+      },
+      {
+       "date": "2026-10-11",
+       "ad_server": 11427,
+       "dsp": 17063
+      },
+      {
+       "date": "2026-10-12",
+       "ad_server": 16559,
+       "dsp": 17106
+      },
+      {
+       "date": "2026-10-13",
+       "ad_server": 16648,
+       "dsp": 16317
+      },
+      {
+       "date": "2026-10-14",
+       "ad_server": 15891,
+       "dsp": 16907
+      },
+      {
+       "date": "2026-10-15",
+       "ad_server": 16426,
+       "dsp": 18185
+      },
+      {
+       "date": "2026-10-16",
+       "ad_server": 17502,
+       "dsp": 12529
+      },
+      {
+       "date": "2026-10-17",
+       "ad_server": 12099,
+       "dsp": 13000
+      },
+      {
+       "date": "2026-10-18",
+       "ad_server": 12564,
+       "dsp": 18312
+      },
+      {
+       "date": "2026-10-19",
+       "ad_server": 17811,
+       "dsp": 17677
+      },
+      {
+       "date": "2026-10-20",
+       "ad_server": 17224,
+       "dsp": 19379
+      },
+      {
+       "date": "2026-10-21",
+       "ad_server": 18854,
+       "dsp": 17556
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 16954,
+       "dsp": 17505
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 16870,
+       "dsp": 15297
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 14761,
+       "dsp": 12762
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 12356,
+       "dsp": 18379
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 17665,
+       "dsp": 19382
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 18708,
+       "dsp": 19305
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 18642,
+       "dsp": 17572
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 16917,
+       "dsp": 0
+      }
+     ]
     }
    ],
    "daily": [
@@ -655,7 +1720,111 @@
      "date_shift_suspected": false,
      "dsp_report_timezone": "Europe/Berlin",
      "underdelivered": false,
-     "high_ivt": true
+     "high_ivt": true,
+     "same_day_error_pct": 4.0,
+     "shifted_day_error_pct": 15.3,
+     "daily": [
+      {
+       "date": "2026-10-19",
+       "ad_server": 83066,
+       "dsp": 86813
+      },
+      {
+       "date": "2026-10-20",
+       "ad_server": 76777,
+       "dsp": 79230
+      },
+      {
+       "date": "2026-10-21",
+       "ad_server": 87553,
+       "dsp": 90990
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 72922,
+       "dsp": 75601
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 78296,
+       "dsp": 81017
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 55302,
+       "dsp": 57574
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 60963,
+       "dsp": 63503
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 70648,
+       "dsp": 73709
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 74012,
+       "dsp": 76486
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 72656,
+       "dsp": 76048
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 85044,
+       "dsp": 88309
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 75289,
+       "dsp": 78767
+      },
+      {
+       "date": "2026-10-31",
+       "ad_server": 56594,
+       "dsp": 59039
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 50040,
+       "dsp": 51937
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 65546,
+       "dsp": 68124
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 76820,
+       "dsp": 79941
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 84177,
+       "dsp": 88124
+      },
+      {
+       "date": "2026-11-05",
+       "ad_server": 71998,
+       "dsp": 75123
+      },
+      {
+       "date": "2026-11-06",
+       "ad_server": 63382,
+       "dsp": 65860
+      },
+      {
+       "date": "2026-11-07",
+       "ad_server": 49506,
+       "dsp": 51230
+      }
+     ]
     },
     {
      "campaign_id": "C003",
@@ -685,7 +1854,111 @@
      "date_shift_suspected": false,
      "dsp_report_timezone": "Europe/Berlin",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 3.0,
+     "shifted_day_error_pct": 15.6,
+     "daily": [
+      {
+       "date": "2026-10-19",
+       "ad_server": 43040,
+       "dsp": 44237
+      },
+      {
+       "date": "2026-10-20",
+       "ad_server": 35090,
+       "dsp": 36165
+      },
+      {
+       "date": "2026-10-21",
+       "ad_server": 34802,
+       "dsp": 36040
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 43732,
+       "dsp": 44853
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 40994,
+       "dsp": 42032
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 30254,
+       "dsp": 31302
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 30233,
+       "dsp": 31220
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 41266,
+       "dsp": 42293
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 39671,
+       "dsp": 40737
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 35979,
+       "dsp": 37048
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 33245,
+       "dsp": 34452
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 35033,
+       "dsp": 36080
+      },
+      {
+       "date": "2026-10-31",
+       "ad_server": 32256,
+       "dsp": 33213
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 30630,
+       "dsp": 31552
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 42693,
+       "dsp": 44267
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 45797,
+       "dsp": 46953
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 35649,
+       "dsp": 36749
+      },
+      {
+       "date": "2026-11-05",
+       "ad_server": 42839,
+       "dsp": 44082
+      },
+      {
+       "date": "2026-11-06",
+       "ad_server": 34130,
+       "dsp": 35251
+      },
+      {
+       "date": "2026-11-07",
+       "ad_server": 30370,
+       "dsp": 31191
+      }
+     ]
     },
     {
      "campaign_id": "C003",
@@ -715,7 +1988,111 @@
      "date_shift_suspected": false,
      "dsp_report_timezone": "Europe/Berlin",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 2.8,
+     "shifted_day_error_pct": 13.7,
+     "daily": [
+      {
+       "date": "2026-10-19",
+       "ad_server": 57493,
+       "dsp": 59471
+      },
+      {
+       "date": "2026-10-20",
+       "ad_server": 64974,
+       "dsp": 66304
+      },
+      {
+       "date": "2026-10-21",
+       "ad_server": 56580,
+       "dsp": 58424
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 57792,
+       "dsp": 59612
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 65723,
+       "dsp": 67862
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 48855,
+       "dsp": 50137
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 44615,
+       "dsp": 45790
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 62244,
+       "dsp": 63973
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 71731,
+       "dsp": 74069
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 59778,
+       "dsp": 61369
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 58279,
+       "dsp": 60301
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 62680,
+       "dsp": 64136
+      },
+      {
+       "date": "2026-10-31",
+       "ad_server": 50441,
+       "dsp": 51494
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 48462,
+       "dsp": 49986
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 66491,
+       "dsp": 68235
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 67942,
+       "dsp": 69629
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 66927,
+       "dsp": 68467
+      },
+      {
+       "date": "2026-11-05",
+       "ad_server": 60997,
+       "dsp": 63079
+      },
+      {
+       "date": "2026-11-06",
+       "ad_server": 60161,
+       "dsp": 61451
+      },
+      {
+       "date": "2026-11-07",
+       "ad_server": 45050,
+       "dsp": 46017
+      }
+     ]
     },
     {
      "campaign_id": "C003",
@@ -745,7 +2122,111 @@
      "date_shift_suspected": false,
      "dsp_report_timezone": "Europe/Berlin",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 2.0,
+     "shifted_day_error_pct": 12.2,
+     "daily": [
+      {
+       "date": "2026-10-19",
+       "ad_server": 9393,
+       "dsp": 9606
+      },
+      {
+       "date": "2026-10-20",
+       "ad_server": 10518,
+       "dsp": 10736
+      },
+      {
+       "date": "2026-10-21",
+       "ad_server": 10290,
+       "dsp": 10558
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 12426,
+       "dsp": 12724
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 10795,
+       "dsp": 11038
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 8171,
+       "dsp": 8287
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 9056,
+       "dsp": 9285
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 10113,
+       "dsp": 10264
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 10195,
+       "dsp": 10324
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 10597,
+       "dsp": 10778
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 11434,
+       "dsp": 11658
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 10839,
+       "dsp": 11119
+      },
+      {
+       "date": "2026-10-31",
+       "ad_server": 7266,
+       "dsp": 7446
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 9208,
+       "dsp": 9460
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 10976,
+       "dsp": 11173
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 11624,
+       "dsp": 11843
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 11955,
+       "dsp": 12155
+      },
+      {
+       "date": "2026-11-05",
+       "ad_server": 11224,
+       "dsp": 11439
+      },
+      {
+       "date": "2026-11-06",
+       "ad_server": 11139,
+       "dsp": 11353
+      },
+      {
+       "date": "2026-11-07",
+       "ad_server": 7839,
+       "dsp": 7988
+      }
+     ]
     },
     {
      "campaign_id": "C003",
@@ -775,7 +2256,111 @@
      "date_shift_suspected": false,
      "dsp_report_timezone": "Europe/Berlin",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 3.1,
+     "shifted_day_error_pct": 15.3,
+     "daily": [
+      {
+       "date": "2026-10-19",
+       "ad_server": 13275,
+       "dsp": 13599
+      },
+      {
+       "date": "2026-10-20",
+       "ad_server": 12809,
+       "dsp": 13213
+      },
+      {
+       "date": "2026-10-21",
+       "ad_server": 14563,
+       "dsp": 15124
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 13436,
+       "dsp": 13766
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 13792,
+       "dsp": 14202
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 8673,
+       "dsp": 8913
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 10027,
+       "dsp": 10397
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 13825,
+       "dsp": 14278
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 11493,
+       "dsp": 11790
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 11622,
+       "dsp": 11988
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 13815,
+       "dsp": 14262
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 11655,
+       "dsp": 12052
+      },
+      {
+       "date": "2026-10-31",
+       "ad_server": 9372,
+       "dsp": 9595
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 9910,
+       "dsp": 10242
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 13151,
+       "dsp": 13583
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 14074,
+       "dsp": 14597
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 15155,
+       "dsp": 15537
+      },
+      {
+       "date": "2026-11-05",
+       "ad_server": 12260,
+       "dsp": 12722
+      },
+      {
+       "date": "2026-11-06",
+       "ad_server": 13101,
+       "dsp": 13530
+      },
+      {
+       "date": "2026-11-07",
+       "ad_server": 9929,
+       "dsp": 10238
+      }
+     ]
     }
    ],
    "daily": [
@@ -945,7 +2530,126 @@
      "date_shift_suspected": false,
      "dsp_report_timezone": "Europe/Berlin",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 2.2,
+     "shifted_day_error_pct": 13.5,
+     "daily": [
+      {
+       "date": "2026-10-17",
+       "ad_server": 40059,
+       "dsp": 40977
+      },
+      {
+       "date": "2026-10-18",
+       "ad_server": 40769,
+       "dsp": 41869
+      },
+      {
+       "date": "2026-10-19",
+       "ad_server": 51771,
+       "dsp": 52920
+      },
+      {
+       "date": "2026-10-20",
+       "ad_server": 57980,
+       "dsp": 58975
+      },
+      {
+       "date": "2026-10-21",
+       "ad_server": 53581,
+       "dsp": 54816
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 55084,
+       "dsp": 56100
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 41035,
+       "dsp": 41904
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 33024,
+       "dsp": 33472
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 39861,
+       "dsp": 40524
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 51343,
+       "dsp": 52745
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 54961,
+       "dsp": 56431
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 56788,
+       "dsp": 58232
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 48932,
+       "dsp": 49730
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 49791,
+       "dsp": 51057
+      },
+      {
+       "date": "2026-10-31",
+       "ad_server": 38216,
+       "dsp": 38793
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 39697,
+       "dsp": 40436
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 47021,
+       "dsp": 48025
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 59780,
+       "dsp": 60888
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 52308,
+       "dsp": 53430
+      },
+      {
+       "date": "2026-11-05",
+       "ad_server": 54775,
+       "dsp": 56366
+      },
+      {
+       "date": "2026-11-06",
+       "ad_server": 50450,
+       "dsp": 51784
+      },
+      {
+       "date": "2026-11-07",
+       "ad_server": 35914,
+       "dsp": 36857
+      },
+      {
+       "date": "2026-11-08",
+       "ad_server": 33340,
+       "dsp": 34091
+      }
+     ]
     },
     {
      "campaign_id": "C004",
@@ -975,7 +2679,126 @@
      "date_shift_suspected": false,
      "dsp_report_timezone": "Europe/Berlin",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 2.9,
+     "shifted_day_error_pct": 12.6,
+     "daily": [
+      {
+       "date": "2026-10-17",
+       "ad_server": 48639,
+       "dsp": 50085
+      },
+      {
+       "date": "2026-10-18",
+       "ad_server": 43940,
+       "dsp": 45147
+      },
+      {
+       "date": "2026-10-19",
+       "ad_server": 64931,
+       "dsp": 66890
+      },
+      {
+       "date": "2026-10-20",
+       "ad_server": 74193,
+       "dsp": 76737
+      },
+      {
+       "date": "2026-10-21",
+       "ad_server": 66519,
+       "dsp": 68242
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 56964,
+       "dsp": 58888
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 51129,
+       "dsp": 52617
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 46988,
+       "dsp": 48211
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 47608,
+       "dsp": 48929
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 66151,
+       "dsp": 67613
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 70343,
+       "dsp": 72589
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 62653,
+       "dsp": 64268
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 68021,
+       "dsp": 70285
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 54512,
+       "dsp": 55877
+      },
+      {
+       "date": "2026-10-31",
+       "ad_server": 48294,
+       "dsp": 49694
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 50108,
+       "dsp": 51966
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 56280,
+       "dsp": 57915
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 63839,
+       "dsp": 65499
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 63406,
+       "dsp": 65001
+      },
+      {
+       "date": "2026-11-05",
+       "ad_server": 60415,
+       "dsp": 62601
+      },
+      {
+       "date": "2026-11-06",
+       "ad_server": 53833,
+       "dsp": 55018
+      },
+      {
+       "date": "2026-11-07",
+       "ad_server": 47291,
+       "dsp": 48871
+      },
+      {
+       "date": "2026-11-08",
+       "ad_server": 48845,
+       "dsp": 50125
+      }
+     ]
     },
     {
      "campaign_id": "C004",
@@ -1005,7 +2828,126 @@
      "date_shift_suspected": false,
      "dsp_report_timezone": "Europe/Berlin",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 6.8,
+     "shifted_day_error_pct": 16.1,
+     "daily": [
+      {
+       "date": "2026-10-17",
+       "ad_server": 28190,
+       "dsp": 30019
+      },
+      {
+       "date": "2026-10-18",
+       "ad_server": 24902,
+       "dsp": 26534
+      },
+      {
+       "date": "2026-10-19",
+       "ad_server": 32206,
+       "dsp": 34518
+      },
+      {
+       "date": "2026-10-20",
+       "ad_server": 38248,
+       "dsp": 40818
+      },
+      {
+       "date": "2026-10-21",
+       "ad_server": 37361,
+       "dsp": 39815
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 31955,
+       "dsp": 34209
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 27897,
+       "dsp": 29924
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 21726,
+       "dsp": 23208
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 22094,
+       "dsp": 23522
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 31867,
+       "dsp": 34029
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 31340,
+       "dsp": 33273
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 30619,
+       "dsp": 32551
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 34555,
+       "dsp": 36766
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 33409,
+       "dsp": 35869
+      },
+      {
+       "date": "2026-10-31",
+       "ad_server": 25083,
+       "dsp": 26629
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 26480,
+       "dsp": 28255
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 29124,
+       "dsp": 30913
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 37413,
+       "dsp": 40243
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 37827,
+       "dsp": 40370
+      },
+      {
+       "date": "2026-11-05",
+       "ad_server": 35430,
+       "dsp": 37947
+      },
+      {
+       "date": "2026-11-06",
+       "ad_server": 30869,
+       "dsp": 33172
+      },
+      {
+       "date": "2026-11-07",
+       "ad_server": 21535,
+       "dsp": 23070
+      },
+      {
+       "date": "2026-11-08",
+       "ad_server": 25831,
+       "dsp": 27473
+      }
+     ]
     },
     {
      "campaign_id": "C004",
@@ -1035,7 +2977,126 @@
      "date_shift_suspected": false,
      "dsp_report_timezone": "Europe/Berlin",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 3.8,
+     "shifted_day_error_pct": 14.4,
+     "daily": [
+      {
+       "date": "2026-10-17",
+       "ad_server": 54252,
+       "dsp": 56318
+      },
+      {
+       "date": "2026-10-18",
+       "ad_server": 53089,
+       "dsp": 55496
+      },
+      {
+       "date": "2026-10-19",
+       "ad_server": 73995,
+       "dsp": 76857
+      },
+      {
+       "date": "2026-10-20",
+       "ad_server": 67036,
+       "dsp": 69950
+      },
+      {
+       "date": "2026-10-21",
+       "ad_server": 72244,
+       "dsp": 74689
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 63234,
+       "dsp": 65273
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 59394,
+       "dsp": 61470
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 45302,
+       "dsp": 47141
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 48718,
+       "dsp": 50572
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 58012,
+       "dsp": 59854
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 61453,
+       "dsp": 63672
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 75418,
+       "dsp": 78037
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 69860,
+       "dsp": 72516
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 52977,
+       "dsp": 55050
+      },
+      {
+       "date": "2026-10-31",
+       "ad_server": 51670,
+       "dsp": 53677
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 51000,
+       "dsp": 53242
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 73175,
+       "dsp": 75552
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 75700,
+       "dsp": 79037
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 62514,
+       "dsp": 64594
+      },
+      {
+       "date": "2026-11-05",
+       "ad_server": 56307,
+       "dsp": 58549
+      },
+      {
+       "date": "2026-11-06",
+       "ad_server": 63362,
+       "dsp": 65700
+      },
+      {
+       "date": "2026-11-07",
+       "ad_server": 48508,
+       "dsp": 50185
+      },
+      {
+       "date": "2026-11-08",
+       "ad_server": 51845,
+       "dsp": 54088
+      }
+     ]
     },
     {
      "campaign_id": "C004",
@@ -1065,7 +3126,126 @@
      "date_shift_suspected": false,
      "dsp_report_timezone": "Europe/Berlin",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 2.2,
+     "shifted_day_error_pct": 13.0,
+     "daily": [
+      {
+       "date": "2026-10-17",
+       "ad_server": 39183,
+       "dsp": 40159
+      },
+      {
+       "date": "2026-10-18",
+       "ad_server": 37328,
+       "dsp": 38224
+      },
+      {
+       "date": "2026-10-19",
+       "ad_server": 44997,
+       "dsp": 46012
+      },
+      {
+       "date": "2026-10-20",
+       "ad_server": 49941,
+       "dsp": 50964
+      },
+      {
+       "date": "2026-10-21",
+       "ad_server": 50730,
+       "dsp": 51803
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 55259,
+       "dsp": 56678
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 47833,
+       "dsp": 48521
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 40050,
+       "dsp": 40895
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 40397,
+       "dsp": 41150
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 46578,
+       "dsp": 47337
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 57705,
+       "dsp": 59229
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 59993,
+       "dsp": 61284
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 52371,
+       "dsp": 53454
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 47708,
+       "dsp": 48968
+      },
+      {
+       "date": "2026-10-31",
+       "ad_server": 34465,
+       "dsp": 35018
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 41661,
+       "dsp": 42220
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 45251,
+       "dsp": 46233
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 56106,
+       "dsp": 57680
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 52443,
+       "dsp": 53442
+      },
+      {
+       "date": "2026-11-05",
+       "ad_server": 56518,
+       "dsp": 57989
+      },
+      {
+       "date": "2026-11-06",
+       "ad_server": 48448,
+       "dsp": 49648
+      },
+      {
+       "date": "2026-11-07",
+       "ad_server": 39903,
+       "dsp": 40729
+      },
+      {
+       "date": "2026-11-08",
+       "ad_server": 33208,
+       "dsp": 34075
+      }
+     ]
     }
    ],
    "daily": [
@@ -1250,7 +3430,111 @@
      "date_shift_suspected": false,
      "dsp_report_timezone": "Europe/Berlin",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 2.2,
+     "shifted_day_error_pct": 14.5,
+     "daily": [
+      {
+       "date": "2026-10-18",
+       "ad_server": 49706,
+       "dsp": 50623
+      },
+      {
+       "date": "2026-10-19",
+       "ad_server": 51783,
+       "dsp": 52974
+      },
+      {
+       "date": "2026-10-20",
+       "ad_server": 58867,
+       "dsp": 59787
+      },
+      {
+       "date": "2026-10-21",
+       "ad_server": 72495,
+       "dsp": 73858
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 60121,
+       "dsp": 61841
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 54936,
+       "dsp": 56047
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 52015,
+       "dsp": 52803
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 44997,
+       "dsp": 45688
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 63541,
+       "dsp": 65043
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 66206,
+       "dsp": 68147
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 55311,
+       "dsp": 56384
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 62436,
+       "dsp": 64292
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 62554,
+       "dsp": 63639
+      },
+      {
+       "date": "2026-10-31",
+       "ad_server": 48873,
+       "dsp": 49792
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 40176,
+       "dsp": 40900
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 54036,
+       "dsp": 54898
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 67173,
+       "dsp": 68855
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 65699,
+       "dsp": 67372
+      },
+      {
+       "date": "2026-11-05",
+       "ad_server": 64625,
+       "dsp": 66385
+      },
+      {
+       "date": "2026-11-06",
+       "ad_server": 54262,
+       "dsp": 55579
+      }
+     ]
     },
     {
      "campaign_id": "C005",
@@ -1280,7 +3564,111 @@
      "date_shift_suspected": false,
      "dsp_report_timezone": "Europe/Berlin",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 3.3,
+     "shifted_day_error_pct": 14.4,
+     "daily": [
+      {
+       "date": "2026-10-18",
+       "ad_server": 49526,
+       "dsp": 51390
+      },
+      {
+       "date": "2026-10-19",
+       "ad_server": 66462,
+       "dsp": 68911
+      },
+      {
+       "date": "2026-10-20",
+       "ad_server": 72784,
+       "dsp": 75032
+      },
+      {
+       "date": "2026-10-21",
+       "ad_server": 72452,
+       "dsp": 74431
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 68189,
+       "dsp": 70891
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 72446,
+       "dsp": 74654
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 57126,
+       "dsp": 58867
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 50163,
+       "dsp": 51466
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 58114,
+       "dsp": 59880
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 80643,
+       "dsp": 83607
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 74984,
+       "dsp": 77363
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 73816,
+       "dsp": 75874
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 66088,
+       "dsp": 68667
+      },
+      {
+       "date": "2026-10-31",
+       "ad_server": 57816,
+       "dsp": 59454
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 45397,
+       "dsp": 46947
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 62395,
+       "dsp": 64145
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 74200,
+       "dsp": 77194
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 63629,
+       "dsp": 65330
+      },
+      {
+       "date": "2026-11-05",
+       "ad_server": 69775,
+       "dsp": 72264
+      },
+      {
+       "date": "2026-11-06",
+       "ad_server": 65498,
+       "dsp": 67833
+      }
+     ]
     },
     {
      "campaign_id": "C005",
@@ -1310,7 +3698,111 @@
      "date_shift_suspected": false,
      "dsp_report_timezone": "Europe/Berlin",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 3.9,
+     "shifted_day_error_pct": 11.5,
+     "daily": [
+      {
+       "date": "2026-10-18",
+       "ad_server": 15071,
+       "dsp": 15643
+      },
+      {
+       "date": "2026-10-19",
+       "ad_server": 18756,
+       "dsp": 19352
+      },
+      {
+       "date": "2026-10-20",
+       "ad_server": 19105,
+       "dsp": 19867
+      },
+      {
+       "date": "2026-10-21",
+       "ad_server": 17458,
+       "dsp": 18218
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 18043,
+       "dsp": 18831
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 16127,
+       "dsp": 16642
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 14823,
+       "dsp": 15311
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 15071,
+       "dsp": 15783
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 19510,
+       "dsp": 20257
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 22523,
+       "dsp": 23520
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 19908,
+       "dsp": 20732
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 18637,
+       "dsp": 19282
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 15884,
+       "dsp": 16518
+      },
+      {
+       "date": "2026-10-31",
+       "ad_server": 13452,
+       "dsp": 13930
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 14035,
+       "dsp": 14495
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 16192,
+       "dsp": 16956
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 18757,
+       "dsp": 19419
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 16704,
+       "dsp": 17407
+      },
+      {
+       "date": "2026-11-05",
+       "ad_server": 16657,
+       "dsp": 17288
+      },
+      {
+       "date": "2026-11-06",
+       "ad_server": 19489,
+       "dsp": 20128
+      }
+     ]
     },
     {
      "campaign_id": "C005",
@@ -1340,7 +3832,111 @@
      "date_shift_suspected": false,
      "dsp_report_timezone": "Europe/Berlin",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 3.8,
+     "shifted_day_error_pct": 15.9,
+     "daily": [
+      {
+       "date": "2026-10-18",
+       "ad_server": 29030,
+       "dsp": 30286
+      },
+      {
+       "date": "2026-10-19",
+       "ad_server": 39179,
+       "dsp": 40636
+      },
+      {
+       "date": "2026-10-20",
+       "ad_server": 44493,
+       "dsp": 46470
+      },
+      {
+       "date": "2026-10-21",
+       "ad_server": 44232,
+       "dsp": 46174
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 33571,
+       "dsp": 34931
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 41576,
+       "dsp": 43301
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 30313,
+       "dsp": 31265
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 30858,
+       "dsp": 32037
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 42255,
+       "dsp": 43599
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 43613,
+       "dsp": 45076
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 38830,
+       "dsp": 40219
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 43609,
+       "dsp": 45522
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 39967,
+       "dsp": 41522
+      },
+      {
+       "date": "2026-10-31",
+       "ad_server": 29088,
+       "dsp": 30056
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 27586,
+       "dsp": 28606
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 35756,
+       "dsp": 36895
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 40628,
+       "dsp": 42356
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 35620,
+       "dsp": 37027
+      },
+      {
+       "date": "2026-11-05",
+       "ad_server": 42281,
+       "dsp": 43563
+      },
+      {
+       "date": "2026-11-06",
+       "ad_server": 39567,
+       "dsp": 41134
+      }
+     ]
     },
     {
      "campaign_id": "C005",
@@ -1370,7 +3966,111 @@
      "date_shift_suspected": false,
      "dsp_report_timezone": null,
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 100.0,
+     "shifted_day_error_pct": null,
+     "daily": [
+      {
+       "date": "2026-10-18",
+       "ad_server": 51465,
+       "dsp": 0
+      },
+      {
+       "date": "2026-10-19",
+       "ad_server": 68575,
+       "dsp": 0
+      },
+      {
+       "date": "2026-10-20",
+       "ad_server": 63121,
+       "dsp": 0
+      },
+      {
+       "date": "2026-10-21",
+       "ad_server": 55873,
+       "dsp": 0
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 60337,
+       "dsp": 0
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 59090,
+       "dsp": 0
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 46367,
+       "dsp": 0
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 52565,
+       "dsp": 0
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 69158,
+       "dsp": 0
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 71447,
+       "dsp": 0
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 56238,
+       "dsp": 0
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 66876,
+       "dsp": 0
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 58650,
+       "dsp": 0
+      },
+      {
+       "date": "2026-10-31",
+       "ad_server": 44120,
+       "dsp": 0
+      },
+      {
+       "date": "2026-11-01",
+       "ad_server": 48500,
+       "dsp": 0
+      },
+      {
+       "date": "2026-11-02",
+       "ad_server": 65100,
+       "dsp": 0
+      },
+      {
+       "date": "2026-11-03",
+       "ad_server": 71837,
+       "dsp": 0
+      },
+      {
+       "date": "2026-11-04",
+       "ad_server": 68345,
+       "dsp": 0
+      },
+      {
+       "date": "2026-11-05",
+       "ad_server": 51595,
+       "dsp": 0
+      },
+      {
+       "date": "2026-11-06",
+       "ad_server": 50014,
+       "dsp": 0
+      }
+     ]
     }
    ],
    "daily": [
@@ -1540,7 +4240,136 @@
      "date_shift_suspected": false,
      "dsp_report_timezone": "Europe/Berlin",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 3.8,
+     "shifted_day_error_pct": 13.0,
+     "daily": [
+      {
+       "date": "2026-10-06",
+       "ad_server": 34044,
+       "dsp": 35465
+      },
+      {
+       "date": "2026-10-07",
+       "ad_server": 28019,
+       "dsp": 29046
+      },
+      {
+       "date": "2026-10-08",
+       "ad_server": 28325,
+       "dsp": 29639
+      },
+      {
+       "date": "2026-10-09",
+       "ad_server": 29559,
+       "dsp": 30532
+      },
+      {
+       "date": "2026-10-10",
+       "ad_server": 20330,
+       "dsp": 21228
+      },
+      {
+       "date": "2026-10-11",
+       "ad_server": 22836,
+       "dsp": 23809
+      },
+      {
+       "date": "2026-10-12",
+       "ad_server": 34384,
+       "dsp": 35655
+      },
+      {
+       "date": "2026-10-13",
+       "ad_server": 35915,
+       "dsp": 37091
+      },
+      {
+       "date": "2026-10-14",
+       "ad_server": 35017,
+       "dsp": 36310
+      },
+      {
+       "date": "2026-10-15",
+       "ad_server": 29136,
+       "dsp": 30138
+      },
+      {
+       "date": "2026-10-16",
+       "ad_server": 25769,
+       "dsp": 26604
+      },
+      {
+       "date": "2026-10-17",
+       "ad_server": 23230,
+       "dsp": 23987
+      },
+      {
+       "date": "2026-10-18",
+       "ad_server": 22610,
+       "dsp": 23471
+      },
+      {
+       "date": "2026-10-19",
+       "ad_server": 28959,
+       "dsp": 29987
+      },
+      {
+       "date": "2026-10-20",
+       "ad_server": 35124,
+       "dsp": 36682
+      },
+      {
+       "date": "2026-10-21",
+       "ad_server": 34688,
+       "dsp": 35971
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 28505,
+       "dsp": 29458
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 28257,
+       "dsp": 29372
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 26867,
+       "dsp": 27743
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 27051,
+       "dsp": 27966
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 33447,
+       "dsp": 34517
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 34619,
+       "dsp": 36232
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 32814,
+       "dsp": 33868
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 33634,
+       "dsp": 35172
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 26336,
+       "dsp": 27448
+      }
+     ]
     },
     {
      "campaign_id": "C006",
@@ -1570,7 +4399,136 @@
      "date_shift_suspected": false,
      "dsp_report_timezone": "Europe/Berlin",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 3.2,
+     "shifted_day_error_pct": 12.0,
+     "daily": [
+      {
+       "date": "2026-10-06",
+       "ad_server": 34056,
+       "dsp": 34926
+      },
+      {
+       "date": "2026-10-07",
+       "ad_server": 33748,
+       "dsp": 35027
+      },
+      {
+       "date": "2026-10-08",
+       "ad_server": 33203,
+       "dsp": 34452
+      },
+      {
+       "date": "2026-10-09",
+       "ad_server": 37753,
+       "dsp": 39078
+      },
+      {
+       "date": "2026-10-10",
+       "ad_server": 23305,
+       "dsp": 23901
+      },
+      {
+       "date": "2026-10-11",
+       "ad_server": 28055,
+       "dsp": 29050
+      },
+      {
+       "date": "2026-10-12",
+       "ad_server": 32840,
+       "dsp": 33988
+      },
+      {
+       "date": "2026-10-13",
+       "ad_server": 34955,
+       "dsp": 36117
+      },
+      {
+       "date": "2026-10-14",
+       "ad_server": 36260,
+       "dsp": 37169
+      },
+      {
+       "date": "2026-10-15",
+       "ad_server": 36092,
+       "dsp": 37066
+      },
+      {
+       "date": "2026-10-16",
+       "ad_server": 29399,
+       "dsp": 30150
+      },
+      {
+       "date": "2026-10-17",
+       "ad_server": 25297,
+       "dsp": 25936
+      },
+      {
+       "date": "2026-10-18",
+       "ad_server": 24139,
+       "dsp": 24997
+      },
+      {
+       "date": "2026-10-19",
+       "ad_server": 32346,
+       "dsp": 33534
+      },
+      {
+       "date": "2026-10-20",
+       "ad_server": 41542,
+       "dsp": 43096
+      },
+      {
+       "date": "2026-10-21",
+       "ad_server": 37532,
+       "dsp": 38420
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 36945,
+       "dsp": 38320
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 36927,
+       "dsp": 37844
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 29482,
+       "dsp": 30503
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 31063,
+       "dsp": 31900
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 38558,
+       "dsp": 39993
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 35670,
+       "dsp": 37007
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 37741,
+       "dsp": 39157
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 35388,
+       "dsp": 36248
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 38050,
+       "dsp": 38991
+      }
+     ]
     },
     {
      "campaign_id": "C006",
@@ -1600,7 +4558,136 @@
      "date_shift_suspected": false,
      "dsp_report_timezone": "Europe/Berlin",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 13.7,
+     "shifted_day_error_pct": 20.0,
+     "daily": [
+      {
+       "date": "2026-10-06",
+       "ad_server": 62924,
+       "dsp": 71256
+      },
+      {
+       "date": "2026-10-07",
+       "ad_server": 55973,
+       "dsp": 63543
+      },
+      {
+       "date": "2026-10-08",
+       "ad_server": 47961,
+       "dsp": 54519
+      },
+      {
+       "date": "2026-10-09",
+       "ad_server": 48861,
+       "dsp": 55247
+      },
+      {
+       "date": "2026-10-10",
+       "ad_server": 45299,
+       "dsp": 51582
+      },
+      {
+       "date": "2026-10-11",
+       "ad_server": 40897,
+       "dsp": 46401
+      },
+      {
+       "date": "2026-10-12",
+       "ad_server": 61037,
+       "dsp": 69441
+      },
+      {
+       "date": "2026-10-13",
+       "ad_server": 62768,
+       "dsp": 71745
+      },
+      {
+       "date": "2026-10-14",
+       "ad_server": 50894,
+       "dsp": 57670
+      },
+      {
+       "date": "2026-10-15",
+       "ad_server": 55157,
+       "dsp": 62420
+      },
+      {
+       "date": "2026-10-16",
+       "ad_server": 52232,
+       "dsp": 59235
+      },
+      {
+       "date": "2026-10-17",
+       "ad_server": 38532,
+       "dsp": 43770
+      },
+      {
+       "date": "2026-10-18",
+       "ad_server": 41713,
+       "dsp": 47305
+      },
+      {
+       "date": "2026-10-19",
+       "ad_server": 62635,
+       "dsp": 71465
+      },
+      {
+       "date": "2026-10-20",
+       "ad_server": 56247,
+       "dsp": 63922
+      },
+      {
+       "date": "2026-10-21",
+       "ad_server": 56673,
+       "dsp": 64382
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 61742,
+       "dsp": 70683
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 58158,
+       "dsp": 66076
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 43820,
+       "dsp": 49872
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 46135,
+       "dsp": 52826
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 51572,
+       "dsp": 58443
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 58014,
+       "dsp": 66180
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 64159,
+       "dsp": 73100
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 48332,
+       "dsp": 54674
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 45816,
+       "dsp": 52145
+      }
+     ]
     },
     {
      "campaign_id": "C006",
@@ -1630,7 +4717,136 @@
      "date_shift_suspected": false,
      "dsp_report_timezone": "Europe/Berlin",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 2.5,
+     "shifted_day_error_pct": 13.5,
+     "daily": [
+      {
+       "date": "2026-10-06",
+       "ad_server": 59020,
+       "dsp": 60028
+      },
+      {
+       "date": "2026-10-07",
+       "ad_server": 57209,
+       "dsp": 58617
+      },
+      {
+       "date": "2026-10-08",
+       "ad_server": 54522,
+       "dsp": 55553
+      },
+      {
+       "date": "2026-10-09",
+       "ad_server": 47669,
+       "dsp": 48673
+      },
+      {
+       "date": "2026-10-10",
+       "ad_server": 43760,
+       "dsp": 44641
+      },
+      {
+       "date": "2026-10-11",
+       "ad_server": 45940,
+       "dsp": 47347
+      },
+      {
+       "date": "2026-10-12",
+       "ad_server": 63339,
+       "dsp": 64715
+      },
+      {
+       "date": "2026-10-13",
+       "ad_server": 66097,
+       "dsp": 68134
+      },
+      {
+       "date": "2026-10-14",
+       "ad_server": 59726,
+       "dsp": 61526
+      },
+      {
+       "date": "2026-10-15",
+       "ad_server": 49260,
+       "dsp": 50641
+      },
+      {
+       "date": "2026-10-16",
+       "ad_server": 49874,
+       "dsp": 51217
+      },
+      {
+       "date": "2026-10-17",
+       "ad_server": 43091,
+       "dsp": 44222
+      },
+      {
+       "date": "2026-10-18",
+       "ad_server": 40638,
+       "dsp": 41546
+      },
+      {
+       "date": "2026-10-19",
+       "ad_server": 54463,
+       "dsp": 55976
+      },
+      {
+       "date": "2026-10-20",
+       "ad_server": 56567,
+       "dsp": 58033
+      },
+      {
+       "date": "2026-10-21",
+       "ad_server": 58370,
+       "dsp": 59981
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 57788,
+       "dsp": 59478
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 45899,
+       "dsp": 47143
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 39763,
+       "dsp": 40941
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 38080,
+       "dsp": 38976
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 57783,
+       "dsp": 59182
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 62029,
+       "dsp": 63170
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 50512,
+       "dsp": 51661
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 62499,
+       "dsp": 63654
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 50600,
+       "dsp": 52145
+      }
+     ]
     },
     {
      "campaign_id": "C006",
@@ -1660,7 +4876,136 @@
      "date_shift_suspected": false,
      "dsp_report_timezone": "Europe/Berlin",
      "underdelivered": false,
-     "high_ivt": false
+     "high_ivt": false,
+     "same_day_error_pct": 3.8,
+     "shifted_day_error_pct": 13.6,
+     "daily": [
+      {
+       "date": "2026-10-06",
+       "ad_server": 45854,
+       "dsp": 47251
+      },
+      {
+       "date": "2026-10-07",
+       "ad_server": 55315,
+       "dsp": 57589
+      },
+      {
+       "date": "2026-10-08",
+       "ad_server": 54770,
+       "dsp": 56432
+      },
+      {
+       "date": "2026-10-09",
+       "ad_server": 50845,
+       "dsp": 52956
+      },
+      {
+       "date": "2026-10-10",
+       "ad_server": 40642,
+       "dsp": 42370
+      },
+      {
+       "date": "2026-10-11",
+       "ad_server": 38380,
+       "dsp": 40069
+      },
+      {
+       "date": "2026-10-12",
+       "ad_server": 51261,
+       "dsp": 53454
+      },
+      {
+       "date": "2026-10-13",
+       "ad_server": 54013,
+       "dsp": 56313
+      },
+      {
+       "date": "2026-10-14",
+       "ad_server": 54636,
+       "dsp": 56713
+      },
+      {
+       "date": "2026-10-15",
+       "ad_server": 51186,
+       "dsp": 53252
+      },
+      {
+       "date": "2026-10-16",
+       "ad_server": 53528,
+       "dsp": 55227
+      },
+      {
+       "date": "2026-10-17",
+       "ad_server": 34573,
+       "dsp": 35994
+      },
+      {
+       "date": "2026-10-18",
+       "ad_server": 36351,
+       "dsp": 37846
+      },
+      {
+       "date": "2026-10-19",
+       "ad_server": 47267,
+       "dsp": 48938
+      },
+      {
+       "date": "2026-10-20",
+       "ad_server": 44093,
+       "dsp": 45508
+      },
+      {
+       "date": "2026-10-21",
+       "ad_server": 54433,
+       "dsp": 56732
+      },
+      {
+       "date": "2026-10-22",
+       "ad_server": 49963,
+       "dsp": 51606
+      },
+      {
+       "date": "2026-10-23",
+       "ad_server": 42244,
+       "dsp": 43724
+      },
+      {
+       "date": "2026-10-24",
+       "ad_server": 39794,
+       "dsp": 41134
+      },
+      {
+       "date": "2026-10-25",
+       "ad_server": 34158,
+       "dsp": 35330
+      },
+      {
+       "date": "2026-10-26",
+       "ad_server": 49414,
+       "dsp": 51555
+      },
+      {
+       "date": "2026-10-27",
+       "ad_server": 55614,
+       "dsp": 58039
+      },
+      {
+       "date": "2026-10-28",
+       "ad_server": 57483,
+       "dsp": 59265
+      },
+      {
+       "date": "2026-10-29",
+       "ad_server": 51428,
+       "dsp": 53216
+      },
+      {
+       "date": "2026-10-30",
+       "ad_server": 46679,
+       "dsp": 48219
+      }
+     ]
     }
    ],
    "daily": [
