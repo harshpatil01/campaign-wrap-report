@@ -1,29 +1,49 @@
 # Campaign Wrap Report & Discrepancy Check
 
-Turns a finished campaign's platform exports into a reconciled wrap report, and flags every delivery discrepancy between the ad server and the DSP before billing.
+Turns a finished campaign's ad server, DSP and verification exports into a client-ready PDF wrap report, and flags every delivery discrepancy that needs follow-up before billing.
 
-> **Status: work in progress.** Milestones 1 to 3 of 4 are done: synthetic data, the SQL reconciliation pipeline, and the PDF and Excel outputs. Full documentation and sample reports come next.
+**Sample output:** [Brise Home wrap report (PDF)](docs/sample/C006_wrap_report.pdf) · [Lumen Streaming, missing DSP ID (PDF)](docs/sample/C005_wrap_report.pdf) · [Elbe Mobility, date shift (PDF)](docs/sample/C002_wrap_report.pdf) · [Excel discrepancy log](docs/sample/discrepancy_log.xlsx)
+
+| Page 1: KPIs, summary, action list | Page 2: line items and discrepancy check |
+| --- | --- |
+| ![Wrap report page 1](docs/img/report-page1.png) | ![Wrap report page 2](docs/img/report-page2.png) |
 
 ## The problem
 
-After a campaign ends, ad ops compares delivery numbers from the ad server, the DSP and the verification vendor. The numbers never match exactly. A gap of a few percent is normal, but a larger gap, a missing ID or a timezone mix-up has to be found and explained before the client is invoiced. This is usually done by hand in spreadsheets.
+After a campaign ends, ad ops compares delivery numbers from the ad server, the DSP and the verification vendor. They never match exactly. A gap of a few percent is normal, but a larger gap, an ID missing from the trafficking sheet, or a report pulled in the wrong timezone has to be found and explained before the client is invoiced. Then someone builds the wrap report by hand.
 
-## What it does so far
+This project automates both steps on synthetic data.
 
-- Generates realistic **synthetic** exports for 6 campaigns and 30 line items, with 6 types of planted problems ([data/README.md](data/README.md)).
-- Loads them into **DuckDB** and runs a pipeline of plain SQL files ([sql/](sql/)):
-  1. `01_stage.sql` cleans types and IDs
-  2. `02_map.sql` joins each platform to its line item through the trafficking sheet and lists unknown IDs
-  3. `03_reconcile.sql` compares ad server and DSP per line and per day, and detects date shifts
-  4. `04_label_gaps.sql` labels each gap OK / Review / Investigate *(my own exercise, in progress)*
-  5. `05_kpis.sql` calculates delivery, CTR, viewability, IVT, spend, eCPM and billable amounts
-- Builds one **PDF wrap report per campaign** (`reports/<campaign>_wrap_report.pdf`): KPI tiles, a written summary, a prioritised action list, a daily delivery chart, line item results, the discrepancy check and method notes. The summary is built from rules and templates, not AI, so every sentence comes from a number.
-- Builds an **Excel discrepancy log** (`reports/discrepancy_log.xlsx`) for the ops team, with sheets for flags, all lines and unknown IDs.
-- Tests check that every planted problem is caught, that clean lines raise no false flags, and that the reports build.
+## What it does
+
+- **Reconciles three platforms per line item.** It matches ad server, DSP and verification data through the trafficking sheet, and lists IDs that the sheet doesn't know instead of dropping them silently.
+- **Labels every gap** as OK (under 5%), Review (5 to 10%) or Investigate (over 10%). The thresholds are set in [config.toml](config.toml).
+- **Detects a date shift.** It checks whether a DSP report lines up better with the ad server's next day, which is a sign it was pulled in another timezone.
+- **Flags under-delivery** (under 95% of booked) and **high invalid traffic** (over 3%).
+- **Calculates KPIs and billing:** delivery, CTR, viewability, IVT, DSP spend, eCPM, and billable value (ad server count capped at booked volume).
+- **Writes a 2-page PDF per campaign:** KPI tiles, a written summary, a prioritised action list, a daily delivery chart, line results and the discrepancy check.
+- **Writes an Excel discrepancy log** for the ops team, with sheets for flags, all lines and unknown IDs.
+
+The written summary comes from rules and sentence templates, not AI, so every sentence is based on a number in the data.
+
+## Tech stack
+
+| Part | Tool |
+| --- | --- |
+| Data engine | DuckDB, with the logic in plain `.sql` files |
+| Glue and CLI | Python 3.11+ |
+| Charts | matplotlib |
+| PDF | Jinja2 HTML template + WeasyPrint |
+| Excel | openpyxl |
+| Tests and CI | pytest, GitHub Actions |
+
+## Data
+
+All data is **synthetic**, made by [wrap/generate.py](wrap/generate.py) with a fixed seed. It covers 6 fictional advertisers, 30 line items and about 640 daily rows per platform. Six problems are planted on purpose, and an answer key is written next to them. See [data/README.md](data/README.md).
 
 ## Run it
 
-Needs Python 3.11 or newer. The PDF step uses WeasyPrint, which needs Pango: on macOS run `brew install pango` once.
+Needs Python 3.11 or newer. The PDF step uses WeasyPrint, which needs Pango. On macOS, run `brew install pango` once.
 
 ```bash
 git clone https://github.com/harshpatil01/campaign-wrap-report.git
@@ -31,16 +51,83 @@ cd campaign-wrap-report
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
-python -m wrap run      # run the pipeline on data/, print a summary, write reports/
-python -m pytest -q     # run the tests
-python -m wrap generate # rebuild the synthetic data (same seed, same files)
+python -m wrap run       # pipeline + reports -> reports/
+python -m pytest -q      # 16 tests
+python -m wrap generate  # rebuild the synthetic data (same seed, same files)
 ```
 
-Thresholds (5% review, 10% investigate, 95% delivery, 3% IVT) live in [config.toml](config.toml).
+## How it works
 
-## Context
+```mermaid
+flowchart LR
+    A[campaign_plan.csv<br>id_mapping.csv<br>ad_server.csv<br>dsp.csv<br>verification.csv] --> B[01_stage.sql<br>types and IDs]
+    B --> C[02_map.sql<br>join via trafficking sheet]
+    C --> X[map_exceptions<br>unknown IDs]
+    C --> D[03_reconcile.sql<br>gaps + date-shift check]
+    D --> E[04_label_gaps.sql<br>OK / Review / Investigate]
+    E --> F[05_kpis.sql<br>KPIs, flags, billing]
+    F --> G[PDF per campaign]
+    F --> H[Excel discrepancy log]
+    X --> G
+    X --> H
+```
 
-Personal project, built with AI assistance (Claude). The discrepancy check is inspired by a workflow I worked on in digital ad operations. It is rebuilt from scratch on synthetic data and contains no employer code, data or tools.
+`wrap/pipeline.py` loads the CSVs into DuckDB and runs the SQL files in order. Each step is a SQL file you can read on its own.
+
+The gap is `(DSP − ad server) ÷ ad server`. The date-shift check compares each ad server day with the DSP's same day and with its previous day. If the previous day fits more than twice as well, and the same-day error is over 8%, the report is flagged.
+
+## Project structure
+
+```
+config.toml          thresholds and billing settings
+data/                synthetic input CSVs + answer key
+sql/                 the pipeline, one step per file
+wrap/
+  generate.py        synthetic data generator
+  pipeline.py        loads CSVs, runs sql/ in order
+  narrative.py       rule-based summary and action list
+  charts.py          matplotlib charts (2x PNG)
+  report.py          PDF and Excel outputs
+  templates/         HTML template for the PDF
+tests/               pytest, checked against the answer key
+docs/                sample reports and images
+```
+
+## Results
+
+On the sample data, the tests confirm:
+
+- All 6 planted problems are caught: the >10% gap, the 5 to 10% gap, the one-day date shift (all 5 lines of that campaign), the typo'd DSP ID, the under-delivered line and the high-IVT line.
+- None of the other lines is flagged for the same problems.
+- No impressions are lost between the raw export and the final KPIs, and billable volume never exceeds booked.
+
+A full run takes about 12 seconds on a laptop. Most of that time goes into rendering the PDFs.
+
+These results show the logic works on data built to test it. They say nothing about how real platform exports would behave.
+
+## Limitations
+
+- The data is synthetic and cleaner than real exports. Real files have different column names per vendor, extra rows and currency issues.
+- The timezone problem is simplified to a whole-day shift. A real offset of a few hours blurs daily numbers rather than moving them.
+- Thresholds and the billing rule are one common setup. Real contracts differ by client and vendor.
+- Gaps are compared on impressions only. Clicks and spend are reported but not reconciled.
+- The tool doesn't pull data from platform APIs. It reads CSV exports.
+
+**Possible next steps:** per-vendor column mapping, click and spend reconciliation, an optional LLM-written summary that is checked against the numbers, and a small web front end for uploading exports.
+
+## What I learned
+
+<!-- Harsh: edit these into your own words. -->
+- How to reconcile data from several sources with SQL joins, and how to make unmatched rows visible instead of losing them.
+- Why discrepancy thresholds are set on the size of the gap, and how a timezone mismatch can look like a discrepancy on daily data while the totals still match.
+- How to keep business rules in config and SQL files so they can change without touching Python.
+- How to test data logic against an answer key of planted problems.
+
+## Context and authorship
+
+Personal project. The discrepancy check is inspired by a workflow I worked on in digital ad operations. It is rebuilt from scratch on synthetic data and contains no employer code, data, tools or client information.
+
+Built with AI assistance (Claude), which wrote the code and the SQL, including the gap-label query. I chose the project and its scope, and each step was explained to me.
 
 ## License
 
