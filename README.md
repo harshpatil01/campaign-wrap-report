@@ -117,11 +117,11 @@ These results show the logic works on data built to test it. They say nothing ab
 
 ## What I learned
 
-<!-- Harsh: edit these into your own words. -->
-- How to reconcile data from several sources with SQL joins, and how to make unmatched rows visible instead of losing them.
-- Why discrepancy thresholds are set on the size of the gap, and how a timezone mismatch can look like a discrepancy on daily data while the totals still match.
-- How to keep business rules in config and SQL files so they can change without touching Python.
-- How to test data logic against an answer key of planted problems.
+- **Reconciliation is mostly about joins.** Matching three platforms only works through a mapping table, and the rows that don't match are the interesting ones. Listing them separately, instead of letting a join drop them, is what turns a typo in a trafficking sheet into a visible action item.
+- **Look at the size of a gap, not its sign.** A DSP counting 12% less is as much a problem as 12% more, so the labels use `abs()` against thresholds kept in a config file. The ops team can then change the policy without touching code.
+- **Totals can match while the days don't.** A report pulled in another timezone shows big daily gaps but a normal total. Comparing each day with the next one is a simple way to catch it.
+- **Tests need an answer key.** Planting known problems in synthetic data, and checking the tool finds exactly those and nothing else, made it clear when the logic was right.
+- **AI can write the code, but I still need to understand it.** Claude wrote the code for this project. Going through each SQL step until I could explain it was the part that taught me the most.
 
 ## Context and authorship
 
