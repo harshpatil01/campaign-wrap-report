@@ -1,0 +1,6 @@
+campaign_id,advertiser,line_id,format,start_date,end_date,booked_impressions,cpm_eur,budget_eur,ctr_target_pct,viewability_target_pct
+W2026-49,Kai Audio,W2026-49-L1,Display,2026-11-20,2026-12-06,600000,6.0,3600.0,0.1,70.0
+W2026-49,Kai Audio,W2026-49-L2,Display,2026-11-20,2026-12-06,400000,6.0,2400.0,0.1,70.0
+W2026-49,Kai Audio,W2026-49-L3,Native,2026-11-20,2026-12-06,1250000,9.0,11250.0,0.25,70.0
+W2026-49,Kai Audio,W2026-49-L4,Display,2026-11-20,2026-12-06,1100000,6.0,6600.0,0.1,70.0
+W2026-49,Kai Audio,W2026-49-L5,Native,2026-11-20,2026-12-06,750000,9.0,6750.0,0.25,70.0

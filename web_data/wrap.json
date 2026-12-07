@@ -5144,6 +5144,757 @@
    "pdf": "docs/sample/C006_wrap_report.pdf"
   },
   {
+   "campaign_id": "W2026-49",
+   "advertiser": "Kai Audio",
+   "start_date": "2026-11-20",
+   "end_date": "2026-12-06",
+   "line_items": 5,
+   "booked_impressions": 4100000,
+   "delivered_impressions": 4128475,
+   "delivery_pct": 100.7,
+   "ctr_pct": 0.174,
+   "budget_eur": 30600.0,
+   "dsp_spend_eur": 31847.39,
+   "billable_eur": 30529.85,
+   "lines_to_investigate": 0,
+   "lines_to_review": 0,
+   "lines_missing_in_dsp": 0,
+   "lines_date_shifted": 5,
+   "lines_underdelivered": 0,
+   "lines_high_ivt": 0,
+   "closeout": true,
+   "summary": [
+    "The campaign delivered 4,128,475 of 4,100,000 booked impressions (100.7%) across 5 line items, with a CTR of 0.17%.",
+    "2 of 5 line items met the 70% viewability target.",
+    "Media spend in the DSP was \u20ac31,847 against a budget of \u20ac30,600. Billable value, based on ad server counts capped at booked volume, is \u20ac30,530.",
+    "1 item needs follow-up before invoicing (see the action list)."
+   ],
+   "actions": [
+    {
+     "priority": 3,
+     "line_id": "W2026-49-L1",
+     "flag": "Date shift",
+     "detail": "W2026-49-L1, W2026-49-L2, W2026-49-L3, W2026-49-L4, W2026-49-L5: DSP days run one day early (report timezone America/New_York). Totals still match.",
+     "action": "Re-pull the DSP report in the ad server's timezone."
+    }
+   ],
+   "lines": [
+    {
+     "campaign_id": "W2026-49",
+     "advertiser": "Kai Audio",
+     "line_id": "W2026-49-L1",
+     "format": "Display",
+     "start_date": "2026-11-20",
+     "end_date": "2026-12-06",
+     "booked_impressions": 600000,
+     "delivered_impressions": 588309,
+     "delivery_pct": 98.1,
+     "clicks": 567,
+     "ctr_pct": 0.096,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 60.8,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 1.42,
+     "budget_eur": 3600.0,
+     "dsp_spend_eur": 3638.76,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 588309,
+     "billable_eur": 3529.85,
+     "dsp_impressions": 606465,
+     "gap_pct": 3.09,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": true,
+     "dsp_report_timezone": "America/New_York",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 28.8,
+     "shifted_day_error_pct": 3.1,
+     "daily": [
+      {
+       "date": "2026-11-19",
+       "ad_server": 0,
+       "dsp": 41470
+      },
+      {
+       "date": "2026-11-20",
+       "ad_server": 40394,
+       "dsp": 32270
+      },
+      {
+       "date": "2026-11-21",
+       "ad_server": 31044,
+       "dsp": 27488
+      },
+      {
+       "date": "2026-11-22",
+       "ad_server": 26698,
+       "dsp": 34529
+      },
+      {
+       "date": "2026-11-23",
+       "ad_server": 33405,
+       "dsp": 36854
+      },
+      {
+       "date": "2026-11-24",
+       "ad_server": 35844,
+       "dsp": 40167
+      },
+      {
+       "date": "2026-11-25",
+       "ad_server": 39083,
+       "dsp": 37197
+      },
+      {
+       "date": "2026-11-26",
+       "ad_server": 36155,
+       "dsp": 37605
+      },
+      {
+       "date": "2026-11-27",
+       "ad_server": 36226,
+       "dsp": 27757
+      },
+      {
+       "date": "2026-11-28",
+       "ad_server": 27028,
+       "dsp": 34187
+      },
+      {
+       "date": "2026-11-29",
+       "ad_server": 33209,
+       "dsp": 39727
+      },
+      {
+       "date": "2026-11-30",
+       "ad_server": 38328,
+       "dsp": 36560
+      },
+      {
+       "date": "2026-12-01",
+       "ad_server": 35507,
+       "dsp": 46739
+      },
+      {
+       "date": "2026-12-02",
+       "ad_server": 45270,
+       "dsp": 34989
+      },
+      {
+       "date": "2026-12-03",
+       "ad_server": 33908,
+       "dsp": 42454
+      },
+      {
+       "date": "2026-12-04",
+       "ad_server": 41445,
+       "dsp": 27732
+      },
+      {
+       "date": "2026-12-05",
+       "ad_server": 26778,
+       "dsp": 28740
+      },
+      {
+       "date": "2026-12-06",
+       "ad_server": 27987,
+       "dsp": 0
+      }
+     ]
+    },
+    {
+     "campaign_id": "W2026-49",
+     "advertiser": "Kai Audio",
+     "line_id": "W2026-49-L2",
+     "format": "Display",
+     "start_date": "2026-11-20",
+     "end_date": "2026-12-06",
+     "booked_impressions": 400000,
+     "delivered_impressions": 402287,
+     "delivery_pct": 100.6,
+     "clicks": 420,
+     "ctr_pct": 0.104,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 57.8,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 1.3,
+     "budget_eur": 2400.0,
+     "dsp_spend_eur": 2496.77,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 400000,
+     "billable_eur": 2400.0,
+     "dsp_impressions": 416127,
+     "gap_pct": 3.44,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": true,
+     "dsp_report_timezone": "America/New_York",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 24.1,
+     "shifted_day_error_pct": 3.4,
+     "daily": [
+      {
+       "date": "2026-11-19",
+       "ad_server": 0,
+       "dsp": 23228
+      },
+      {
+       "date": "2026-11-20",
+       "ad_server": 22545,
+       "dsp": 20205
+      },
+      {
+       "date": "2026-11-21",
+       "ad_server": 19574,
+       "dsp": 21431
+      },
+      {
+       "date": "2026-11-22",
+       "ad_server": 20660,
+       "dsp": 23251
+      },
+      {
+       "date": "2026-11-23",
+       "ad_server": 22465,
+       "dsp": 27475
+      },
+      {
+       "date": "2026-11-24",
+       "ad_server": 26389,
+       "dsp": 31368
+      },
+      {
+       "date": "2026-11-25",
+       "ad_server": 30452,
+       "dsp": 29864
+      },
+      {
+       "date": "2026-11-26",
+       "ad_server": 29065,
+       "dsp": 24081
+      },
+      {
+       "date": "2026-11-27",
+       "ad_server": 23268,
+       "dsp": 17120
+      },
+      {
+       "date": "2026-11-28",
+       "ad_server": 16576,
+       "dsp": 19867
+      },
+      {
+       "date": "2026-11-29",
+       "ad_server": 19266,
+       "dsp": 22587
+      },
+      {
+       "date": "2026-11-30",
+       "ad_server": 21708,
+       "dsp": 29777
+      },
+      {
+       "date": "2026-12-01",
+       "ad_server": 28708,
+       "dsp": 31371
+      },
+      {
+       "date": "2026-12-02",
+       "ad_server": 30135,
+       "dsp": 30143
+      },
+      {
+       "date": "2026-12-03",
+       "ad_server": 29135,
+       "dsp": 22175
+      },
+      {
+       "date": "2026-12-04",
+       "ad_server": 21381,
+       "dsp": 21825
+      },
+      {
+       "date": "2026-12-05",
+       "ad_server": 21159,
+       "dsp": 20359
+      },
+      {
+       "date": "2026-12-06",
+       "ad_server": 19801,
+       "dsp": 0
+      }
+     ]
+    },
+    {
+     "campaign_id": "W2026-49",
+     "advertiser": "Kai Audio",
+     "line_id": "W2026-49-L3",
+     "format": "Native",
+     "start_date": "2026-11-20",
+     "end_date": "2026-12-06",
+     "booked_impressions": 1250000,
+     "delivered_impressions": 1277745,
+     "delivery_pct": 102.2,
+     "clicks": 3128,
+     "ctr_pct": 0.245,
+     "ctr_target_pct": 0.25,
+     "viewability_pct": 71.4,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 1.06,
+     "budget_eur": 11250.0,
+     "dsp_spend_eur": 11891.67,
+     "ecpm_eur": 9.0,
+     "billable_impressions": 1250000,
+     "billable_eur": 11250.0,
+     "dsp_impressions": 1321293,
+     "gap_pct": 3.41,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": true,
+     "dsp_report_timezone": "America/New_York",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 20.6,
+     "shifted_day_error_pct": 3.4,
+     "daily": [
+      {
+       "date": "2026-11-19",
+       "ad_server": 0,
+       "dsp": 80876
+      },
+      {
+       "date": "2026-11-20",
+       "ad_server": 78052,
+       "dsp": 62754
+      },
+      {
+       "date": "2026-11-21",
+       "ad_server": 60971,
+       "dsp": 60711
+      },
+      {
+       "date": "2026-11-22",
+       "ad_server": 58561,
+       "dsp": 80924
+      },
+      {
+       "date": "2026-11-23",
+       "ad_server": 77785,
+       "dsp": 83090
+      },
+      {
+       "date": "2026-11-24",
+       "ad_server": 80676,
+       "dsp": 90544
+      },
+      {
+       "date": "2026-11-25",
+       "ad_server": 87863,
+       "dsp": 94003
+      },
+      {
+       "date": "2026-11-26",
+       "ad_server": 91471,
+       "dsp": 86439
+      },
+      {
+       "date": "2026-11-27",
+       "ad_server": 83757,
+       "dsp": 69915
+      },
+      {
+       "date": "2026-11-28",
+       "ad_server": 67226,
+       "dsp": 73828
+      },
+      {
+       "date": "2026-11-29",
+       "ad_server": 71413,
+       "dsp": 88243
+      },
+      {
+       "date": "2026-11-30",
+       "ad_server": 85416,
+       "dsp": 81043
+      },
+      {
+       "date": "2026-12-01",
+       "ad_server": 78488,
+       "dsp": 82784
+      },
+      {
+       "date": "2026-12-02",
+       "ad_server": 80472,
+       "dsp": 78694
+      },
+      {
+       "date": "2026-12-03",
+       "ad_server": 76120,
+       "dsp": 77324
+      },
+      {
+       "date": "2026-12-04",
+       "ad_server": 74437,
+       "dsp": 72556
+      },
+      {
+       "date": "2026-12-05",
+       "ad_server": 69578,
+       "dsp": 57565
+      },
+      {
+       "date": "2026-12-06",
+       "ad_server": 55459,
+       "dsp": 0
+      }
+     ]
+    },
+    {
+     "campaign_id": "W2026-49",
+     "advertiser": "Kai Audio",
+     "line_id": "W2026-49-L4",
+     "format": "Display",
+     "start_date": "2026-11-20",
+     "end_date": "2026-12-06",
+     "booked_impressions": 1100000,
+     "delivered_impressions": 1100387,
+     "delivery_pct": 100.0,
+     "clicks": 1136,
+     "ctr_pct": 0.103,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 55.7,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 1.34,
+     "budget_eur": 6600.0,
+     "dsp_spend_eur": 6814.35,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 1100000,
+     "billable_eur": 6600.0,
+     "dsp_impressions": 1135724,
+     "gap_pct": 3.21,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": true,
+     "dsp_report_timezone": "America/New_York",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 29.0,
+     "shifted_day_error_pct": 3.2,
+     "daily": [
+      {
+       "date": "2026-11-19",
+       "ad_server": 0,
+       "dsp": 64884
+      },
+      {
+       "date": "2026-11-20",
+       "ad_server": 62815,
+       "dsp": 57220
+      },
+      {
+       "date": "2026-11-21",
+       "ad_server": 55711,
+       "dsp": 50418
+      },
+      {
+       "date": "2026-11-22",
+       "ad_server": 48641,
+       "dsp": 82549
+      },
+      {
+       "date": "2026-11-23",
+       "ad_server": 79923,
+       "dsp": 69504
+      },
+      {
+       "date": "2026-11-24",
+       "ad_server": 67394,
+       "dsp": 80836
+      },
+      {
+       "date": "2026-11-25",
+       "ad_server": 78114,
+       "dsp": 65914
+      },
+      {
+       "date": "2026-11-26",
+       "ad_server": 64129,
+       "dsp": 66436
+      },
+      {
+       "date": "2026-11-27",
+       "ad_server": 64664,
+       "dsp": 59623
+      },
+      {
+       "date": "2026-11-28",
+       "ad_server": 57799,
+       "dsp": 47754
+      },
+      {
+       "date": "2026-11-29",
+       "ad_server": 45972,
+       "dsp": 66669
+      },
+      {
+       "date": "2026-11-30",
+       "ad_server": 64875,
+       "dsp": 86768
+      },
+      {
+       "date": "2026-12-01",
+       "ad_server": 83992,
+       "dsp": 79171
+      },
+      {
+       "date": "2026-12-02",
+       "ad_server": 76658,
+       "dsp": 73533
+      },
+      {
+       "date": "2026-12-03",
+       "ad_server": 71617,
+       "dsp": 78476
+      },
+      {
+       "date": "2026-12-04",
+       "ad_server": 75626,
+       "dsp": 47153
+      },
+      {
+       "date": "2026-12-05",
+       "ad_server": 45351,
+       "dsp": 58816
+      },
+      {
+       "date": "2026-12-06",
+       "ad_server": 57106,
+       "dsp": 0
+      }
+     ]
+    },
+    {
+     "campaign_id": "W2026-49",
+     "advertiser": "Kai Audio",
+     "line_id": "W2026-49-L5",
+     "format": "Native",
+     "start_date": "2026-11-20",
+     "end_date": "2026-12-06",
+     "booked_impressions": 750000,
+     "delivered_impressions": 759747,
+     "delivery_pct": 101.3,
+     "clicks": 1930,
+     "ctr_pct": 0.254,
+     "ctr_target_pct": 0.25,
+     "viewability_pct": 73.7,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 1.49,
+     "budget_eur": 6750.0,
+     "dsp_spend_eur": 7005.84,
+     "ecpm_eur": 9.0,
+     "billable_impressions": 750000,
+     "billable_eur": 6750.0,
+     "dsp_impressions": 778428,
+     "gap_pct": 2.46,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": true,
+     "dsp_report_timezone": "America/New_York",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 25.3,
+     "shifted_day_error_pct": 2.5,
+     "daily": [
+      {
+       "date": "2026-11-19",
+       "ad_server": 0,
+       "dsp": 47174
+      },
+      {
+       "date": "2026-11-20",
+       "ad_server": 46425,
+       "dsp": 43897
+      },
+      {
+       "date": "2026-11-21",
+       "ad_server": 43148,
+       "dsp": 40706
+      },
+      {
+       "date": "2026-11-22",
+       "ad_server": 39459,
+       "dsp": 49128
+      },
+      {
+       "date": "2026-11-23",
+       "ad_server": 47933,
+       "dsp": 53823
+      },
+      {
+       "date": "2026-11-24",
+       "ad_server": 52552,
+       "dsp": 47396
+      },
+      {
+       "date": "2026-11-25",
+       "ad_server": 46142,
+       "dsp": 54483
+      },
+      {
+       "date": "2026-11-26",
+       "ad_server": 52843,
+       "dsp": 44612
+      },
+      {
+       "date": "2026-11-27",
+       "ad_server": 43488,
+       "dsp": 34107
+      },
+      {
+       "date": "2026-11-28",
+       "ad_server": 33198,
+       "dsp": 41546
+      },
+      {
+       "date": "2026-11-29",
+       "ad_server": 40784,
+       "dsp": 48121
+      },
+      {
+       "date": "2026-11-30",
+       "ad_server": 46791,
+       "dsp": 46063
+      },
+      {
+       "date": "2026-12-01",
+       "ad_server": 44866,
+       "dsp": 54015
+      },
+      {
+       "date": "2026-12-02",
+       "ad_server": 52586,
+       "dsp": 51051
+      },
+      {
+       "date": "2026-12-03",
+       "ad_server": 49766,
+       "dsp": 44450
+      },
+      {
+       "date": "2026-12-04",
+       "ad_server": 43713,
+       "dsp": 34539
+      },
+      {
+       "date": "2026-12-05",
+       "ad_server": 33676,
+       "dsp": 43317
+      },
+      {
+       "date": "2026-12-06",
+       "ad_server": 42377,
+       "dsp": 0
+      }
+     ]
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-11-19",
+     "ad_server": 0,
+     "dsp": 257632
+    },
+    {
+     "date": "2026-11-20",
+     "ad_server": 250231,
+     "dsp": 216346
+    },
+    {
+     "date": "2026-11-21",
+     "ad_server": 210448,
+     "dsp": 200754
+    },
+    {
+     "date": "2026-11-22",
+     "ad_server": 194019,
+     "dsp": 270381
+    },
+    {
+     "date": "2026-11-23",
+     "ad_server": 261511,
+     "dsp": 270746
+    },
+    {
+     "date": "2026-11-24",
+     "ad_server": 262855,
+     "dsp": 290311
+    },
+    {
+     "date": "2026-11-25",
+     "ad_server": 281654,
+     "dsp": 281461
+    },
+    {
+     "date": "2026-11-26",
+     "ad_server": 273663,
+     "dsp": 259173
+    },
+    {
+     "date": "2026-11-27",
+     "ad_server": 251403,
+     "dsp": 208522
+    },
+    {
+     "date": "2026-11-28",
+     "ad_server": 201827,
+     "dsp": 217182
+    },
+    {
+     "date": "2026-11-29",
+     "ad_server": 210644,
+     "dsp": 265347
+    },
+    {
+     "date": "2026-11-30",
+     "ad_server": 257118,
+     "dsp": 280211
+    },
+    {
+     "date": "2026-12-01",
+     "ad_server": 271561,
+     "dsp": 294080
+    },
+    {
+     "date": "2026-12-02",
+     "ad_server": 285121,
+     "dsp": 268410
+    },
+    {
+     "date": "2026-12-03",
+     "ad_server": 260546,
+     "dsp": 264879
+    },
+    {
+     "date": "2026-12-04",
+     "ad_server": 256602,
+     "dsp": 203805
+    },
+    {
+     "date": "2026-12-05",
+     "ad_server": 196542,
+     "dsp": 208797
+    },
+    {
+     "date": "2026-12-06",
+     "ad_server": 202730,
+     "dsp": 0
+    }
+   ],
+   "pdf": "docs/closeouts/W2026-49_wrap_report.pdf"
+  },
+  {
    "campaign_id": "W2026-48",
    "advertiser": "Fleet Fitness",
    "start_date": "2026-11-06",
