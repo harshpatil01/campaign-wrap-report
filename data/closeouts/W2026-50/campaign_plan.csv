@@ -1,0 +1,6 @@
+campaign_id,advertiser,line_id,format,start_date,end_date,booked_impressions,cpm_eur,budget_eur,ctr_target_pct,viewability_target_pct
+W2026-50,Wattwurm Travel,W2026-50-L1,Native,2026-11-26,2026-12-13,700000,9.0,6300.0,0.25,70.0
+W2026-50,Wattwurm Travel,W2026-50-L2,Display,2026-11-26,2026-12-13,850000,6.0,5100.0,0.1,70.0
+W2026-50,Wattwurm Travel,W2026-50-L3,Video,2026-11-26,2026-12-13,450000,18.0,8100.0,0.6,70.0
+W2026-50,Wattwurm Travel,W2026-50-L4,Video,2026-11-26,2026-12-13,1250000,18.0,22500.0,0.6,70.0
+W2026-50,Wattwurm Travel,W2026-50-L5,Native,2026-11-26,2026-12-13,1400000,9.0,12600.0,0.25,70.0

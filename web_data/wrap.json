@@ -5144,6 +5144,757 @@
    "pdf": "docs/sample/C006_wrap_report.pdf"
   },
   {
+   "campaign_id": "W2026-50",
+   "advertiser": "Wattwurm Travel",
+   "start_date": "2026-11-26",
+   "end_date": "2026-12-13",
+   "line_items": 5,
+   "booked_impressions": 4650000,
+   "delivered_impressions": 4662752,
+   "delivery_pct": 100.3,
+   "ctr_pct": 0.355,
+   "budget_eur": 54600.0,
+   "dsp_spend_eur": 56234.6,
+   "billable_eur": 54223.17,
+   "lines_to_investigate": 0,
+   "lines_to_review": 0,
+   "lines_missing_in_dsp": 0,
+   "lines_date_shifted": 0,
+   "lines_underdelivered": 0,
+   "lines_high_ivt": 1,
+   "closeout": true,
+   "summary": [
+    "The campaign delivered 4,662,752 of 4,650,000 booked impressions (100.3%) across 5 line items, with a CTR of 0.35%.",
+    "3 of 5 line items met the 70% viewability target.",
+    "Media spend in the DSP was \u20ac56,235 against a budget of \u20ac54,600. Billable value, based on ad server counts capped at booked volume, is \u20ac54,223.",
+    "1 item needs follow-up before invoicing (see the action list)."
+   ],
+   "actions": [
+    {
+     "priority": 1,
+     "line_id": "W2026-50-L4",
+     "flag": "High invalid traffic",
+     "detail": "W2026-50-L4 (Video): 6.8% invalid traffic measured.",
+     "action": "Review inventory sources; consider excluding IVT from billing."
+    }
+   ],
+   "lines": [
+    {
+     "campaign_id": "W2026-50",
+     "advertiser": "Wattwurm Travel",
+     "line_id": "W2026-50-L1",
+     "format": "Native",
+     "start_date": "2026-11-26",
+     "end_date": "2026-12-13",
+     "booked_impressions": 700000,
+     "delivered_impressions": 720144,
+     "delivery_pct": 102.9,
+     "clicks": 1821,
+     "ctr_pct": 0.253,
+     "ctr_target_pct": 0.25,
+     "viewability_pct": 71.4,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 1.12,
+     "budget_eur": 6300.0,
+     "dsp_spend_eur": 6690.75,
+     "ecpm_eur": 9.0,
+     "billable_impressions": 700000,
+     "billable_eur": 6300.0,
+     "dsp_impressions": 743416,
+     "gap_pct": 3.23,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 3.2,
+     "shifted_day_error_pct": 9.8,
+     "daily": [
+      {
+       "date": "2026-11-26",
+       "ad_server": 42653,
+       "dsp": 44095
+      },
+      {
+       "date": "2026-11-27",
+       "ad_server": 41309,
+       "dsp": 42647
+      },
+      {
+       "date": "2026-11-28",
+       "ad_server": 37143,
+       "dsp": 38355
+      },
+      {
+       "date": "2026-11-29",
+       "ad_server": 33826,
+       "dsp": 34610
+      },
+      {
+       "date": "2026-11-30",
+       "ad_server": 45548,
+       "dsp": 47140
+      },
+      {
+       "date": "2026-12-01",
+       "ad_server": 44471,
+       "dsp": 46051
+      },
+      {
+       "date": "2026-12-02",
+       "ad_server": 43449,
+       "dsp": 45070
+      },
+      {
+       "date": "2026-12-03",
+       "ad_server": 43223,
+       "dsp": 44381
+      },
+      {
+       "date": "2026-12-04",
+       "ad_server": 36893,
+       "dsp": 38086
+      },
+      {
+       "date": "2026-12-05",
+       "ad_server": 34203,
+       "dsp": 35428
+      },
+      {
+       "date": "2026-12-06",
+       "ad_server": 37420,
+       "dsp": 38770
+      },
+      {
+       "date": "2026-12-07",
+       "ad_server": 41483,
+       "dsp": 42473
+      },
+      {
+       "date": "2026-12-08",
+       "ad_server": 46014,
+       "dsp": 47293
+      },
+      {
+       "date": "2026-12-09",
+       "ad_server": 41650,
+       "dsp": 43003
+      },
+      {
+       "date": "2026-12-10",
+       "ad_server": 38353,
+       "dsp": 39480
+      },
+      {
+       "date": "2026-12-11",
+       "ad_server": 39365,
+       "dsp": 40679
+      },
+      {
+       "date": "2026-12-12",
+       "ad_server": 36394,
+       "dsp": 37772
+      },
+      {
+       "date": "2026-12-13",
+       "ad_server": 36747,
+       "dsp": 38083
+      }
+     ]
+    },
+    {
+     "campaign_id": "W2026-50",
+     "advertiser": "Wattwurm Travel",
+     "line_id": "W2026-50-L2",
+     "format": "Display",
+     "start_date": "2026-11-26",
+     "end_date": "2026-12-13",
+     "booked_impressions": 850000,
+     "delivered_impressions": 866322,
+     "delivery_pct": 101.9,
+     "clicks": 905,
+     "ctr_pct": 0.104,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 58.8,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.9,
+     "budget_eur": 5100.0,
+     "dsp_spend_eur": 5304.68,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 850000,
+     "billable_eur": 5100.0,
+     "dsp_impressions": 884114,
+     "gap_pct": 2.05,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 2.1,
+     "shifted_day_error_pct": 16.4,
+     "daily": [
+      {
+       "date": "2026-11-26",
+       "ad_server": 60808,
+       "dsp": 61810
+      },
+      {
+       "date": "2026-11-27",
+       "ad_server": 46898,
+       "dsp": 47858
+      },
+      {
+       "date": "2026-11-28",
+       "ad_server": 36474,
+       "dsp": 37205
+      },
+      {
+       "date": "2026-11-29",
+       "ad_server": 36179,
+       "dsp": 36764
+      },
+      {
+       "date": "2026-11-30",
+       "ad_server": 54494,
+       "dsp": 55262
+      },
+      {
+       "date": "2026-12-01",
+       "ad_server": 54496,
+       "dsp": 55654
+      },
+      {
+       "date": "2026-12-02",
+       "ad_server": 63991,
+       "dsp": 65825
+      },
+      {
+       "date": "2026-12-03",
+       "ad_server": 46946,
+       "dsp": 48130
+      },
+      {
+       "date": "2026-12-04",
+       "ad_server": 52482,
+       "dsp": 53700
+      },
+      {
+       "date": "2026-12-05",
+       "ad_server": 39657,
+       "dsp": 40286
+      },
+      {
+       "date": "2026-12-06",
+       "ad_server": 39240,
+       "dsp": 40072
+      },
+      {
+       "date": "2026-12-07",
+       "ad_server": 46973,
+       "dsp": 47684
+      },
+      {
+       "date": "2026-12-08",
+       "ad_server": 51240,
+       "dsp": 52072
+      },
+      {
+       "date": "2026-12-09",
+       "ad_server": 55595,
+       "dsp": 56778
+      },
+      {
+       "date": "2026-12-10",
+       "ad_server": 54782,
+       "dsp": 56106
+      },
+      {
+       "date": "2026-12-11",
+       "ad_server": 51711,
+       "dsp": 52652
+      },
+      {
+       "date": "2026-12-12",
+       "ad_server": 35506,
+       "dsp": 36341
+      },
+      {
+       "date": "2026-12-13",
+       "ad_server": 38850,
+       "dsp": 39915
+      }
+     ]
+    },
+    {
+     "campaign_id": "W2026-50",
+     "advertiser": "Wattwurm Travel",
+     "line_id": "W2026-50-L3",
+     "format": "Video",
+     "start_date": "2026-11-26",
+     "end_date": "2026-12-13",
+     "booked_impressions": 450000,
+     "delivered_impressions": 443142,
+     "delivery_pct": 98.5,
+     "clicks": 2615,
+     "ctr_pct": 0.59,
+     "ctr_target_pct": 0.6,
+     "viewability_pct": 76.4,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 1.45,
+     "budget_eur": 8100.0,
+     "dsp_spend_eur": 8223.42,
+     "ecpm_eur": 18.0,
+     "billable_impressions": 443142,
+     "billable_eur": 7976.56,
+     "dsp_impressions": 456856,
+     "gap_pct": 3.09,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 3.1,
+     "shifted_day_error_pct": 12.3,
+     "daily": [
+      {
+       "date": "2026-11-26",
+       "ad_server": 27354,
+       "dsp": 28246
+      },
+      {
+       "date": "2026-11-27",
+       "ad_server": 27971,
+       "dsp": 28792
+      },
+      {
+       "date": "2026-11-28",
+       "ad_server": 18735,
+       "dsp": 19305
+      },
+      {
+       "date": "2026-11-29",
+       "ad_server": 19911,
+       "dsp": 20652
+      },
+      {
+       "date": "2026-11-30",
+       "ad_server": 23310,
+       "dsp": 24076
+      },
+      {
+       "date": "2026-12-01",
+       "ad_server": 28306,
+       "dsp": 29213
+      },
+      {
+       "date": "2026-12-02",
+       "ad_server": 29773,
+       "dsp": 30773
+      },
+      {
+       "date": "2026-12-03",
+       "ad_server": 27746,
+       "dsp": 28566
+      },
+      {
+       "date": "2026-12-04",
+       "ad_server": 22371,
+       "dsp": 22937
+      },
+      {
+       "date": "2026-12-05",
+       "ad_server": 21194,
+       "dsp": 21736
+      },
+      {
+       "date": "2026-12-06",
+       "ad_server": 21551,
+       "dsp": 22102
+      },
+      {
+       "date": "2026-12-07",
+       "ad_server": 25648,
+       "dsp": 26464
+      },
+      {
+       "date": "2026-12-08",
+       "ad_server": 30264,
+       "dsp": 31243
+      },
+      {
+       "date": "2026-12-09",
+       "ad_server": 29748,
+       "dsp": 30644
+      },
+      {
+       "date": "2026-12-10",
+       "ad_server": 23817,
+       "dsp": 24500
+      },
+      {
+       "date": "2026-12-11",
+       "ad_server": 22605,
+       "dsp": 23285
+      },
+      {
+       "date": "2026-12-12",
+       "ad_server": 20503,
+       "dsp": 21247
+      },
+      {
+       "date": "2026-12-13",
+       "ad_server": 22335,
+       "dsp": 23075
+      }
+     ]
+    },
+    {
+     "campaign_id": "W2026-50",
+     "advertiser": "Wattwurm Travel",
+     "line_id": "W2026-50-L4",
+     "format": "Video",
+     "start_date": "2026-11-26",
+     "end_date": "2026-12-13",
+     "booked_impressions": 1250000,
+     "delivered_impressions": 1238701,
+     "delivery_pct": 99.1,
+     "clicks": 7739,
+     "ctr_pct": 0.625,
+     "ctr_target_pct": 0.6,
+     "viewability_pct": 82.4,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 6.79,
+     "budget_eur": 22500.0,
+     "dsp_spend_eur": 23163.7,
+     "ecpm_eur": 18.0,
+     "billable_impressions": 1238701,
+     "billable_eur": 22296.62,
+     "dsp_impressions": 1286872,
+     "gap_pct": 3.89,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": true,
+     "same_day_error_pct": 3.9,
+     "shifted_day_error_pct": 17.0,
+     "daily": [
+      {
+       "date": "2026-11-26",
+       "ad_server": 74147,
+       "dsp": 76921
+      },
+      {
+       "date": "2026-11-27",
+       "ad_server": 70904,
+       "dsp": 73530
+      },
+      {
+       "date": "2026-11-28",
+       "ad_server": 60248,
+       "dsp": 62913
+      },
+      {
+       "date": "2026-11-29",
+       "ad_server": 53895,
+       "dsp": 55849
+      },
+      {
+       "date": "2026-11-30",
+       "ad_server": 76579,
+       "dsp": 78966
+      },
+      {
+       "date": "2026-12-01",
+       "ad_server": 71347,
+       "dsp": 74382
+      },
+      {
+       "date": "2026-12-02",
+       "ad_server": 83759,
+       "dsp": 87191
+      },
+      {
+       "date": "2026-12-03",
+       "ad_server": 76870,
+       "dsp": 79919
+      },
+      {
+       "date": "2026-12-04",
+       "ad_server": 64642,
+       "dsp": 67229
+      },
+      {
+       "date": "2026-12-05",
+       "ad_server": 53292,
+       "dsp": 55426
+      },
+      {
+       "date": "2026-12-06",
+       "ad_server": 55935,
+       "dsp": 58022
+      },
+      {
+       "date": "2026-12-07",
+       "ad_server": 83680,
+       "dsp": 87228
+      },
+      {
+       "date": "2026-12-08",
+       "ad_server": 80797,
+       "dsp": 83813
+      },
+      {
+       "date": "2026-12-09",
+       "ad_server": 88609,
+       "dsp": 92576
+      },
+      {
+       "date": "2026-12-10",
+       "ad_server": 64515,
+       "dsp": 66935
+      },
+      {
+       "date": "2026-12-11",
+       "ad_server": 71673,
+       "dsp": 74025
+      },
+      {
+       "date": "2026-12-12",
+       "ad_server": 53990,
+       "dsp": 55861
+      },
+      {
+       "date": "2026-12-13",
+       "ad_server": 53819,
+       "dsp": 56086
+      }
+     ]
+    },
+    {
+     "campaign_id": "W2026-50",
+     "advertiser": "Wattwurm Travel",
+     "line_id": "W2026-50-L5",
+     "format": "Native",
+     "start_date": "2026-11-26",
+     "end_date": "2026-12-13",
+     "booked_impressions": 1400000,
+     "delivered_impressions": 1394443,
+     "delivery_pct": 99.6,
+     "clicks": 3474,
+     "ctr_pct": 0.249,
+     "ctr_target_pct": 0.25,
+     "viewability_pct": 69.1,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.75,
+     "budget_eur": 12600.0,
+     "dsp_spend_eur": 12852.05,
+     "ecpm_eur": 9.0,
+     "billable_impressions": 1394443,
+     "billable_eur": 12549.99,
+     "dsp_impressions": 1428008,
+     "gap_pct": 2.41,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 2.4,
+     "shifted_day_error_pct": 17.6,
+     "daily": [
+      {
+       "date": "2026-11-26",
+       "ad_server": 81353,
+       "dsp": 83862
+      },
+      {
+       "date": "2026-11-27",
+       "ad_server": 90924,
+       "dsp": 93026
+      },
+      {
+       "date": "2026-11-28",
+       "ad_server": 70743,
+       "dsp": 72002
+      },
+      {
+       "date": "2026-11-29",
+       "ad_server": 63886,
+       "dsp": 65264
+      },
+      {
+       "date": "2026-11-30",
+       "ad_server": 73207,
+       "dsp": 74430
+      },
+      {
+       "date": "2026-12-01",
+       "ad_server": 95313,
+       "dsp": 97878
+      },
+      {
+       "date": "2026-12-02",
+       "ad_server": 74265,
+       "dsp": 76286
+      },
+      {
+       "date": "2026-12-03",
+       "ad_server": 89488,
+       "dsp": 92187
+      },
+      {
+       "date": "2026-12-04",
+       "ad_server": 73860,
+       "dsp": 75889
+      },
+      {
+       "date": "2026-12-05",
+       "ad_server": 63607,
+       "dsp": 65148
+      },
+      {
+       "date": "2026-12-06",
+       "ad_server": 63409,
+       "dsp": 64688
+      },
+      {
+       "date": "2026-12-07",
+       "ad_server": 94310,
+       "dsp": 97247
+      },
+      {
+       "date": "2026-12-08",
+       "ad_server": 79727,
+       "dsp": 82006
+      },
+      {
+       "date": "2026-12-09",
+       "ad_server": 78917,
+       "dsp": 80214
+      },
+      {
+       "date": "2026-12-10",
+       "ad_server": 93883,
+       "dsp": 95846
+      },
+      {
+       "date": "2026-12-11",
+       "ad_server": 73576,
+       "dsp": 75337
+      },
+      {
+       "date": "2026-12-12",
+       "ad_server": 66552,
+       "dsp": 67732
+      },
+      {
+       "date": "2026-12-13",
+       "ad_server": 67423,
+       "dsp": 68966
+      }
+     ]
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-11-26",
+     "ad_server": 286315,
+     "dsp": 294934
+    },
+    {
+     "date": "2026-11-27",
+     "ad_server": 278006,
+     "dsp": 285853
+    },
+    {
+     "date": "2026-11-28",
+     "ad_server": 223343,
+     "dsp": 229780
+    },
+    {
+     "date": "2026-11-29",
+     "ad_server": 207697,
+     "dsp": 213139
+    },
+    {
+     "date": "2026-11-30",
+     "ad_server": 273138,
+     "dsp": 279874
+    },
+    {
+     "date": "2026-12-01",
+     "ad_server": 293933,
+     "dsp": 303178
+    },
+    {
+     "date": "2026-12-02",
+     "ad_server": 295237,
+     "dsp": 305145
+    },
+    {
+     "date": "2026-12-03",
+     "ad_server": 284273,
+     "dsp": 293183
+    },
+    {
+     "date": "2026-12-04",
+     "ad_server": 250248,
+     "dsp": 257841
+    },
+    {
+     "date": "2026-12-05",
+     "ad_server": 211953,
+     "dsp": 218024
+    },
+    {
+     "date": "2026-12-06",
+     "ad_server": 217555,
+     "dsp": 223654
+    },
+    {
+     "date": "2026-12-07",
+     "ad_server": 292094,
+     "dsp": 301096
+    },
+    {
+     "date": "2026-12-08",
+     "ad_server": 288042,
+     "dsp": 296427
+    },
+    {
+     "date": "2026-12-09",
+     "ad_server": 294519,
+     "dsp": 303215
+    },
+    {
+     "date": "2026-12-10",
+     "ad_server": 275350,
+     "dsp": 282867
+    },
+    {
+     "date": "2026-12-11",
+     "ad_server": 258930,
+     "dsp": 265978
+    },
+    {
+     "date": "2026-12-12",
+     "ad_server": 212945,
+     "dsp": 218953
+    },
+    {
+     "date": "2026-12-13",
+     "ad_server": 219174,
+     "dsp": 226125
+    }
+   ],
+   "pdf": "docs/closeouts/W2026-50_wrap_report.pdf"
+  },
+  {
    "campaign_id": "W2026-49",
    "advertiser": "Kai Audio",
    "start_date": "2026-11-20",
