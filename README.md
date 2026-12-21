@@ -1,8 +1,14 @@
 # Campaign Wrap Report & Discrepancy Check
 
-Turns a finished campaign's ad server, DSP and verification exports into a client-ready PDF wrap report, and flags every delivery discrepancy that needs follow-up before billing.
+Compare ad server, DSP and verification exports before invoicing. This Python pipeline creates a client PDF and a discrepancy log for review using synthetic campaign data.
 
-**Live dashboard:** [campaign-wrap-report.lovable.app](https://campaign-wrap-report.lovable.app) (front end built with Lovable, reading `web_data/wrap.json`)
+**Live dashboard:** [campaign-wrap-report.lovable.app](https://campaign-wrap-report.lovable.app) · Front end built with Lovable
+
+## What needs investigation before billing?
+
+Start with the **Lumen Streaming** sample report below. A missing DSP identifier means the delivery figures cannot be matched reliably. Check the mapping before interpreting the difference. Then compare **Elbe Mobility**, where the reporting dates need investigation.
+
+[![Campaign Wrap Report dashboard showing sample delivery totals](https://harshpatil01.github.io/harshpatil01/views/wrap.jpg)](https://campaign-wrap-report.lovable.app)
 
 **Sample output:** [Brise Home wrap report (PDF)](docs/sample/C006_wrap_report.pdf) · [Lumen Streaming, missing DSP ID (PDF)](docs/sample/C005_wrap_report.pdf) · [Elbe Mobility, date shift (PDF)](docs/sample/C002_wrap_report.pdf) · [Excel discrepancy log](docs/sample/discrepancy_log.xlsx)
 
