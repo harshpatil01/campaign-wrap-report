@@ -1,0 +1,6 @@
+campaign_id,advertiser,line_id,format,start_date,end_date,booked_impressions,cpm_eur,budget_eur,ctr_target_pct,viewability_target_pct
+W2026-51,Deichgraf Insurance,W2026-51-L1,Display,2026-11-27,2026-12-20,1400000,6.0,8400.0,0.1,70.0
+W2026-51,Deichgraf Insurance,W2026-51-L2,Display,2026-11-27,2026-12-20,1250000,6.0,7500.0,0.1,70.0
+W2026-51,Deichgraf Insurance,W2026-51-L3,Video,2026-11-27,2026-12-20,900000,18.0,16200.0,0.6,70.0
+W2026-51,Deichgraf Insurance,W2026-51-L4,Native,2026-11-27,2026-12-20,750000,9.0,6750.0,0.25,70.0
+W2026-51,Deichgraf Insurance,W2026-51-L5,Video,2026-11-27,2026-12-20,350000,18.0,6300.0,0.6,70.0

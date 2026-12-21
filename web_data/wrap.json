@@ -5144,6 +5144,937 @@
    "pdf": "docs/sample/C006_wrap_report.pdf"
   },
   {
+   "campaign_id": "W2026-51",
+   "advertiser": "Deichgraf Insurance",
+   "start_date": "2026-11-27",
+   "end_date": "2026-12-20",
+   "line_items": 5,
+   "booked_impressions": 4650000,
+   "delivered_impressions": 4644590,
+   "delivery_pct": 99.9,
+   "ctr_pct": 0.258,
+   "budget_eur": 45150.0,
+   "dsp_spend_eur": 46672.46,
+   "billable_eur": 44781.88,
+   "lines_to_investigate": 0,
+   "lines_to_review": 1,
+   "lines_missing_in_dsp": 0,
+   "lines_date_shifted": 0,
+   "lines_underdelivered": 0,
+   "lines_high_ivt": 0,
+   "closeout": true,
+   "summary": [
+    "The campaign delivered 4,644,590 of 4,650,000 booked impressions (99.9%) across 5 line items, with a CTR of 0.26%.",
+    "2 of 5 line items met the 70% viewability target.",
+    "Media spend in the DSP was \u20ac46,672 against a budget of \u20ac45,150. Billable value, based on ad server counts capped at booked volume, is \u20ac44,782.",
+    "1 item needs follow-up before invoicing (see the action list)."
+   ],
+   "actions": [
+    {
+     "priority": 2,
+     "line_id": "W2026-51-L5",
+     "flag": "Discrepancy: review",
+     "detail": "W2026-51-L5 (Video): DSP counted +8.0% vs the ad server.",
+     "action": "Check tags and setup; note it in the client report."
+    }
+   ],
+   "lines": [
+    {
+     "campaign_id": "W2026-51",
+     "advertiser": "Deichgraf Insurance",
+     "line_id": "W2026-51-L1",
+     "format": "Display",
+     "start_date": "2026-11-27",
+     "end_date": "2026-12-20",
+     "booked_impressions": 1400000,
+     "delivered_impressions": 1428790,
+     "delivery_pct": 102.1,
+     "clicks": 1440,
+     "ctr_pct": 0.101,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 65.0,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.38,
+     "budget_eur": 8400.0,
+     "dsp_spend_eur": 8777.85,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 1400000,
+     "billable_eur": 8400.0,
+     "dsp_impressions": 1462974,
+     "gap_pct": 2.39,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 2.4,
+     "shifted_day_error_pct": 16.5,
+     "daily": [
+      {
+       "date": "2026-11-27",
+       "ad_server": 58758,
+       "dsp": 60170
+      },
+      {
+       "date": "2026-11-28",
+       "ad_server": 43793,
+       "dsp": 45131
+      },
+      {
+       "date": "2026-11-29",
+       "ad_server": 41721,
+       "dsp": 42396
+      },
+      {
+       "date": "2026-11-30",
+       "ad_server": 64866,
+       "dsp": 66006
+      },
+      {
+       "date": "2026-12-01",
+       "ad_server": 72667,
+       "dsp": 74410
+      },
+      {
+       "date": "2026-12-02",
+       "ad_server": 74898,
+       "dsp": 76284
+      },
+      {
+       "date": "2026-12-03",
+       "ad_server": 66645,
+       "dsp": 68036
+      },
+      {
+       "date": "2026-12-04",
+       "ad_server": 64955,
+       "dsp": 66388
+      },
+      {
+       "date": "2026-12-05",
+       "ad_server": 48462,
+       "dsp": 49563
+      },
+      {
+       "date": "2026-12-06",
+       "ad_server": 49630,
+       "dsp": 50532
+      },
+      {
+       "date": "2026-12-07",
+       "ad_server": 70371,
+       "dsp": 72325
+      },
+      {
+       "date": "2026-12-08",
+       "ad_server": 68647,
+       "dsp": 69919
+      },
+      {
+       "date": "2026-12-09",
+       "ad_server": 65400,
+       "dsp": 67206
+      },
+      {
+       "date": "2026-12-10",
+       "ad_server": 54398,
+       "dsp": 56096
+      },
+      {
+       "date": "2026-12-11",
+       "ad_server": 68801,
+       "dsp": 70807
+      },
+      {
+       "date": "2026-12-12",
+       "ad_server": 48605,
+       "dsp": 50138
+      },
+      {
+       "date": "2026-12-13",
+       "ad_server": 49689,
+       "dsp": 51074
+      },
+      {
+       "date": "2026-12-14",
+       "ad_server": 62754,
+       "dsp": 64242
+      },
+      {
+       "date": "2026-12-15",
+       "ad_server": 68292,
+       "dsp": 70469
+      },
+      {
+       "date": "2026-12-16",
+       "ad_server": 72531,
+       "dsp": 74026
+      },
+      {
+       "date": "2026-12-17",
+       "ad_server": 53982,
+       "dsp": 55204
+      },
+      {
+       "date": "2026-12-18",
+       "ad_server": 62047,
+       "dsp": 63478
+      },
+      {
+       "date": "2026-12-19",
+       "ad_server": 44761,
+       "dsp": 46025
+      },
+      {
+       "date": "2026-12-20",
+       "ad_server": 52117,
+       "dsp": 53049
+      }
+     ]
+    },
+    {
+     "campaign_id": "W2026-51",
+     "advertiser": "Deichgraf Insurance",
+     "line_id": "W2026-51-L2",
+     "format": "Display",
+     "start_date": "2026-11-27",
+     "end_date": "2026-12-20",
+     "booked_impressions": 1250000,
+     "delivered_impressions": 1226050,
+     "delivery_pct": 98.1,
+     "clicks": 1248,
+     "ctr_pct": 0.102,
+     "ctr_target_pct": 0.1,
+     "viewability_pct": 66.7,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.92,
+     "budget_eur": 7500.0,
+     "dsp_spend_eur": 7553.92,
+     "ecpm_eur": 6.0,
+     "billable_impressions": 1226050,
+     "billable_eur": 7356.3,
+     "dsp_impressions": 1258983,
+     "gap_pct": 2.69,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 2.7,
+     "shifted_day_error_pct": 14.5,
+     "daily": [
+      {
+       "date": "2026-11-27",
+       "ad_server": 49703,
+       "dsp": 51316
+      },
+      {
+       "date": "2026-11-28",
+       "ad_server": 39923,
+       "dsp": 41111
+      },
+      {
+       "date": "2026-11-29",
+       "ad_server": 48711,
+       "dsp": 49787
+      },
+      {
+       "date": "2026-11-30",
+       "ad_server": 53151,
+       "dsp": 54957
+      },
+      {
+       "date": "2026-12-01",
+       "ad_server": 53593,
+       "dsp": 55111
+      },
+      {
+       "date": "2026-12-02",
+       "ad_server": 51296,
+       "dsp": 52665
+      },
+      {
+       "date": "2026-12-03",
+       "ad_server": 49891,
+       "dsp": 51400
+      },
+      {
+       "date": "2026-12-04",
+       "ad_server": 53273,
+       "dsp": 54523
+      },
+      {
+       "date": "2026-12-05",
+       "ad_server": 37387,
+       "dsp": 38222
+      },
+      {
+       "date": "2026-12-06",
+       "ad_server": 43206,
+       "dsp": 44365
+      },
+      {
+       "date": "2026-12-07",
+       "ad_server": 65044,
+       "dsp": 66436
+      },
+      {
+       "date": "2026-12-08",
+       "ad_server": 60540,
+       "dsp": 61931
+      },
+      {
+       "date": "2026-12-09",
+       "ad_server": 51332,
+       "dsp": 53061
+      },
+      {
+       "date": "2026-12-10",
+       "ad_server": 60661,
+       "dsp": 61961
+      },
+      {
+       "date": "2026-12-11",
+       "ad_server": 46884,
+       "dsp": 48059
+      },
+      {
+       "date": "2026-12-12",
+       "ad_server": 47148,
+       "dsp": 48418
+      },
+      {
+       "date": "2026-12-13",
+       "ad_server": 37993,
+       "dsp": 38798
+      },
+      {
+       "date": "2026-12-14",
+       "ad_server": 57635,
+       "dsp": 59245
+      },
+      {
+       "date": "2026-12-15",
+       "ad_server": 61382,
+       "dsp": 62818
+      },
+      {
+       "date": "2026-12-16",
+       "ad_server": 61440,
+       "dsp": 63066
+      },
+      {
+       "date": "2026-12-17",
+       "ad_server": 58440,
+       "dsp": 60077
+      },
+      {
+       "date": "2026-12-18",
+       "ad_server": 48620,
+       "dsp": 50319
+      },
+      {
+       "date": "2026-12-19",
+       "ad_server": 44057,
+       "dsp": 45238
+      },
+      {
+       "date": "2026-12-20",
+       "ad_server": 44740,
+       "dsp": 46099
+      }
+     ]
+    },
+    {
+     "campaign_id": "W2026-51",
+     "advertiser": "Deichgraf Insurance",
+     "line_id": "W2026-51-L3",
+     "format": "Video",
+     "start_date": "2026-11-27",
+     "end_date": "2026-12-20",
+     "booked_impressions": 900000,
+     "delivered_impressions": 890896,
+     "delivery_pct": 99.0,
+     "clicks": 5270,
+     "ctr_pct": 0.592,
+     "ctr_target_pct": 0.6,
+     "viewability_pct": 74.9,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.7,
+     "budget_eur": 16200.0,
+     "dsp_spend_eur": 16515.72,
+     "ecpm_eur": 18.0,
+     "billable_impressions": 890896,
+     "billable_eur": 16036.13,
+     "dsp_impressions": 917541,
+     "gap_pct": 2.99,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 3.0,
+     "shifted_day_error_pct": 15.2,
+     "daily": [
+      {
+       "date": "2026-11-27",
+       "ad_server": 39801,
+       "dsp": 40973
+      },
+      {
+       "date": "2026-11-28",
+       "ad_server": 33980,
+       "dsp": 34794
+      },
+      {
+       "date": "2026-11-29",
+       "ad_server": 30376,
+       "dsp": 31424
+      },
+      {
+       "date": "2026-11-30",
+       "ad_server": 44913,
+       "dsp": 46302
+      },
+      {
+       "date": "2026-12-01",
+       "ad_server": 44494,
+       "dsp": 45656
+      },
+      {
+       "date": "2026-12-02",
+       "ad_server": 36102,
+       "dsp": 37345
+      },
+      {
+       "date": "2026-12-03",
+       "ad_server": 38533,
+       "dsp": 39633
+      },
+      {
+       "date": "2026-12-04",
+       "ad_server": 32930,
+       "dsp": 33717
+      },
+      {
+       "date": "2026-12-05",
+       "ad_server": 33022,
+       "dsp": 34003
+      },
+      {
+       "date": "2026-12-06",
+       "ad_server": 28926,
+       "dsp": 29686
+      },
+      {
+       "date": "2026-12-07",
+       "ad_server": 36977,
+       "dsp": 38378
+      },
+      {
+       "date": "2026-12-08",
+       "ad_server": 44733,
+       "dsp": 46358
+      },
+      {
+       "date": "2026-12-09",
+       "ad_server": 38572,
+       "dsp": 39640
+      },
+      {
+       "date": "2026-12-10",
+       "ad_server": 39919,
+       "dsp": 41159
+      },
+      {
+       "date": "2026-12-11",
+       "ad_server": 37811,
+       "dsp": 38941
+      },
+      {
+       "date": "2026-12-12",
+       "ad_server": 33358,
+       "dsp": 34336
+      },
+      {
+       "date": "2026-12-13",
+       "ad_server": 31884,
+       "dsp": 32741
+      },
+      {
+       "date": "2026-12-14",
+       "ad_server": 45444,
+       "dsp": 47084
+      },
+      {
+       "date": "2026-12-15",
+       "ad_server": 37955,
+       "dsp": 38961
+      },
+      {
+       "date": "2026-12-16",
+       "ad_server": 38669,
+       "dsp": 39809
+      },
+      {
+       "date": "2026-12-17",
+       "ad_server": 43366,
+       "dsp": 44475
+      },
+      {
+       "date": "2026-12-18",
+       "ad_server": 39740,
+       "dsp": 40998
+      },
+      {
+       "date": "2026-12-19",
+       "ad_server": 33253,
+       "dsp": 34019
+      },
+      {
+       "date": "2026-12-20",
+       "ad_server": 26138,
+       "dsp": 27109
+      }
+     ]
+    },
+    {
+     "campaign_id": "W2026-51",
+     "advertiser": "Deichgraf Insurance",
+     "line_id": "W2026-51-L4",
+     "format": "Native",
+     "start_date": "2026-11-27",
+     "end_date": "2026-12-20",
+     "booked_impressions": 750000,
+     "delivered_impressions": 743272,
+     "delivery_pct": 99.1,
+     "clicks": 1943,
+     "ctr_pct": 0.261,
+     "ctr_target_pct": 0.25,
+     "viewability_pct": 68.6,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.69,
+     "budget_eur": 6750.0,
+     "dsp_spend_eur": 6913.47,
+     "ecpm_eur": 9.0,
+     "billable_impressions": 743272,
+     "billable_eur": 6689.45,
+     "dsp_impressions": 768162,
+     "gap_pct": 3.35,
+     "gap_label": "OK",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 3.3,
+     "shifted_day_error_pct": 14.2,
+     "daily": [
+      {
+       "date": "2026-11-27",
+       "ad_server": 29136,
+       "dsp": 29875
+      },
+      {
+       "date": "2026-11-28",
+       "ad_server": 24599,
+       "dsp": 25300
+      },
+      {
+       "date": "2026-11-29",
+       "ad_server": 25752,
+       "dsp": 26563
+      },
+      {
+       "date": "2026-11-30",
+       "ad_server": 32579,
+       "dsp": 33571
+      },
+      {
+       "date": "2026-12-01",
+       "ad_server": 37201,
+       "dsp": 38463
+      },
+      {
+       "date": "2026-12-02",
+       "ad_server": 35601,
+       "dsp": 36986
+      },
+      {
+       "date": "2026-12-03",
+       "ad_server": 32401,
+       "dsp": 33546
+      },
+      {
+       "date": "2026-12-04",
+       "ad_server": 28281,
+       "dsp": 29357
+      },
+      {
+       "date": "2026-12-05",
+       "ad_server": 23476,
+       "dsp": 24151
+      },
+      {
+       "date": "2026-12-06",
+       "ad_server": 26709,
+       "dsp": 27692
+      },
+      {
+       "date": "2026-12-07",
+       "ad_server": 38115,
+       "dsp": 39243
+      },
+      {
+       "date": "2026-12-08",
+       "ad_server": 32335,
+       "dsp": 33608
+      },
+      {
+       "date": "2026-12-09",
+       "ad_server": 33192,
+       "dsp": 34291
+      },
+      {
+       "date": "2026-12-10",
+       "ad_server": 32186,
+       "dsp": 33414
+      },
+      {
+       "date": "2026-12-11",
+       "ad_server": 31706,
+       "dsp": 32765
+      },
+      {
+       "date": "2026-12-12",
+       "ad_server": 25092,
+       "dsp": 25964
+      },
+      {
+       "date": "2026-12-13",
+       "ad_server": 29497,
+       "dsp": 30406
+      },
+      {
+       "date": "2026-12-14",
+       "ad_server": 35329,
+       "dsp": 36433
+      },
+      {
+       "date": "2026-12-15",
+       "ad_server": 38291,
+       "dsp": 39788
+      },
+      {
+       "date": "2026-12-16",
+       "ad_server": 36359,
+       "dsp": 37823
+      },
+      {
+       "date": "2026-12-17",
+       "ad_server": 29321,
+       "dsp": 30484
+      },
+      {
+       "date": "2026-12-18",
+       "ad_server": 33103,
+       "dsp": 33962
+      },
+      {
+       "date": "2026-12-19",
+       "ad_server": 25177,
+       "dsp": 25839
+      },
+      {
+       "date": "2026-12-20",
+       "ad_server": 27834,
+       "dsp": 28638
+      }
+     ]
+    },
+    {
+     "campaign_id": "W2026-51",
+     "advertiser": "Deichgraf Insurance",
+     "line_id": "W2026-51-L5",
+     "format": "Video",
+     "start_date": "2026-11-27",
+     "end_date": "2026-12-20",
+     "booked_impressions": 350000,
+     "delivered_impressions": 355582,
+     "delivery_pct": 101.6,
+     "clicks": 2071,
+     "ctr_pct": 0.582,
+     "ctr_target_pct": 0.6,
+     "viewability_pct": 74.0,
+     "viewability_target_pct": 70.0,
+     "ivt_pct": 0.91,
+     "budget_eur": 6300.0,
+     "dsp_spend_eur": 6911.5,
+     "ecpm_eur": 18.0,
+     "billable_impressions": 350000,
+     "billable_eur": 6300.0,
+     "dsp_impressions": 383972,
+     "gap_pct": 7.98,
+     "gap_label": "Review",
+     "missing_in_dsp": false,
+     "date_shift_suspected": false,
+     "dsp_report_timezone": "Europe/Berlin",
+     "underdelivered": false,
+     "high_ivt": false,
+     "same_day_error_pct": 8.0,
+     "shifted_day_error_pct": 14.7,
+     "daily": [
+      {
+       "date": "2026-11-27",
+       "ad_server": 17345,
+       "dsp": 18788
+      },
+      {
+       "date": "2026-11-28",
+       "ad_server": 13072,
+       "dsp": 14042
+      },
+      {
+       "date": "2026-11-29",
+       "ad_server": 11673,
+       "dsp": 12596
+      },
+      {
+       "date": "2026-11-30",
+       "ad_server": 13847,
+       "dsp": 15055
+      },
+      {
+       "date": "2026-12-01",
+       "ad_server": 14756,
+       "dsp": 16005
+      },
+      {
+       "date": "2026-12-02",
+       "ad_server": 18804,
+       "dsp": 20339
+      },
+      {
+       "date": "2026-12-03",
+       "ad_server": 14305,
+       "dsp": 15437
+      },
+      {
+       "date": "2026-12-04",
+       "ad_server": 14290,
+       "dsp": 15496
+      },
+      {
+       "date": "2026-12-05",
+       "ad_server": 13441,
+       "dsp": 14519
+      },
+      {
+       "date": "2026-12-06",
+       "ad_server": 13792,
+       "dsp": 14980
+      },
+      {
+       "date": "2026-12-07",
+       "ad_server": 14175,
+       "dsp": 15262
+      },
+      {
+       "date": "2026-12-08",
+       "ad_server": 16864,
+       "dsp": 18068
+      },
+      {
+       "date": "2026-12-09",
+       "ad_server": 17038,
+       "dsp": 18367
+      },
+      {
+       "date": "2026-12-10",
+       "ad_server": 16042,
+       "dsp": 17189
+      },
+      {
+       "date": "2026-12-11",
+       "ad_server": 15252,
+       "dsp": 16565
+      },
+      {
+       "date": "2026-12-12",
+       "ad_server": 13814,
+       "dsp": 14940
+      },
+      {
+       "date": "2026-12-13",
+       "ad_server": 12722,
+       "dsp": 13748
+      },
+      {
+       "date": "2026-12-14",
+       "ad_server": 16440,
+       "dsp": 17800
+      },
+      {
+       "date": "2026-12-15",
+       "ad_server": 17336,
+       "dsp": 18609
+      },
+      {
+       "date": "2026-12-16",
+       "ad_server": 14464,
+       "dsp": 15549
+      },
+      {
+       "date": "2026-12-17",
+       "ad_server": 14899,
+       "dsp": 15972
+      },
+      {
+       "date": "2026-12-18",
+       "ad_server": 16028,
+       "dsp": 17353
+      },
+      {
+       "date": "2026-12-19",
+       "ad_server": 13466,
+       "dsp": 14587
+      },
+      {
+       "date": "2026-12-20",
+       "ad_server": 11717,
+       "dsp": 12706
+      }
+     ]
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-11-27",
+     "ad_server": 194743,
+     "dsp": 201122
+    },
+    {
+     "date": "2026-11-28",
+     "ad_server": 155367,
+     "dsp": 160378
+    },
+    {
+     "date": "2026-11-29",
+     "ad_server": 158233,
+     "dsp": 162766
+    },
+    {
+     "date": "2026-11-30",
+     "ad_server": 209356,
+     "dsp": 215891
+    },
+    {
+     "date": "2026-12-01",
+     "ad_server": 222711,
+     "dsp": 229645
+    },
+    {
+     "date": "2026-12-02",
+     "ad_server": 216701,
+     "dsp": 223619
+    },
+    {
+     "date": "2026-12-03",
+     "ad_server": 201775,
+     "dsp": 208052
+    },
+    {
+     "date": "2026-12-04",
+     "ad_server": 193729,
+     "dsp": 199481
+    },
+    {
+     "date": "2026-12-05",
+     "ad_server": 155788,
+     "dsp": 160458
+    },
+    {
+     "date": "2026-12-06",
+     "ad_server": 162263,
+     "dsp": 167255
+    },
+    {
+     "date": "2026-12-07",
+     "ad_server": 224682,
+     "dsp": 231644
+    },
+    {
+     "date": "2026-12-08",
+     "ad_server": 223119,
+     "dsp": 229884
+    },
+    {
+     "date": "2026-12-09",
+     "ad_server": 205534,
+     "dsp": 212565
+    },
+    {
+     "date": "2026-12-10",
+     "ad_server": 203206,
+     "dsp": 209819
+    },
+    {
+     "date": "2026-12-11",
+     "ad_server": 200454,
+     "dsp": 207137
+    },
+    {
+     "date": "2026-12-12",
+     "ad_server": 168017,
+     "dsp": 173796
+    },
+    {
+     "date": "2026-12-13",
+     "ad_server": 161785,
+     "dsp": 166767
+    },
+    {
+     "date": "2026-12-14",
+     "ad_server": 217602,
+     "dsp": 224804
+    },
+    {
+     "date": "2026-12-15",
+     "ad_server": 223256,
+     "dsp": 230645
+    },
+    {
+     "date": "2026-12-16",
+     "ad_server": 223463,
+     "dsp": 230273
+    },
+    {
+     "date": "2026-12-17",
+     "ad_server": 200008,
+     "dsp": 206212
+    },
+    {
+     "date": "2026-12-18",
+     "ad_server": 199538,
+     "dsp": 206110
+    },
+    {
+     "date": "2026-12-19",
+     "ad_server": 160714,
+     "dsp": 165708
+    },
+    {
+     "date": "2026-12-20",
+     "ad_server": 162546,
+     "dsp": 167601
+    }
+   ],
+   "pdf": "docs/closeouts/W2026-51_wrap_report.pdf"
+  },
+  {
    "campaign_id": "W2026-50",
    "advertiser": "Wattwurm Travel",
    "start_date": "2026-11-26",
