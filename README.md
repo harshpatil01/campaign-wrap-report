@@ -1,4 +1,6 @@
-# Campaign Wrap Report & Discrepancy Check
+# Campaign Wrap Report
+
+**Reporting & Discrepancy Reconciliation**
 
 Compare ad server, DSP and verification exports before invoicing. This Python pipeline creates a client PDF and a discrepancy log for review using synthetic campaign data.
 
